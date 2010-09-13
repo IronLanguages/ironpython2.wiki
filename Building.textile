@@ -85,6 +85,14 @@ chmod +x build
 And then you can run it with Mono
 <pre>build/mono_debug/ir</pre>
 
+To create a package, run
+<pre>rake package:ironruby MERLIN_ROOT=/your/path/to/ironruby/Merlin/Main configuration=release</pre>
+This will create a ready to use ironruby setup under MERLIN_ROOT/../../dist/ironruby
+
+As of 2009/12/16, you'd need to 
+* export MERLIN_ROOT because test.rake fails to pick up MERLIN_ROOT from the command line causing the build to fail on line 16 (<code>require "#{ENV['MERLIN_ROOT']}/Languages/Ruby/Scripts/irtests"</code>).
+* Remove references to IronPython binaries which for some reason unknown are present in package:ironruby (which seems to be identical to package:ironpython). Comment lines 38, 42 and 47 and uncomment line 39.
+
 <a name="wiki_building-tips"></a>
 
 h2. Tips
