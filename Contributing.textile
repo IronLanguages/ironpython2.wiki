@@ -168,7 +168,19 @@ h3. "IRDb (Database wrapper on top of .NET DbProvider model; ActiveRecord adapte
 
 h3. "OpenSSL":http://www.ruby-doc.org/stdlib/libdoc/openssl/rdoc/index.html
 
-Jirapong Nanta (doing initial investigation)
+Jirapong Nanta 
+
+Status: There are about 330 methods for OpenSSL library. Less than ten specs are available.  The focusing implementation classes are for rubygems and rails. e.g. OpenSSL::X509::Certificate. Current results can find "here":http://gist.github.com/100649 .
+
+Working process:
+* checkout ruby 1.8 source code 
+* review openssl implementation in C (ruby_1_8\ext\openssl)
+* review openssl usage in rubygems (e.g. rubygems\lib\rubygems\gem_openssl.rb)
+* write RubySpec
+* implement a wrapper to System.Security.Cryptography namespaces
+* Refactor <-> Push
+
+a bit better documentations at "http://technorama.net/~oss/ruby/openssl/doc/":http://technorama.net/~oss/ruby/openssl/doc/
 
 h3. Porting "SOAP Weather Widget":http://silverlight.net/community/gallerydetail.aspx?cat=sl2
 
