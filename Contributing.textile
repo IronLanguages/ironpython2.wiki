@@ -141,7 +141,7 @@ h3. "Silverlight":http://github.com/jschementi/agdlr
 
 Jimmy Schementi
 
-h3. "IRDb (Database wrapper on top of .NET DbProvider model; ActiveRecord adapter coming)":http://github.com/rvernagus/irdb
+h3. "IRDb (Database wrapper on top of .NET DbProvider model)":http://github.com/rvernagus/irdb / "activerecord-irdb-adapter":http://github.com/rvernagus/activerecord-irdb-adapter
 
 |{background:#ddd}. Project State: Alpha|
 |{background:#ddd}. Developer(s): "Ray Vernagus":http://github.com/rvernagus|
