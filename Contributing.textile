@@ -92,6 +92,7 @@ h3. Miscellaneous
 
 # "ruby-debug":http://bashdb.sourceforge.net/ruby-debug.html - You can implement this extension building on the "DLR debugging infrastructure":http://feedproxy.google.com/~r/Devhawk/~3/ovF-DSBayEo/MicrosoftScriptingDebugging.aspx. Contact the mailing list for any changes you need in IronRuby.dll.
 # isitironruby.com - Port "http://isitruby19.com/":http://isitruby19.com/ for use with IronRuby.
+# Submit patches to various libraries - "This page":http://ironruby.net/Documentation/Ruby_Standard_Library/Modifications documents changes that need to be made in various libraries. You can review the changes, improve on them, open a bug in the respective project, submit a patch, follow up to ensure that the patch gets accepted, and then report back to the mailing list.
 
 h1. Who is working on what
 
