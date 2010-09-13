@@ -105,6 +105,7 @@ If you want to put breakpoints in Ruby code, make sure to remove the -X:Interpre
 
 "If you want to have a ruby-debug-like-debugger method to insert a VS breakpoint via Ruby code":http://gist.github.com/61605
 
+<a name="wiki_vs_debugging_rubyspec"></a>
 h4. Debugging a single RubySpec example
 
 "Command line arguments" should be set to the following for running the "supports /i for ignoring case" example of string\gsub_spec.rb:
