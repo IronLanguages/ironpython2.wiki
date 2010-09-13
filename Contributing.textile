@@ -12,7 +12,7 @@ h3. Parts of the codebase are contributions accepted in
 
 Today we are accepting contributions into the libraries only (the IronRuby.Libraries.dll assembly). In the future we will open up contributions to the compiler as well (IronRuby.dll) when we have stabilized the DLR APIs.
 
-h4. [[Library status]]
+h4. [[Libraries]]
 
 h3. Notify the mailing list when you submit a patch
 
