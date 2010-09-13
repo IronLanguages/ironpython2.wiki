@@ -89,7 +89,9 @@ Also, please include unit tests for the sample so that the IronRuby team can eas
 
 h1. Who is working on what
 
-See "the People page":http://www.ironruby.net/About/People for contact information of the contributors
+See "the People page":http://www.ironruby.net/About/People for contact information of the contributors, or send an email to the mailing list. If you want to collaborate on any of the tasks, please contact the persons listed below. They would appreciate getting help, and you can coordinate your efforts.
+
+If you have your name listed below, please update this page with information about your status (even if it is to say something like "I wont be working on this for the next two weeks..."), if there are tasks you are looking for collaborators, etc.
 
 h3. "Rails":http://rubyonrails.org
 
@@ -173,3 +175,7 @@ Thibaut Barrère
 h3. RubySpec bugs
 
 Tim Chen
+
+h3. RSpec + .NET mocking frameworks
+
+Mark Ryall
