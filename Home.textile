@@ -88,7 +88,7 @@ c:/vsl/Merlin/External/Languages/IronRuby/mspec/mspec/bin/mspec-run
 c:/vsl/Merlin/External/Languages/IronRuby/mspec/default.mspec
 c:/vsl/Merlin/External/Languages/IronRuby/mspec/rubyspec/1.8/core/string/gsub_spec.rb </pre>
 
-Hitting F5 should now run the single RubySpec example under VS, and allows you to set breakpoints as you would expect.
+Hitting F5 should now run the single RubySpec example under VS, and allows you to set breakpoints as you would expect in IronRuby.dll and IronRuby.Libraries.dll (ie. in C# source code). If you want to put breakpoints in Ruby code, make sure to remove the -X:Interpret option and instead add the -D option (which will cause IronRuby to use the debuggable System.Reflection.Emit.AssemblyBuilder instead of the non-debuggable System.Reflection.Emit.DynamicMethod).
 
 "If you want to have a ruby-debug-like-debugger method to insert a VS breakpoint via Ruby code":http://gist.github.com/61605
 
