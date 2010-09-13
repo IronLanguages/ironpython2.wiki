@@ -26,18 +26,15 @@ Open the file Ruby.sln in /Merlin/Main/Languages/Ruby and Build the solution
 h3. Command line (via rake)
 
 # Install the latest Ruby with gems enabled (such as the Ruby One-Click Installer v1.8.6-25 or below)
-# Install the pathname2 gem. Open a command-prompt and type:
+# Install required gem. Open a command-prompt and type:
   <pre> gem install pathname2</pre> 
-# Open up the Visual Studio 2005/2008 Command prompt or, if using Visual Studio Express, run:
-  <pre> PATH=%PATH%;c:\Windows\Microsoft.NET\Framework\v2.0.50727\;C:\Program Files\Microsoft Visual Studio 8\SDK\v2.0\Bin</pre> 
-# To view a list of all available rake targets, run the following command from the root (trunk) directory of the source code:
-  <pre>rake</pre> 
-# Run the Strong Name registration
-  <pre>runfirst.cmd</pre> 
+  <pre> gem install rake </pre>
+# Open up the Visual Studio 2008 Command prompt or, if using Visual Studio Express, run:
+  <pre> PATH=%PATH%;c:\Windows\Microsoft.NET\Framework\v3.5\;C:\Program Files\Microsoft Visual Studio 9\SDK\v3.5\Bin</pre> 
+# To view a list of all available rake targets, run the following command from the Merlin\Main\Languages\Ruby directory of the source code:
+  <pre>rake --tasks</pre> 
 # Run the following command from the same directory 
   <pre> rake compile</pre> 
-# And last you may want to run unit tests by running this command
-  <pre> rake test</pre> 
 
 "Here's a video of getting the IronRuby source code":http://ironruby.rubyforge.org/getting_started/getting_started.htm
 
