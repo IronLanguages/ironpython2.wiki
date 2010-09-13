@@ -19,25 +19,3 @@ h3. Notify the mailing list when you submit a patch
 **Important**: Whenever you post a patch using the patch tracker on RubyForge, please try to send a message to <a href="mailto:ironruby-core@rubyforge.org">ironruby-core</a> with a brief description of your patch to let us know what you've committed, including the patch number in your subject line. For example:
   <pre> From: someone@somewhere.com
  Subject: Patch #9 added - Fixes problem with evaluating ruby strings</pre>
-
-h3. Rules to follow when contributing code to the project
-
-* Use ".NET Framework conventions for all identifiers":http://msdn2.microsoft.com/en-us/library/ms229002.aspx. There is no specific guideline for naming private fields in this document; we prefix field names with underscores (e.g. <code>private string _fooBar</code>). If you're not sure about some convention try to find out in the rest of the IronRuby code or ask in the list.
-
-* Use <code>/*!*/</code> for method parameters and instance fields that should never be null. "Spec# annotations":http://research.microsoft.com/specsharp.
-
-* Do not use public fields (Base::algorithm, buffer). Use properties if it is necessary to expose the field or private/internal visibility otherwise. Also use readonly if the field is not mutated after the object is constructed.
-
-* You don't need to declare <code>Call_Foo</code> methods in order to invoke a dynamic site unless the invocation is somehow more complex (involves some conversions etc.)
-
-* Please test for corner cases, eg whether the methods accept null arguments etc. Mark the parameters appropriately ([NotNull] attribute, <code>/*!*/</code> etc.), add precondition checks. Here's an example: 
-
-<pre>[RubyMethod("*")]
-public static RubyArray/*!*/ Repetition(IList/*!*/ self, int repeat) {
-   if (repeat < 0) {
-      throw RubyExceptions.CreateArgumentError("negative argument");
-   }
-   ...
-}</pre>
-
-"Here's a video to see the workflow of a simple bug fix":http://ironruby.rubyforge.org/fixing_a_bug/fixing_a_bug.html
