@@ -42,13 +42,12 @@ This is what the folder structure of the source repo looks like. Aliases for goi
 
 h2. Command-line aliases and scripts
 
-Dev.bat sets up a number of aliases for common tasks like building and running the tests. See @c:\path\to\Merlin\Main\Scripts\Bat\Alias.txt@ for the full list. A few of the most useful ones are:
+Dev.bat sets up a number of aliases for common tasks like building and running the tests. See @c:\path\to\Merlin\Main\Scripts\Bat\Alias.txt@ for the full list of aliases. Its also includes the scripts folder @c:\path\to\Merlin\Main\Languages\Ruby\Scripts@ in the path. A few of the most useful commands are:
+
 * rb - Go to the Ruby folder
-* brbd - Build Debug
+* brbd - [[Building]] the Debug configuration
 * rbd - Run ir.exe
+* mspec - Running specific [[RubySpec]] tests
+* irtests - Running the the full set of tests that are required to pass after [[Modifying the sources]]
 
-The path also includes various batch files for common tasks. A few of the most useful ones are:
-* mspec - Running specific RubySpec tests
-* irtests - Running the the full set of tests that are required to pass
-
-See the other task-specific pages on the wiki for the aliases and scripts specific to those tasks.
+See the other task-specific pages on this wiki for the aliases and scripts specific to those tasks.
