@@ -19,3 +19,16 @@ h2. Setup
 ** <code>rake regression</code>
 ** ... and you'll see something like this:
 ** <code>43 types, 1133 files, 3190 examples, 12245 expectations, 0 failures, 0 errors</code>
+
+h2. Rake Commands
+
+For a detailed description of tasks run <code>rake --tasks</code> or <code>rake --describe</code>
+
+* <code>rake mspec:core</code>
+** Runs the core Ruby specs. <code>rake mspec</code> does the same thing.
+* <code>rake mspec:lang</code>
+** Runs the language suit
+* <code>rake mspec:lib</code>
+** Runs the Ruby standard library specs
+* <code>rake baseline</code>
+** Generate a new baseline against a class. (TODO elaborate!)
