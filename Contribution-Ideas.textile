@@ -68,3 +68,4 @@ h2. Miscellaneous
 # isitironruby.com - Port "http://isitruby19.com/":http://isitruby19.com/ for use with IronRuby.
 # Submit patches to various libraries - "This page":http://ironruby.net/Documentation/Ruby_Standard_Library/Modifications documents changes that need to be made in various libraries. You can review the changes, improve on them, open a bug in the respective project, submit a patch, follow up to ensure that the patch gets accepted, and then report back to the mailing list.
 # Support for loading native extensions (written in C) - "IronClad":http://code.google.com/p/ironclad/ enables using native extensions in IronPython. A similar version could be done for IronRuby.
+# Create demos showing how to integrate rails with IronRuby (SilverLight?) for a pure Ruby "stack" all the way to the browser.
