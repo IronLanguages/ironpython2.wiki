@@ -12,7 +12,7 @@ h2. Understanding the folder layout
 
 This is what the folder structure of the source repo looks like. Aliases for going to specific folders are shown @like this@.
 
-* Root (http://github.com/ironruby/ironruby @r@
+* Root (http://github.com/ironruby/ironruby) @r@
 ** Solutions - ??Contains Ruby.sln??
 ** Languages
 *** *Ruby* @rb@ 
