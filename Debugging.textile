@@ -39,7 +39,8 @@ If you are running ir.exe with options e.g. -X:Interpret, you also need to set a
 
 Test whether mspec-run is going to work directly from the command line.
 
-<pre> c:\path\to\Merlin\Main\bin\Debug\ir.exe c:\github\ironruby\Merlin\External\Languages\IronRuby\mspec\mspec\bin\mspec-run -e "correctly resizes the Array" core\array\append
+<pre> c:\path\to\Merlin\Main\bin\Debug\ir.exe c:\path\to\Merlin\External\Languages\IronRuby\mspec\mspec\bin\mspec-run -e "correctly resizes the Array" core\array\append
+
 </pre>
 
 If all is well, you will get a usage message from mspec.  If not then you will get a message saying that it could not find a suitable ruby executable. You can now start Visual Studio from the same command line so that the RUBY_EXE environment variable is available to the @mspec-run@ process that Visual Studio will launch.
@@ -50,7 +51,8 @@ Finally set up VS to run the @mspec-run@ command as follows:
 
 "Command line arguments" should be set to the following for running the "correctly resizes the Array" example of core\array\append:
 
- <pre>-D c:\github\ironruby\Merlin\External\Languages\IronRuby\mspec\mspec\bin\mspec-run -e "correctly resizes the Array" core\array\append
+ <pre>-D c:\path\to\Merlin\External\Languages\IronRuby\mspec\mspec\bin\mspec-run -e "correctly resizes the Array" core\array\append
+
 </pre>
 
 Hitting F5 should now run the single RubySpec example under VS.
