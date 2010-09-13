@@ -64,7 +64,7 @@ public static class FixnumOps {
 }
 </pre>
 
-"Here's a video to see the workflow of a simple bug fix":http://ironruby.rubyforge.org/fixing_a_bug/fixing_a_bug.html
+"Here":http://ironruby.rubyforge.org/fixing_a_bug/fixing_a_bug.html  is a video to see the workflow of a simple bug fix (may be out-dated).
 
 h2. Validating the changes
 
