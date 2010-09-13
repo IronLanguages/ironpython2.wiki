@@ -2,7 +2,9 @@ h2. Simple debugging techinques
 
 "If you want to have a ruby-debug-like-debugger method to insert a VS breakpoint via Ruby code":http://gist.github.com/61605
 
-You can also use "set_trace_func":http://gist.github.com/74979 for a simple debugging experience.
+"You can also put calls to <code>repl binding</code> anywhere in your code to pause your code and get a REPL":http://gist.github.com/116393
+
+"You can also use <code>set_trace_func</code> for a simple debugging experience":http://gist.github.com/74979
 
 h2. Debugging with Visual Studio
 
