@@ -9,9 +9,7 @@ h2. Visual Studio
 
 # Start Visual Studio 2008 Professional or Expresss.
 # Open the @c:\path\to\Merlin\Main\Languages\Ruby\Ruby.sln@ solution file
-# You will get two dialog boxes complaining about source control. Press "OK" for both of them.
-!http://www.ironruby.net/@api/deki/files/9/=VsSourceControlMessage1.png!
-!http://www.ironruby.net/@api/deki/files/10/=VsSourceControlMessage2.png!
+# You will get two dialog boxes complaining about source control like VsSourceControlMessage1.png and VsSourceControlMessage2.png at "http://www.ironruby.net/Support/Images":http://www.ironruby.net/Support/Images. Press OK to both.
 # Press "F6" to build the solution.
 
 <a name="wiki_building-command_line"></a>
