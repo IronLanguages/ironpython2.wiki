@@ -49,9 +49,9 @@ Instructions for building on Mono:
 
 h3. Building the Mono runtime
 
-You can use Mono 2.2 release just fine. 
+Often you can use the latest Mono release just fine.
 
-Previously, you had to build Mono from SVN. Instruction is still provided below in case it is needed again. (Reference: http://www.mono-project.com/AnonSVN)
+Previously, you had to "build Mono from SVN":http://mono-project.com/AnonSVN . Instruction is still provided below in case it is needed again.
 
 <pre>svn co svn://anonsvn.mono-project.com/source/trunk/mono 
 svn co svn://anonsvn.mono-project.com/source/trunk/mcs 
