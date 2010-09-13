@@ -108,11 +108,30 @@ If you want to put breakpoints in Ruby code, make sure to remove the -X:Interpre
 <a name="wiki_vs_debugging_rubyspec"></a>
 h4. Debugging a single RubySpec example
 
+The most common way of running a rubyspec is to use the "rake mspec" task.  Unfortunately this runs "mspec ci", which spawns a new process for each rubyspec - this allows two things: mspec can be run under one ruby implementation, while the rubyspec in question is executed by another and also it ensures a clean encapsulation of a rubyspec execution with no danger of being dirtied by a previous spec.  This makes it difficult to debug because the VS debugger attaches to the initial "mspec ci" process rather than the one that is actually executing the spec.
+
+It is possible to pause the execution of the rubyspec, by modifying its code (with a call to gets for example) and then attaching the VS debugger to the spawned rubyspec process.
+
+A better solution is to use the mspec-run command, since this does not spawn new processes.  Despite this the mspec-run command still needs to know the location of a ruby implementation since it reuses code from the standard mspec command.  (This is inside the mspec/lib/mspec/helpers/ruby_exe.rb file if you are interested).  This file tries to ascertain under which ruby implementation we are running the rubyspec.  The code that does this is not very IronRuby friendly (although it tries to be).  The easiest way to ensure that mspec can find the ir.exe executable is to create an environment variable:
+
+<pre>SET RUBY_EXE=/path/to/your/ir.exe</pre>
+
+I haven't checked but I am pretty sure it will be happier if you use forward slashes.
+
+Once you have done this you can test whether mspec-run is going to work...
+
+<pre>c:/path/to/mspec/bin:>/path/to/ir.exe mspec-run</pre>
+
+If all is well you will get a usage message from mspec.  If not then you will get a message saying that it could not find a suitable ruby executable.
+
+Finally set up VS to run the mspec-run command as follows:
+
 "Command line arguments" should be set to the following for running the "supports /i for ignoring case" example of string\gsub_spec.rb:
+
  <pre>-v -X:Interpret 
-c:/vsl/Merlin/External/Languages/IronRuby/mspec/mspec/bin/mspec-run
+/path/to/mspec/bin/mspec-run
 -e "supports /i for ignoring case" -fs -V -B 
-c:/vsl/Merlin/External/Languages/IronRuby/mspec/default.mspec
-c:/vsl/Merlin/External/Languages/IronRuby/mspec/rubyspec/core/string/gsub_spec.rb </pre>
+/path/to/default.mspec
+/path/to/rubyspec/core/string/gsub_spec.rb </pre>
 
 Hitting F5 should now run the single RubySpec example under VS.
