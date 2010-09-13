@@ -4,18 +4,22 @@ In order to contribute to IronRuby, you'll need to sign the IronRuby assignment 
 # The actual signature process is handled through an online electronic signature tool.
 # Once you've signed the agreement we'll be able to review your code for inclusion in IronRuby.
 
-h3. Contributing a patch
+h2. Contributing a patch
 
 To contribute, please fork the IronRuby repository, make your changes, and send us a pull request. This way your name will be the author of the commit in the main IronRuby tree.
 
 If you must submit a patch, For details on how to contribute a patch, check out "this post by Scott Hanselman":http://tinyurl.com/2ngeyl. It's written for SourceForge and DasBlog, but the same thing applies to RubyForge and IronRuby.
 
-h3. Parts of the codebase are contributions accepted in
+h2. Parts of the codebase are contributions accepted in
 
 Today we are accepting contributions into the libraries only (the IronRuby.Libraries.dll assembly). In the future we will open up contributions to the compiler as well (IronRuby.dll) when we have stabilized the DLR APIs. Take a look at the [[Libraries]] being worked on.
 
-h3. Notify the mailing list when you submit a patch
+h2. Notify the mailing list when you submit a patch
 
 **Important**: Whenever you post a patch using the patch tracker on RubyForge, please try to send a message to <a href="mailto:ironruby-core@rubyforge.org">ironruby-core</a> with a brief description of your patch to let us know what you've committed, including the patch number in your subject line. For example:
   <pre> From: someone@somewhere.com
  Subject: Patch #9 added - Fixes problem with evaluating ruby strings</pre>
+
+h2. Ideas for contributions
+
+For now, send email to ironruby-core@rubyforge.org.
