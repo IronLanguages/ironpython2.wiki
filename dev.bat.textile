@@ -1,18 +1,53 @@
-We recommend you start your developing by running @C:\path\to\Merlin\Main\Languages\Ruby\Scripts\Dev.bat@. This script sets @MERLIN_ROOT@, based on its location in the tree and sets up a VS cmd prompt. It also sets the following items in your path:
-* Merlin\Main\Languages\Ruby\Scripts:
-** Contains irtests.bat which starts up multiple command prompts with MSpec and other tests in parallel
-* Merlin\Main\Languages\Ruby\Scripts\bin:
-** Contains the iscripts. Igem, irake, iirb, etc.
-* Merlin\External\Languages\IronRuby\mspec\mspec\bin
-** Contains the mspec scripts: mspec, mspec-ci, mspec-run, mspec-tag
+h2. Setup
 
-Next this script sets up @~/.mspecrc@, which just loads @Merlin\External\Languages\IronRuby\mspec\default.mspec@ to set IR as the default implementation, and creates the following targets:
-* :core
-* :lang
-* :lib
-* :cli
-* :interop
+We recommend you start your developing by running @C:\path\to\Merlin\Main\Languages\Ruby\Scripts\Dev.bat@. This batch file sets up the path, various environment variables, and aliases, which makes it easy to do builds and run tests.
 
-All of these can now be run via @mspec ci -fs :core@ (for example), see [RubySpec’s wiki]:http://rubyspec.org, or email the team to learn more about how to run it.
+It is recommended to setup a shortcut to Dev.bat on the desktop that you can just click to quickly get the pre-configured environment. To do this, create a shortcut on the Desktop to cmd.exe looking like this (where c:\github\ironruby is the root of your GIT repo). 
 
-This script also uses doskey to setup Merlin\Main\Scripts\Bat\Alias.txt which contains various aliases to make building and navigating the folder structure easier. 
+!http://www.ironruby.net/@api/deki/files/11/=CmdShortcut.png!
+
+Target:
+<pre>
+C:\Windows\System32\cmd.exe /k "c:\github\ironruby\Merlin\Main\Languages\Ruby\Scripts\Dev.bat"
+</pre>
+Start in: 
+<pre>c:\github\ironruby\Merlin\Main\Languages\Ruby</pre>
+
+h2. Understanding the folder layout
+
+This is what the folder structure of the source repo looks like.
+
+* Root (eg: c:\github\ironruby)
+** Merlin
+*** Main [ r ]
+**** Languages
+***** IronPython
+***** *Ruby* [ rb ] - Contains Ruby.sln
+****** Scripts - Contains dev.bat
+******* bin - Contains igem.bat, etc
+*** External
+**** Languages
+***** IronRuby
+****** mspec [ mspc ]
+***** Ruby
+****** redist-libs
+*** Users
+** ndp - Acronym for .Net Developer Platform. This contains the components that will ship with the .NET Frameworks.
+*** fx
+**** src
+***** Core
+****** Microsoft
+******* Scripting - Contains Microsoft.Scripting.Core.csproj
+
+h2. Command-line aliases and scripts
+
+Dev.bat sets up a number of aliases for common tasks like building and running the tests. See @c:\path\to\Merlin\Main\Scripts\Bat\Alias.txt@ for the full list. A few of the most useful ones are:
+* rb - Go to the Ruby folder
+* brbd - Build Debug
+* rbd - Run ir.exe
+
+The path also includes various batch files for common tasks. A few of the most useful ones are:
+* mspec - Running specific RubySpec tests
+* irtests - Running the the full set of tests that are required to pass
+
+See the other task-specific pages on the wiki for the aliases and scripts specific to those tasks.
