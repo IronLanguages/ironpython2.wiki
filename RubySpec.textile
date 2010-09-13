@@ -1,34 +1,33 @@
+"RubySpec":http://rubyspec.org/ is a project to write a complete, executable specification for the Ruby programming language.
+
 h2. Running RubySpec against IronRuby
 
-A frozen copy of the RubySpec's is installed in @Merlin\External\Languages\IronRuby\mspec@. This includes tags which should allow clean runs against IronRuby. When you run [[dev.bat]], it puts a @.mspecrc@ file in your home directory. It also puts the mspec runners into your path. This allows running the specs via:
+A frozen copy of the RubySpec's is installed in @Merlin\External\Languages\IronRuby\mspec@. This includes tags which should allow clean runs against IronRuby. When you run [[dev.bat]], it puts a @.mspecrc@ file in your home directory. It also puts the mspec runners into your path. Here are some examle commands for common tasks:
 
+* @mspec ci corearray\append@ - Run all the specs for Array#append that are expected to pass
+* @mspec ci -S "correctly resizes the Array" core\array\append@ - Run just one of the examples (aka. test case) for Array#append
+* @mspec -tr core\array\append@ - Run all the specs for Array#append using MRI (ruby.exe needs to be on the path)
+
+h2. Runners
+
+MSpec includes a number of runners for different ways of running the tests. See "http://rubyspec.org/wiki/mspec/Runners":http://rubyspec.org/wiki/mspec/Runners for the details, including the command line options. Here is the quick overview:
 * @mspec@ - this calls @mspec-run@ which runs all specs without looking at any tags
 * @mspec ci@ - this calls @mspec-ci@ which runs all specs that aren't tagged _fails, critical, unstable, incomplete, or unsupported_
 * @mspec tag@ - this calls @mspec-tag@ which runs all specs without looking at any tags. It also creates tags for failing specs 
 
-These behaviors can be modified by various command line options. All are documented in the commands help (@mspec[-ci|-tag|-run] --help@). Here are a few useful ones:
+h2. Pre-defined test suites
 
-* @-t@ or @--target@ - set the target ruby implementation. 
-** @r@ is ruby in @%path%@
-** @r19@ is ruby1.9 in @%path%@
-** @i@ is ir.exe in @%path%@.
-* @-B@ or @--config@ - specifiy a config file other than @~/.mspecrc@
-* @-e@ or @--example@ - specify a string that matches the spec you want to run.This can be a sub-string that matches
-* @-G@ or @--excl-tag@ - specify a tag to be excluded. This option can be specified multiple times. We highly recommend running @mspec-run@ and @mspec-tag@ with @-Gcritical@ to prevent the interpreter from hanging or dieing from Stack Overflow
-* @-V@ or @--verbose@ - output each file being ran before outputting the results of the specs
-* @-f@ or @--format@ - specify the formatter. Default is dotted.
-** @s@, @spec@ or @specdoc@ - the RSpec like output that outputs describe and it block descriptions
-** @m@, @summary@ - Only output failure information and summary at the end
+The @.mspecrc@ that gets copied into your home directory by @dev.bat@ loads @Merlin\External\Languages\IronRuby\mspec\default.mspec@ which defines some targets to make running sets of the specs easier. 
 
-Finally, the @.mspecrc@ that gets copied into your home directory by @dev.bat@ loads @Merlin\External\Languages\IronRuby\mspec\default.mspec@ which defines some targets to make running sets of the specs easier. You can use them by calling @:target@, for example, to run command line specs via @mspec ci@: @mspec ci :cli@
+* @mspec :cli@ - Command line specs
+* @mspec :core@ - Core specs
+* @mspec :lib@ - Library specs
+* @mspec :lang@ - Language specs
+* @mspec :interop@ - .NET interop specs
 
-* @:cli@ Command line specs
-* @:core@ Core specs
-* @:lib@ Library specs
-* @:lang@ Language specs
-* @:interop@ .NET interop specs
+h2. Details
 
-You can also call a particular spec file via an abbreviated form. All path's you call mspec with are attempted relative to the current location, and relative to a prefix, which for IronRuby is @Merlin\External\Languages\IronRuby\mspec\rubyspec@. Mspec also attempts to append @_spec.rb@ to the string you pass in. This means that to run the Array#pack specs, you can call: @mspec ci core\array\pack@.
+All path's you call mspec with are attempted relative to the current location, and relative to a prefix, which for IronRuby is @Merlin\External\Languages\IronRuby\mspec\rubyspec@. Mspec also attempts to append @_spec.rb@ to the string you pass in. This is why you can run the Array#append specswith @mspec ci core\array\append@. The long form would be @mspec ci core/array/append_spec.rb@
 
 h2. Debugging RubySpec using Visual Studio
 
