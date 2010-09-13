@@ -118,7 +118,7 @@ A better solution is to use the mspec-run command, since this does not spawn new
 
 If you are running ir.exe with options e.g. -X:Interpret, you also need to set another variable:
 
-<pre> SET RUBY_OPTIONS="-options"</pre>
+<pre> SET RUBY_FLAGS="-options"</pre>
 
 I haven't checked but I am pretty sure RUBY_EXE will be happier if you use forward slashes.
 
