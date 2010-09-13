@@ -90,6 +90,8 @@ c:/vsl/Merlin/External/Languages/IronRuby/mspec/rubyspec/1.8/core/string/gsub_sp
 
 Hitting F5 should now run the single RubySpec example under VS, and allows you to set breakpoints as you would expect.
 
+"If you want to have a "debugger" ruby-debug-like method to insert a VS breakpoint":http://gist.github.com/61605
+
 <a name="wiki_tips"></a>
 h3. Tips
 
