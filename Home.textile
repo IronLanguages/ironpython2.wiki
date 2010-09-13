@@ -32,7 +32,9 @@ h3. Command line (via rake)
   <pre> gem install pathname2</pre> 
   <pre> gem install rake </pre>
 # Open up the Visual Studio 2008 Command prompt or, if using Visual Studio Express, run:
-  <pre> PATH=%PATH%;c:\Windows\Microsoft.NET\Framework\v3.5\;C:\Program Files\Microsoft Visual Studio 9\SDK\v3.5\Bin</pre> 
+  <pre> PATH=%PATH%;c:\Windows\Microsoft.NET\Framework\v3.5\;C:\Program Files\Microsoft Visual Studio 9\SDK\v3.5\Bin
+
+</pre> 
 # To view a list of all available rake targets, run the following command from the Merlin\Main\Languages\Ruby directory of the source code:
   <pre>rake --tasks</pre> 
 # Run the following command from the same directory 
