@@ -195,3 +195,7 @@ Mark Ryall, Ivan Porto Carrero
 h3. "IronNails (pure MVC for WPF and later Silverlight w/ IronRuby)":http://github.com/casualjim/ironnails
 
 Ivan Porto Carrero
+
+h3. "IronRuby DBI - ADO.NET DBI implementation":http://github.com/casualjim/ironruby-dbi
+
+Ivan Porto Carrero
