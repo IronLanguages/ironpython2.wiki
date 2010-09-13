@@ -51,8 +51,9 @@ This is what the folder structure of the source repo looks like.
 *** Main [ r ]
 **** Languages
 ***** IronPython
-***** *Ruby* [ rb ]
-****** Scripts
+***** *Ruby* [ rb ] - Contains Ruby.sln
+****** Scripts - Contains dev.bat
+******* bin - Contains igem.bat, etc
 *** External
 **** Languages
 ***** IronRuby
@@ -60,7 +61,12 @@ This is what the folder structure of the source repo looks like.
 ***** Ruby
 ****** redist-libs
 *** Users
-** ndp
+** ndp - Acronym for .Net Developer Platform. This contains the components that will ship with the .NET Frameworks.
+*** fx
+**** src
+***** Core
+****** Microsoft
+******* Scripting - Contains Microsoft.Scripting.Core.csproj
 
 <a name="wiki_dev_env-shortcuts"></a>
 h3. Command-line aliases
