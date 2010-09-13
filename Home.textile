@@ -23,7 +23,7 @@ h3. Visual Studio
 
 # Open the file Ruby.sln in /Merlin/Main/Languages/Ruby. (Don't open the IronRuby.sln, it's deprecated). 
 # You will get two dialog boxes complaining about source control. Press "OK" for both of them.
-!http://www.ironruby.net/@api/deki/files/10/=VsSourceControlMessage1.png!
+!http://www.ironruby.net/@api/deki/files/9/=VsSourceControlMessage1.png!
 !http://www.ironruby.net/@api/deki/files/10/=VsSourceControlMessage2.png!
 # Type "F6" to build the solution.
 
