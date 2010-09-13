@@ -11,7 +11,8 @@ h2. Setup
 *** in ~\dev\mspec run: git://github.com/ironruby/mspec.git
 *** in ~\dev\rubyspec run: git://github.com/ironruby/rubyspec.git
 *** in ~\dev\rubyspec run: git://github.com/ironruby/ironruby.git
-# Once you have those projects in place, There's a file in \Merlin\Main\Languages\Ruby\ called runfirst.cmd. This will create a default configuration file at %USERPROFILE%\.irconfig.rb.
+# Once you have those projects in place, There's a file in \Merlin\Main\Languages\Ruby\ called runfirst.cmd. This will create a default configuration file at %USERPROFILE%\.irconfig.rb, as well as %USERPROFILE%\dev\default.mspec
+** Note default.mspec will not be created if you've gone rogue and not placed things in a ~\dev directory. Copy it from  \Merlin\Main\Languages\Ruby\ if you need to
 # If you followed the instructions and created %USERPROFILE%\dev\[ironruby-tags,mspec,rubyspec] you're good to go. If you didn't, you'll need to edit the paths in .irconfig.rb
 # Enable skip verification for projects signed with our public key (run as Administrator):
 ** <code>sn -Vr *,31bf3856ad364e35</code>
@@ -38,6 +39,8 @@ Since we use MSpec behind all the following rake tasks, understanding MSpec is d
 
 h2. Running mspec from the command line
 
+"RubySpec documentation":http://rubyspec.org/wiki/rubyspec
+
 If you want to avoid using the rake file, here's how to run mspec directly:
 
 * <code>mspec run</code>
@@ -48,3 +51,5 @@ If you want to avoid using the rake file, here's how to run mspec directly:
 
 * <code>mspec tag</code>
 ** Same as "run", but updates the tag-file for a given spec depending on whether it passed or failed.
+
+See your default.mspec for other options.
