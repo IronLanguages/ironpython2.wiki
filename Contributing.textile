@@ -169,3 +169,7 @@ Shay Friedman
 h3. "IO.popen":http://www.ruby-doc.org/core/classes/IO.html#M002267
 
 Thibaut Barrère
+
+h3. RubySpec bugs
+
+Tim Chen
