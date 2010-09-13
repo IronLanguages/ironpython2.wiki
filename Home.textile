@@ -65,11 +65,15 @@ If you built Mono from source, make sure pkg-config can find the built Mono. For
 
 h4. Build IronRuby
 
-The branch at http://github.com/mletterle/ironruby is likely to work better with Mono as it has "continuous integration for Mono":http://ironruby.colliertech.org/integrity. Check the status of the continuous integration to see if there are any known build issues.
+The branch at http://github.com/mletterle/ironruby is likely to work better with Mono as it has "continuous integration for Mono":http://ironruby.colliertech.org/integrity. 
 
-<pre>git clone git://github.com/mletterle/ironruby.git</pre>
+<pre>git clone git://github.com/mletterle/ironruby.git
+cd ironruby
+git checkout -b linux
+git pull origin linux
+</pre>
 
-The steps for the build are:
+Check the status of the continuous integration to see if there are any known build issues. The steps for the build are:
 
 <pre>
 cd ironruby 
