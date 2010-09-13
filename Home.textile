@@ -2,6 +2,7 @@ Welcome to the IronRuby Developer Wiki! Everything here will help you contribute
 
 |<a href="#wiki_get_source">Getting the latest source</a>|
 |<a href="#wiki_building">Building</a> (<a href="#wiki_building-vs">Visual Studio (Profession or Express)</a>, <a href="#wiki_building-rake">command line</a>, <a href="#wiki_building-mono">Mono</a>)|
+|<a href="#vs_debugging">Debugging with VS</a>|
 | [[RubySpec]] |
 | [[Contributing]] |
 
@@ -77,3 +78,19 @@ h3. Tips
   <pre> c:\Windows\Microsoft.NET\Framework\v2.0.50727 </pre> 
 * Make sure that resgen.exe is in your PATH environment variable. Default location is:
   <pre> c:\Program Files\Microsoft Visual Studio 8\SDK\v2.0\Bin</pre> 
+
+<a name="wiki_vs_debugging"></a>
+h3. Debugging with Visual Studio
+
+In the Debug tab of the Project properties for Ruby.Console.csproj, set the fields as follows:
+# Start Action:
+For Ruby.Console.csproj, "Start project" should be enabled.
+For any other project, "Start external program:" should be enabled and set to "c:\vsl\Merlin\Main\Bin\Debug\ir.exe"
+# Start Options:
+"Command line arguments" should be set to the following for running the "supports /i for ignoring case" example of string\gsub_spec.rb:
+ <pre>-v -X:Interpret 
+c:/vsl/Merlin/External/Languages/IronRuby/mspec/mspec/bin/mspec-run
+-e "supports /i for ignoring case" -fs -V -B 
+c:/vsl/Merlin/External/Languages/IronRuby/mspec/default.mspec c:/vsl/Merlin/External/Languages/IronRuby/mspec/rubyspec/1.8/core/string/gsub_spec.rb </pre>
+
+Hitting F5 should now run the single example under VS
