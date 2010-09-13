@@ -6,7 +6,9 @@ In order to contribute to IronRuby, you'll need to sign the IronRuby assignment 
 
 h3. Contributing a patch
 
-For details on how to contribute a patch, check out "this post by Scott Hanselman":http://tinyurl.com/2ngeyl. It's written for SourceForge and DasBlog, but the same thing applies to RubyForge and IronRuby.
+To contribute, please fork the IronRuby repository, make your changes, and send us a pull request. This way your name will be the author of the commit in the main IronRuby tree.
+
+If you must submit a patch, For details on how to contribute a patch, check out "this post by Scott Hanselman":http://tinyurl.com/2ngeyl. It's written for SourceForge and DasBlog, but the same thing applies to RubyForge and IronRuby.
 
 h3. Parts of the codebase are contributions accepted in
 
