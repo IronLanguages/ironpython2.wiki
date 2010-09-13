@@ -30,12 +30,13 @@ h2. IronRuby dev environment
 <a name="wiki_dev_env-setup"></a>
 h3. Setup
 
-Create a shortcut to cmd.exe looking like this (where c:\github\ironruby is the root of your GIT repo). Dev.bat sets up an environment which makes it easy to do builds and run tests.
+Create a shortcut to cmd.exe looking like this (where c:\github\ironruby is the root of your GIT repo). *Dev.bat* sets up an environment which makes it easy to do builds and run tests.
 
 !http://www.ironruby.net/@api/deki/files/11/=CmdShortcut.png!
 
 Target:
-<pre>C:\Windows\System32\cmd.exe /k "c:\github\ironruby\Merlin\Main\Languages\Ruby\Scripts\Dev.bat"
+<pre>
+C:\Windows\System32\cmd.exe /k "c:\github\ironruby\Merlin\Main\Languages\Ruby\Scripts\Dev.bat"
 </pre>
 Start in: 
 <pre>c:\github\ironruby\Merlin\Main\Languages\Ruby</pre>
@@ -44,12 +45,14 @@ Start in:
 h3. Folder layout
 
 This is what the folder structure of the source repo looks like.
+
 * Root (eg: c:\github\ironruby)
 ** Merlin
 *** Main [ r ]
 **** Languages
 ***** IronPython
 ***** *Ruby* [ rb ]
+****** Scripts
 *** External
 **** Languages
 ***** IronRuby
@@ -60,7 +63,17 @@ This is what the folder structure of the source repo looks like.
 ** ndp
 
 <a name="wiki_dev_env-shortcuts"></a>
-h3. Shortcuts
+h3. Command-line aliases
+
+See Merlin\Main\Scripts\Bat\Alias.txt for the available command-line aliases. A few of the most useful ones are:
+* rb - Go to the Ruby folder
+* brbd - Build Debug
+* rbd - Run ir.exe
+
+<a name="wiki_dev_env-tips"></a>
+h3. Tips and Tricks
+
+"http://davesquared.blogspot.com/2009/02/setting-up-diff-and-merge-tools-for-git.html":http://davesquared.blogspot.com/2009/02/setting-up-diff-and-merge-tools-for-git.html describes how to set configure diffing tools for GIT.
 
 <a name="wiki_building"></a>
 h2. Building
