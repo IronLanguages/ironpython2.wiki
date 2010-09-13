@@ -91,9 +91,11 @@ h1. Who is working on what
 
 See "the People page":http://www.ironruby.net/About/People for contact information of the contributors
 
-h3. Rails
+h3. "Rails":http://rubyonrails.org
 
 Jimmy Schementi
+
+including "Silverline":http://schementi.com/silverline - Rails and Silverlight integration
 
 h3. RubyGems
 
@@ -130,21 +132,22 @@ h3. Cucumber
 
 Chamini Gallage
 
-h3. Magic (IronRuby WinForms DSL)
+h3. "Magic (IronRuby WinForms DSL)":http://github.com/thbar/magic/
 
 Thibaut Barrère
-http://github.com/thbar/magic/
 
-h4. IronRuby MVC
+h3. "IronRuby MVC":http://github.com/jschementi/ironrubymvc
 
 Jimmy Schementi, Ivan Porto Carrero
 
-h3. Hpricot
+h3. "Hpricot":http://github.com/nrk/ironruby-hpricot/
 
 Daniele Alessandri
-http://github.com/nrk/ironruby-hpricot/
 
-h3. Json
+h3. "Json":http://github.com/nrk/ironruby-json
 
 Daniele Alessandri
-http://github.com/nrk/ironruby-json/
+
+h3. "Silverlight":http://github.com/jschementi/agdlr
+
+Jimmy Schementi
