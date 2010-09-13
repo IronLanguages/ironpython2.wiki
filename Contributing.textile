@@ -157,8 +157,9 @@ h3. "Silverlight":http://github.com/jschementi/agdlr
 Jimmy Schementi
 
 h3. "IRDb (Database wrapper on top of .NET DbProvider model; ActiveRecord adapter coming)":http://github.com/rvernagus/irdb
-
-Ray Vernagus
+A Ruby wrapper on top of the ".NET Data Provider Model.":http://msdn.microsoft.com/en-us/library/a6cd7c08.aspx
+This wrapper will become the basis for an ActiveRecord adapter giving IronRuby developers the ability to use the ActiveRecord gem with their choice of database.
+--Ray Vernagus
 
 h3. "OpenSSL":http://www.ruby-doc.org/stdlib/libdoc/openssl/rdoc/index.html
 
