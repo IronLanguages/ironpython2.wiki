@@ -121,6 +121,7 @@ c:\rubygems> ruby.exe gem_tests.rb
 c:\rubygems> REM - *** Now switch to IronRuby ***
 c:\rubygems> set GEM_PATH=c:\ruby\lib\ruby\gems\1.8
 c:\rubygems> ir.exe test\test_gem.rb -n test_self_all_load_paths
+c:\rubygems> REM - Change TOPDIR, ruby_install_name, RUBY_INSTALL_NAME, and bindir in Merlin\Main\Languages\Ruby\Libs\rbconfig.rb to avoid "The system cannot find the path specified." in some of the tests.
 c:\rubygems> ir.exe gem_tests.rb
 c:\rubygems> REM - The failure stats will be printed, but the ir.exe will hang, and will have to be killed using Task Manager
 </pre>
