@@ -2,7 +2,7 @@ h2. Simple debugging techinques
 
 * "System::Diagnostics::Debugger.break":http://gist.github.com/61605 - This technique allows you to insert a Visual Studio breakpoint in the Ruby code. When the code executes, you will get a dialog box which will allow you to attach Visual Studio to the process. It is a lightweight technique to get to a Visual Studio breakpoint without having to launch the process from within Visual Studio, which is also possible but needs changing the Project Properties.
 
-* "repl binding":http://gist.github.com/116393 - You can also put calls to <code>repl binding</code> anywhere in your code to pause your code and get a REPL interactive session (lightweight version of irb), which allows you to inspect locals and run arbitrary Ruby code in the local context.
+* "repl binding":http://gist.github.com/116393 - You can also put calls to <code>repl(binding)</code> anywhere in your code to pause your code and get a REPL interactive session (lightweight version of irb), which allows you to inspect locals and run arbitrary Ruby code in the local context.
 
 * "set_trace_func":http://gist.github.com/74979 - You can also use <code>set_trace_func</code> for a simple tracing experience to see the control flow, value of arguments along the way, etc.
 
