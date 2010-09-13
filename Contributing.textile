@@ -95,42 +95,21 @@ If you have your name listed below, please update this page with information abo
 
 h3. "Rails":http://rubyonrails.org
 
+Jimmy Schementi, Ray Vernagus
+
+Details status about setting up Rails, running the unit tests, etc, is at "http://www.ironruby.net/Documentation/Rails":http://www.ironruby.net/Documentation/Rails.
+
+h3. "Silverline":http://schementi.com/silverline - Rails and Silverlight integration
+
 Jimmy Schementi
 
-including "Silverline":http://schementi.com/silverline - Rails and Silverlight integration
+This was last demoed at RailsConf 2008.
 
 h3. RubyGems
 
 Shri Borde, Jirapong Nanta
 
-We have reduced the number of instruction from 200+ down to about 20. The current results are "here":http://gist.github.com/92738. Instructions for running the unit-tests:
-
-<pre>
-c:\> REM - unset ruby_opt in case it contains "-rubygems"
-c:\> SET RUBYOPT=
-c:\> REM - set temp folder to c:\temp to workaround error in open-uri.rb "No such file or directory or permission denied"
-c:\> SET TEMP=c:\temp
-c:\> SET TMP=c:\temp
-c:\>svn co http://rubygems.rubyforge.org/svn/trunk/ rubygems
-c:\rubygems> gem i minitest
-c:\rubygems> gem i builder
-c:\rubygems> REM - You may need to edit unit.rb to make it work under Windows to workaround http://redmine.ruby-lang.org/issues/show/1366
-c:\rubygems> REM - unit.rb line 17: (Pathname.new Dir.pwd.downcase)
-c:\rubygems> attrib -r c:\ruby\lib\ruby\gems\1.8\gems\minitest-1.3.1\lib\minitest\unit.rb
-c:\rubygems> notepad c:\ruby\lib\ruby\gems\1.8\gems\minitest-1.3.1\lib\minitest\unit.rb
-c:\rubygems> REM - run a single test to make sure it works with MRI
-c:\rubygems> ruby.exe test\test_gem.rb -n test_self_all_load_paths
-c:\rubygems> REM - Create a file named gem_tests.rb like http://gist.github.com/80962#
-c:\rubygems> notepad gem_tests.rb
-c:\rubygems> REM - Run all tests with MRI to get a baseline. There will be 5 failures
-c:\rubygems> ruby.exe gem_tests.rb
-c:\rubygems> REM - *** Now switch to IronRuby ***
-c:\rubygems> set GEM_PATH=c:\ruby\lib\ruby\gems\1.8
-c:\rubygems> ir.exe test\test_gem.rb -n test_self_all_load_paths
-c:\rubygems> REM - Change TOPDIR, ruby_install_name, RUBY_INSTALL_NAME, and bindir in Merlin\Main\Languages\Ruby\Libs\rbconfig.rb to avoid "The system cannot find the path specified." in some of the tests.
-c:\rubygems> ir.exe gem_tests.rb
-c:\rubygems> REM - The latest results should look http://gist.github.com/92738 (see the bottom for the stats)
-</pre>
+We have reduced the number of failueres from 200+ down to about 20. The current results are "here":http://gist.github.com/92738. The tests can now be run from a [[Dev.bat]] environment, and will soon be part of continuous integration. So this project is mostly wrapping up (successfully).
 
 h3. Cucumber
 
@@ -170,17 +149,19 @@ h3. "OpenSSL":http://www.ruby-doc.org/stdlib/libdoc/openssl/rdoc/index.html
 
 Jirapong Nanta 
 
-Status: There are about 330 methods for OpenSSL library. Less than ten specs are available.  The focusing implementation classes are for rubygems and rails. e.g. OpenSSL::X509::Certificate. Current results can find "here":http://gist.github.com/100649 .
+Status: There are about 330 methods for OpenSSL library. Less than ten [[RubySpec]] are available. The focus of the project will be implementation the functionality that is needed for RubyGems and Rails scenarios. e.g. OpenSSL::X509::Certificate. Current results of running @mspec ci library\openssl@ can be found "here":http://gist.github.com/100649.
 
-Working process:
-* checkout ruby 1.8 source code 
-* review openssl implementation in C (ruby_1_8\ext\openssl)
-* review openssl usage in rubygems (e.g. rubygems\lib\rubygems\gem_openssl.rb)
+Work process:
+<pre>
+* Checkout ruby 1.8 source code 
+* review OpenSsl implementation in C (ruby_1_8\ext\openssl)
+* review OpenSsl usage in RubyGems (e.g. rubygems\lib\rubygems\gem_openssl.rb)
 * write RubySpec
 * implement a wrapper to System.Security.Cryptography namespaces
-* Refactor <-> Push
+* Refactor < - > Push
+</pre>
 
-a bit better documentations at "http://technorama.net/~oss/ruby/openssl/doc/":http://technorama.net/~oss/ruby/openssl/doc/
+Some useful documentations can be found at "http://technorama.net/~oss/ruby/openssl/doc/":http://technorama.net/~oss/ruby/openssl/doc/
 
 h3. Porting "SOAP Weather Widget":http://silverlight.net/community/gallerydetail.aspx?cat=sl2
 
@@ -196,13 +177,11 @@ h3. RubySpec bugs
 
 Tim Chen
 
-h3. RSpec + .NET mocking frameworks
-
-Mark Ryall
-
 h3. Mixing Ruby mocking with .NET mocking frameworks
 
 Mark Ryall, Ivan Porto Carrero
+
+Investigated Moq and NMock and found that they were not a good match. A project called "Caricature":http://github.com/casualjim/caricature/ has been started to implement mocking directly in IronRuby
 
 h3. "IronNails (pure MVC for WPF and later Silverlight w/ IronRuby)":http://github.com/casualjim/ironnails
 
