@@ -12,6 +12,8 @@ h3. Parts of the codebase are contributions accepted in
 
 Today we are accepting contributions into the libraries only (the IronRuby.Libraries.dll assembly). In the future we will open up contributions to the compiler as well (IronRuby.dll) when we have stabilized the DLR APIs.
 
+h4. [[Library status]]
+
 h3. Notify the mailing list when you submit a patch
 
 **Important**: Whenever you post a patch using the patch tracker on RubyForge, please try to send a message to <a href="mailto:ironruby-core@rubyforge.org">ironruby-core</a> with a brief description of your patch to let us know what you've committed, including the patch number in your subject line. For example:
