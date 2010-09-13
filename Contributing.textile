@@ -188,6 +188,6 @@ h3. Mixing Ruby mocking with .NET mocking frameworks
 
 Mark Ryall, Ivan Porto Carrero
 
-h3. IronNails (pure MVC for WPF and later Silverlight w/ IronRuby)
+h3. "IronNails (pure MVC for WPF and later Silverlight w/ IronRuby)":http://github.com/casualjim/ironnails
 
 Ivan Porto Carrero
