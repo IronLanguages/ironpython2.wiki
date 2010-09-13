@@ -157,3 +157,7 @@ Jimmy Schementi
 h3. "IRDb (Database wrapper on top of .NET DbProvider model; ActiveRecord adapter coming)":http://github.com/rvernagus/irdb
 
 Ray Vernagus
+
+h3. OpenSSL
+
+Jirapong Nanta (doing initial investigation)
