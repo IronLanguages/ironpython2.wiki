@@ -7,8 +7,8 @@ h2. Downloading the sources
 h2. Installing GIT
 
 The following links include resources for installing and using GIT:
-* "GitHub guide":http://github.com/guides/home - Instructions for installing GIT, using GIT on Windows, etc.
-* "GIT documentation":http://www.kernel.org/pub/software/scm/git/docs/git.html - If you have never used GIT, reading the tutorial:http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html first will be a big help to finding your way around.
+* "GitHub guides":http://github.com/guides/home
+* "GIT documentation":http://www.kernel.org/pub/software/scm/git/docs/git.html - If you have never used GIT, reading the "tutorial":http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html first will be a big help to finding your way around.
 * "Cheat sheet":http://cheat.errtheblog.com/s/git - Quick reference for commonly used commands
 * "http://www.eqqon.com/index.php/Collaborative_Github_Workflow":http://www.eqqon.com/index.php/Collaborative_Github_Workflow - very good description of the workflow and tips and tricks when contributing to a project hosted on GitHub.
 * "Jimmy's Cheatsheet":http://tinyurl.com/jimmygitcheat
