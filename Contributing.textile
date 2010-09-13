@@ -183,3 +183,11 @@ Tim Chen
 h3. RSpec + .NET mocking frameworks
 
 Mark Ryall
+
+h3. Mixing Ruby mocking with .NET mocking frameworks
+
+Mark Ryall, Ivan Porto Carrero
+
+h3. IronNails (pure MVC for WPF and later Silverlight w/ IronRuby)
+
+Ivan Porto Carrero
