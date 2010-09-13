@@ -14,7 +14,7 @@ This is what the folder structure of the source repo looks like. Aliases for goi
 
 * Root (Referred to as @c:\path\to@ at various places on this wiki)
 ** Merlin
-*** Main @r 2
+*** Main @r@
 **** Languages
 ***** IronPython
 ***** *Ruby* @rb@ - Contains Ruby.sln
@@ -27,6 +27,8 @@ This is what the folder structure of the source repo looks like. Aliases for goi
 **** Languages
 ***** IronRuby
 ****** mspec @mspc@
+******* ironruby-tags
+******* rubyspec
 ***** Ruby
 ****** redist-libs
 *** Users
