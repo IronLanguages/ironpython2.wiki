@@ -23,6 +23,10 @@ h2. Coding conventions
 
 * Use @readonly@ if the field is not mutated after the object is constructed.
 
+h2. Changes in RubySpec
+
+You can include changes to the RubySpec specs with your commits. The IronRuby team will push the changes to the RubySpec project.See the "RubySpec wiki":http://rubyspec.org/wiki/rubyspec, especially the "Style Guide":http://rubyspec.org/wiki/rubyspec/Style_Guide.
+
 h2. IronRuby engine requirements
 
 h3. Adding a new Ruby library class or method
