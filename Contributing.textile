@@ -31,7 +31,7 @@ The steps to contribute a change are:
 * Once you get a reply to the email, send a pull request from your github.com fork website. 
 * The IronRuby team will pull contributions every week or so. An email is generally sent to the mailing list about when this will happen so the contributors can do a fresh pull from irmain into their fork and do any necessary merge conflict resolutions.
 
-If you must submit a patch, For details on how to contribute a patch, check out "this post by Scott Hanselman":http://tinyurl.com/2ngeyl. It's written for SourceForge and DasBlog, but the same thing applies to RubyForge and IronRuby.
+If you must submit a patch, For details on how to contribute a patch, check out "this post by Scott Hanselman":http://tinyurl.com/2ngeyl. It's written for SourceForge and DasBlog, but the same thing applies to RubyForge and IronRuby. Also, "http://www.eqqon.com/index.php/Collaborative_Github_Workflow":http://www.eqqon.com/index.php/Collaborative_Github_Workflow has a very good description of the workflow and tips and tricks when contributing to a project hosted on GitHub.
 
 <a name="wiki_contributing-ideas"></a>
 
