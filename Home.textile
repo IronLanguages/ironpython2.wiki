@@ -1,7 +1,7 @@
 Welcome to the IronRuby Developer Wiki! Everything here will help you contribute to IronRuby. If you are interested in just using IronRuby, please see the main website at "http://ironruby.net":http://ironruby.net.
 
 |[[Getting the sources]]|
-| [[dev.bat]] |
+| [[dev.bat]] - Setting up the dev environment |
 | [[Building]] |
 | [[RubySpec]] |
 | [[Debugging]] |
