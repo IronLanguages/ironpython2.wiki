@@ -168,7 +168,8 @@ Jirapong Nanta (doing initial investigation)
 
 h3. Porting "SOAP Weather Widget":http://silverlight.net/community/gallerydetail.aspx?cat=sl2
 
-Shay Friedman 
+Shay Friedman
+
 Status - project was created, started porting the Silverlight code.
 
 h3. "IO.popen":http://www.ruby-doc.org/core/classes/IO.html#M002267
