@@ -68,7 +68,7 @@ h3. Implementing missing libraries
 We need implementations for the following libraries:
 
 # "RSS":http://ironruby.codeplex.com/WorkItem/View.aspx?WorkItemId=1483, "Finalize":http://ironruby.codeplex.com/WorkItem/View.aspx?WorkItemId=1484, "Shell":http://ironruby.codeplex.com/WorkItem/View.aspx?WorkItemId=1486, "WeakRef":http://ironruby.codeplex.com/WorkItem/View.aspx?WorkItemId=1487
-# "win32console":http://ruby.cycnus.de/win32console/ - This is needed by "Cucumber"http://wiki.github.com/aslakhellesoy/cucumber: to print test results in color.
+# "win32console":http://github.com/hotgazpacho/iron-term-ansicolor/ - This is needed by "Cucumber":http://wiki.github.com/aslakhellesoy/cucumber: to print test results in color.
 
 h3. App-compatability testing
 
