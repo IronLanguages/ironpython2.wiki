@@ -85,7 +85,7 @@ We need samples using CLR libraries to spotlight the CLR intergration. Here are 
 Also, please include unit tests for the sample so that the IronRuby team can easily keep the sample working even as the IronRuby platform changes. Without unit-tests, it will be hard to keep the sample working, and it might get discarded.
 
 # "3D Cube animation":http://windowsclient.net/downloads/folders/wpfsamples/entry3739.aspx
-# "SOAP Weather Widget":http://silverlight.net/community/gallerydetail.aspx?cat=sl2
+# "Silverlight samples":http://silverlight.net/community/gallerydetail.aspx?cat=sl2
 
 h1. Who is working on what
 
@@ -158,6 +158,10 @@ h3. "IRDb (Database wrapper on top of .NET DbProvider model; ActiveRecord adapte
 
 Ray Vernagus
 
-h3. OpenSSL
+h3. "OpenSSL":http://www.ruby-doc.org/stdlib/libdoc/openssl/rdoc/index.html
 
 Jirapong Nanta (doing initial investigation)
+
+h3. Porting "SOAP Weather Widget":http://silverlight.net/community/gallerydetail.aspx?cat=sl2
+
+Shay Friedman 
