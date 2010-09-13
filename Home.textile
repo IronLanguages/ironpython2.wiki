@@ -1,9 +1,9 @@
 |_. Getting Started |_. Testing |
-|<a href="#get_source">Getting the latest source</a>| [[RubySpec]] |
-|<a href="#building">Building</a>|
-|<a href="#tips">Tips</a>|
+|<a href="#wiki_get_source">Getting the latest source</a>| [[RubySpec]] |
+|<a href="#wiki_building">Building</a>|
+|<a href="#wiki_tips">Tips</a>|
 
-<a name="get_source"></a>
+<a name="wiki_get_source"></a>
 h2. Getting the latest source
 
 You can use the git command-line client with many Linux distributions, Mac OS, Cygwin, and Windows (msysgit).
@@ -12,14 +12,14 @@ To get the latest code, open a command-prompt and run the following command:
 At a later date, to get the latest updates, run the following command in the ironruby directory created above:
 <pre>git pull</pre>
 
-<a name="building"></a>
+<a name="wiki_building"></a>
 h2. Building
 
-<a name="building-vs"></a>
+<a name="wiki_building-vs"></a>
 h3. Visual Studio
 Open the file Ruby.sln in /Merlin/Main/Languages/Ruby and Build the solution
 
-<a name="building-rake"></a>
+<a name="wiki_building-rake"></a>
 h3. Command line (via rake)
 
 # Install the latest Ruby with gems enabled (such as the Ruby One-Click Installer v1.8.6-25 or below)
@@ -36,7 +36,7 @@ h3. Command line (via rake)
 # And last you may want to run unit tests by running this command
   <pre> rake test</pre> 
 
-<a name="tips"></a>
+<a name="wiki_tips"></a>
 h3. Tips
 
 * Make sure that csc.exe is in your PATH environment variable. Default location is:
