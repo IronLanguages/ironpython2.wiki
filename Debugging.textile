@@ -72,4 +72,5 @@ Some experienced IronRuby developers may be available to debug a problem with yo
 * Set up a clean repro. Spend time ensuring that it is not a configuration issue, and that the problem can be easily reproduced on other machines. Document detailed information about your platform, version of IronRuby, and the steps to repro the problem.
 * Do basic debugging by yourself beforehand. This will ensure that you get the most out of the session and can keep up with what's going on over Live Meeting.
 * Set up "Live Meeting":http://livemeeting.com on your machine, which will allow you to watch the debugging session.
-* Add the experienced developer as a friend/buddy in some Chat program so that you can ask questions during the debugging session.
+* The Live Meeting invite will be sent by email just before the scheduled hour.
+* The email invite will also contain a toll-free number to dial in to. If you cannot call in, add the experienced developer as a friend/buddy in some Chat program so that you can ask questions during the debugging session.
