@@ -1,0 +1,18 @@
+We recommend you start your developing by running @C:\path\to\Merlin\Main\Languages\Ruby\Scripts\Dev.bat@. This script sets @MERLIN_ROOT@, based on its location in the tree and sets up a VS cmd prompt. It also sets the following items in your path:
+* Merlin\Main\Languages\Ruby\Scripts:
+** Contains irtests.bat which starts up multiple command prompts with MSpec and other tests in parallel
+* Merlin\Main\Languages\Ruby\Scripts\bin:
+** Contains the iscripts. Igem, irake, iirb, etc.
+* Merlin\External\Languages\IronRuby\mspec\mspec\bin
+** Contains the mspec scripts: mspec, mspec-ci, mspec-run, mspec-tag
+
+Next this script sets up @~/.mspecrc@, which just loads @Merlin\External\Languages\IronRuby\mspec\default.mspec@ to set IR as the default implementation, and creates the following targets:
+* :core
+* :lang
+* :lib
+* :cli
+* :interop
+
+All of these can now be run via @mspec ci -fs :core@ (for example), see [RubySpec’s wiki]:http://rubyspec.org, or email the team to learn more about how to run it.
+
+This script also uses doskey to setup Merlin\Main\Scripts\Bat\Alias.txt which contains various aliases to make building and navigating the folder structure easier. 
