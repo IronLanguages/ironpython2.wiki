@@ -65,7 +65,7 @@ If you built Mono from source, make sure pkg-config can find the built Mono. For
 
 h3. Build IronRuby
 
-The branch at http://github.com/casualjim/ironruby is likely to work better with Mono as it has "continuous integration for Mono":http://dlrci.colliertech.org/hudson/.
+The branch at http://github.com/casualjim/ironruby is likely to work better with Mono as it has "continuous integration for Mono":http://dlrci.colliertech.org/hudson/. That said, as of Jan 18 2010 the main ironruby repository (http://github.com/ironruby/ironruby) has now been confirmed as building on OSX against Mono 2.6.
 
 <pre>git clone git://github.com/casualjim/ironruby.git
 cd ironruby
@@ -74,7 +74,7 @@ git checkout -b linux --track origin/linux</pre>
 Check the status of the continuous integration to see if there are any known build issues. The steps for the build are:
 
 <pre>
-rake compile MERLIN_ROOT=/path/to/ironruby/Merlin/Main MONO_LIB=/Library/Frameworks/Mono.framework/Versions/2.4/lib/ configuration=release</pre>
+rake compile MERLIN_ROOT=/path/to/ironruby/Merlin/Main MONO_LIB=/Library/Frameworks/Mono.framework/Versions/current/lib/ configuration=release</pre>
 
 Alternatively you can use the build command that is included in that linux branch. That command will compile IronRuby and deploy it to ~/bin. If you then add ~/bin to your PATH environment variable you can run ironruby files by invoking the command ir my_file.rb. Also the iirb, igem, ... commands are deployed to the ~/bin.
 
@@ -92,6 +92,8 @@ This will create a ready to use ironruby setup under MERLIN_ROOT/../../dist/iron
 As of 2009/12/16, you'd need to 
 * export MERLIN_ROOT because test.rake fails to pick up MERLIN_ROOT from the command line causing the build to fail on line 16 (<code>require "#{ENV['MERLIN_ROOT']}/Languages/Ruby/Scripts/irtests"</code>).
 * Remove references to IronPython binaries which for some reason unknown are present in package:ironruby (which seems to be identical to package:ironpython). Comment lines 38, 42 and 47 and uncomment line 39.
+
+As of 2010/01/18 these fixes no longer seem to be required if you're building against http://github.com/ironruby/ironruby rather than http://github.com/casualjim/ironruby.
 
 <a name="wiki_building-tips"></a>
 
