@@ -1,8 +1,10 @@
-"RubySpec":http://rubyspec.org/ is a project to write a complete, executable specification for the Ruby programming language.
+"RubySpec":http://rubyspec.org/ is a project to write a complete, executable specification for the Ruby programming language. The IronRuby GIT repo includes a copy of the RubySpec tests, including the MSpec test framework. This makes it easy to modify existing tests or write new tests, and fix the bugs in the IronRuby sources, all in a single commit to the IronRuby repo. 
+
+The IronRuby team periodically pushes any changes done in the IronRuby repo back to the main RubySpec repo.
 
 h2. Running RubySpec against IronRuby
 
-A frozen copy of the RubySpec's is installed in @Merlin\External.LCA_RESTRICTED\Languages\IronRuby\mspec@. This includes tags which should allow clean runs against IronRuby. When you run [[dev.bat]], it puts a @.mspecrc@ file in your home directory. It also puts the mspec runners into your path. Here are some example commands for common tasks:
+The copy of the RubySpecs is installed in @Merlin\External.LCA_RESTRICTED\Languages\IronRuby\mspec@. This includes tags in the @ironruby-tags@ sub-folder to disable tests which are known to fail with IronRuby, which should allow clean runs against IronRuby. When you run [[dev.bat]], it puts a @.mspecrc@ file in your home directory. It also puts the mspec runners into your path. Here are some example commands for common tasks:
 
 * @mspec ci core\array\append@ - Run all the specs for Array#append that are expected to pass
 * @mspec ci -S "correctly resizes the Array" core\array\append@ - Run just one of the examples (aka. test case) for Array#append
@@ -28,6 +30,8 @@ The @.mspecrc@ that gets copied into your home directory by @dev.bat@ loads @Mer
 h2. Details
 
 All path's you call mspec with are attempted relative to the current location, and relative to a prefix, which for IronRuby is @Merlin\External.LCA_RESTRICTED\Languages\IronRuby\mspec\rubyspec@. Mspec also attempts to append @_spec.rb@ to the string you pass in. This is why you can run the Array#append specs with @mspec ci core\array\append@. The long form would be @mspec ci core/array/append_spec.rb@
+
+We will be deprecating all of our older tests (in the @Merlin\Main\Languages\Ruby\Tests@ folder) that were snapshots of earlier versions of the RubySpec project over time. We will also be porting some of our older compiler / parser test suites to run under the mspec runner. This will reduce the number of technologies that we're using to run tests in IronRuby.
 
 h2. Debugging RubySpec using Visual Studio
 
