@@ -18,16 +18,18 @@ h3. Creating a local GIT repository
 You will first need to fork the IronRuby project. Creating a fork is recommended as it will allow you to contribute patches back easily. Click the "Fork" button on http://github.com/ironruby/ironruby/tree/master. This should create your personal fork, with a website like http://github.com/janedoe/ironruby/tree/master (where janedoe is your GIT username).
 
 You can now use the git command-line client with many Linux distributions, Mac OS, Cygwin, and Windows (msysgit) to get the sources onto your local computer using the following commands:
-<pre>git clone git@github.com:janedoe/ironruby.git
+<pre>
+git config --global branch.autosetupmerge true
+git config --global user.name "Jane Doe"
+git config --global user.email janedoe@example.com
+
+git clone git@github.com:janedoe/ironruby.git
 git remote add irmain http://github.com/ironruby/ironruby.git
-git checkout --track -b irmain irmain/master
+git checkout -b irmain irmain/master
 git checkout master
-
-git config branch.autosetupmerge true
-git config user.name "Jane Doe"
-git config user.email janedoe@example.com
-
 </pre>
+
+(See "Jimmy's Cheatsheet":http://gist.github.com/55621 for more git config tips)
 
 At a later date, to get the latest updates from the IronRuby project, run the following command in the ironruby directory created above:
 <pre>git pull irmain master</pre>
