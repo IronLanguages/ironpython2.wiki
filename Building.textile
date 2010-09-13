@@ -13,13 +13,21 @@ h2. Visual Studio
 # You will get two dialog boxes complaining about source control like VsSourceControlMessage1.png and VsSourceControlMessage2.png at "http://www.ironruby.net/Support/Images":http://www.ironruby.net/Support/Images. Press OK to both.
 # Press "F6" to build the solution.
 
-*Note for VS Express users*: you may see warnings about @mscorlib@ or @System@ not being found when using VS Express; just ignore those as it doesn't seem to handle conditional references for Silverlight. However, because of VS Express's lack of support for build variables, Silverlight builds won't work from the IDE. If you absolutely need to build from the IDE, run "this script":http://github.com/jschementi/ironruby/tree/master/Merlin/Main/Hosts/SilverLight/rewrite-csproj-express.rb to transform the csproj files to work in VS Express. Otherwise, see the section below about building from the command line.
+*Note for VS Express users*: you may see warnings about @mscorlib@ or @System@ not being found when using VS Express; just ignore those as it doesn't seem to handle conditional references for Silverlight. However, this means that Silverlight builds won't work from the IDE. If you absolutely need to build from the IDE, run "this script":http://github.com/jschementi/ironruby/tree/master/Merlin/Main/Hosts/SilverLight/rewrite-csproj-express.rb to transform the csproj files to work in VS Express. Otherwise, see the section below about building from the command line.
 
 <a name="wiki_building-command_line"></a>
 
 h2. Command line
 
-If you have run [[dev.bat]], the @brbd@ alias will build @c:\path\to\Merlin\Main\Languages\Ruby\Ruby.sln@. To build for Silverlight, use the @bsd@ alias, which will build @c:\path\to\Merlin\Main\Hosts\Silverlight\Silverlight.sln@. "See Alias.txt for the full list of aliases":http://github.com/ironruby/ironruby/blob/master/Merlin/Main/Scripts/Bat/Alias.txt.
+If you have run [[dev.bat]]:<pre>brbd</pre>This is an alias for @msbuild c:\path\to\Merlin\Main\Languages\Ruby\Ruby.sln /p:Configuration=Debug@. "See Alias.txt for the full list of aliases":http://github.com/ironruby/ironruby/blob/master/Merlin/Main/Scripts/Bat/Alias.txt.
+
+h3. Silverlight 
+
+You must have Silverlight installed to build for it. If not, you can "install it from here":http://go.microsoft.com/fwlink/?LinkID=150228. Note: this is the developer version of Silverlight, which has more descriptive error messages.
+
+To build for Silverlight:<pre>bsd</pre>This is an alias for @msbuild c:\path\to\Merlin\Main\Hosts\Silverlight\Silverlight.sln /p:Configuration="Silverlight Debug" /p:SilverlightPath="C:\Program Files\Microsoft Silverlight\3.0.40624.0"@.
+
+If you see a strange build error, then you probably have a newer/older version of Silverlight than the sources expect. To correc this, supply your machine's path to Silverlight:<pre>bsd /p:SilverlightPath="C:\Program Files\Microsoft Silverlight\3.0.40723.0"</pre>And feel free to "submit a patch":http://wiki.github.com/ironruby/ironruby/contributing#wiki_contributing-process to "Alias.txt":http://github.com/ironruby/ironruby/blob/master/Merlin/Main/Scripts/Bat/Alias.txt so this can get fixed.
 
 <a name="wiki_building-rake"></a>
 
