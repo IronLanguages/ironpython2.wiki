@@ -51,7 +51,7 @@ h3. Building the Mono runtime
 
 Often you can use the latest Mono release just fine.
 
-Previously, you had to "build Mono from SVN":http://mono-project.com/AnonSVN . Instruction is still provided below in case it is needed again.
+Previously, you had to "build Mono from SVN":http://mono-project.com/AnonSVN. Instruction is still provided below in case it is needed again.
 
 <pre>svn co svn://anonsvn.mono-project.com/source/trunk/mono 
 svn co svn://anonsvn.mono-project.com/source/trunk/mcs 
@@ -65,7 +65,7 @@ If you built Mono from source, make sure pkg-config can find the built Mono. For
 
 h3. Build IronRuby
 
-The branch at http://github.com/mletterle/ironruby is likely to work better with Mono as it has "continuous integration for Mono":http://ironruby.colliertech.org/integrity. 
+The branch at http://github.com/mletterle/ironruby is likely to work better with Mono as it has "continuous integration for Mono":http://dlrci.colliertech.org/hudson/.
 
 <pre>git clone git://github.com/mletterle/ironruby.git
 cd ironruby
