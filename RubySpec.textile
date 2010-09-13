@@ -6,7 +6,9 @@ The IronRuby team periodically pushes any RubySpec changes done in the IronRuby 
 
 h2. Running RubySpec against IronRuby
 
-Here are some example commands for common tasks:
+To validate an IronRuby build, you should run @irtests@ which builds all the components and runs all the tests, including RubySpec. The information below is more information about just the RubySpec tests as it is the major component of all the tests that are run by @irtests.
+
+Here are some example commands for common RubySpec commands:
 
 * @mspec ci core\array\append@ - Run all the specs for Array#append that are expected to pass
 * @mspec ci -S "correctly resizes the Array" core\array\append@ - Run just one of the examples (aka. test case) for Array#append
