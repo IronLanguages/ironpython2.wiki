@@ -1,97 +1,13 @@
 Welcome to the IronRuby Developer Wiki! Everything here will help you contribute to IronRuby. If you are interested in just using IronRuby, please see the main website at "http://ironruby.net":http://ironruby.net.
 
-|<a href="get-the-sources">Getting the latest source</a>|
-|<a href="devbat">The dev environment</a>|
+|[[Getting the sources]]|
+| [[dev.bat]] |
 |<a href="#wiki_building">Building</a> (<a href="#wiki_building-vs">Visual Studio (Profession or Express)</a>, <a href="#wiki_building-rake">command line</a>, <a href="#wiki_building-mono">Mono</a>)|
-|<a href="#wiki_vs_debugging">Debugging with VS</a>|
 | [[RubySpec]] |
+|<a href="#wiki_vs_debugging">Debugging with VS</a>|
+| [[Modifying the sources]] |
 | [[Contributing]] |
 
-<a name="wiki_building"></a>
-h2. Building
-
-<a name="wiki_building-vs"></a>
-h3. Visual Studio
-
-# Open the file Ruby.sln in /Merlin/Main/Languages/Ruby.
-# You will get two dialog boxes complaining about source control. Press "OK" for both of them.
-!http://www.ironruby.net/@api/deki/files/9/=VsSourceControlMessage1.png!
-!http://www.ironruby.net/@api/deki/files/10/=VsSourceControlMessage2.png!
-# Type "F6" to build the solution.
-
-<a name="wiki_building-rake"></a>
-h3. Command line (via rake)
-
-# Install the latest Ruby with gems enabled (such as the Ruby One-Click Installer v1.8.6-25 or below)
-# Install required gem. Open a command-prompt and type:
-  <pre> gem install pathname2</pre> 
-  <pre> gem install rake </pre>
-# Run Dev.bat from Merlin\Main\Languages\Ruby\Scripts which will put you into a Visual Studio SDK command prompt. 
-# To view a list of all available rake targets, run the following command from the Merlin\Main\Languages\Ruby directory of the source code:
-  <pre>rake --tasks</pre> 
-# Run the following command from the same directory 
-  <pre> rake compile</pre> 
-
-"Here's a video of getting the IronRuby source code":http://ironruby.rubyforge.org/getting_started/getting_started.htm
-
-<a name="wiki_building-mono"></a>
-h3. Mono
-
-h4. Building the Mono runtime
-
-You can use Mono 2.2 release just fine. 
-
-Previously, you had to build Mono from SVN. Instruction is still provided below in case it is needed again. (Reference: http://www.mono-project.com/AnonSVN)
-
-<pre>
-svn co svn://anonsvn.mono-project.com/source/trunk/mono 
-svn co svn://anonsvn.mono-project.com/source/trunk/mcs 
-cd mono
-./configure
-make
-make install
-</pre>
-
-If you built Mono from source, make sure pkg-config can find the built Mono. For example: 
-<pre>export PKG_CONFIG_PATH="/opt/mono/lib/pkgconfig"</pre>
-
-h4. Build IronRuby
-
-The branch at http://github.com/mletterle/ironruby is likely to work better with Mono as it has "continuous integration for Mono":http://ironruby.colliertech.org/integrity. 
-
-<pre>git clone git://github.com/mletterle/ironruby.git
-cd ironruby
-git checkout -b linux
-git pull origin linux
-</pre>
-
-Check the status of the continuous integration to see if there are any known build issues. The steps for the build are:
-
-<pre>
-cd ironruby 
-rake compile mono=1 
-</pre>
-
-Alternatively you can use the build command that is included in that linux branch. That command will compile IronRuby and deploy it to ~/bin. If you then add ~/bin to your PATH environment variable you can run ironruby files by invoking the command ir my_file.rb. Also the iirb, igem, ... commands are deployed to the ~/bin.
-
-<pre>
-cd ironruby
-chmod +x build
-./build
-</pre>
-
-And then you can run it with Mono
-<pre>
-mono build/mono_debug/ir.cmd
-</pre>
-
-<a name="wiki_tips"></a>
-h3. Tips
-
-* Make sure that csc.exe is in your PATH environment variable. Default location is:
-  <pre> c:\Windows\Microsoft.NET\Framework\v2.0.50727 </pre> 
-* Make sure that resgen.exe is in your PATH environment variable. Default location is:
-  <pre> c:\Program Files\Microsoft Visual Studio 8\SDK\v2.0\Bin</pre> 
 
 <a name="wiki_vs_debugging"></a>
 h3. Debugging with Visual Studio
