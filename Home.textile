@@ -22,12 +22,17 @@ You can now use the git command-line client with many Linux distributions, Mac O
 git remote add irmain http://github.com/ironruby/ironruby.git
 git checkout --track -b irmain irmain/master
 git checkout master
+
+git config branch.autosetupmerge true
+git config user.name "Jane Doe"
+git config user.email janedoe@example.com
+
 </pre>
 
 At a later date, to get the latest updates from the IronRuby project, run the following command in the ironruby directory created above:
 <pre>git pull irmain master</pre>
 
-If there is a merge conflict, edit the unmerged files to remove the conflict markers.
+If there is a merge conflict, edit the unmerged files to remove the conflict markers, and then run the following command:
 <pre>git commit -a</pre>
 
 h4. Working without a fork
