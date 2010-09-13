@@ -35,10 +35,10 @@ Note that if you change the signature of an existing method already marked with 
 
 h3. Order of parameters for a [RubyMethod] method:
 
-# 0 or more Storage
-# 0 or 1 of either of @RubyContext/*!*/ context@ or @RubyClass/*!*/ self@
-# 1 of @object self@ for instance methods
-# 0 or 1 of BlockParam
+# 0 or more CallSiteStorage<T> - if the library method needs to call back into Ruby code. Some predefined instantiations like @BinaryOpStorage@ are in Merlin\Main\Languages\Ruby\Ruby\Runtime\CallSiteStorages.cs
+# 0 or 1 of either of @RubyContext/*!*/ context@ or @RubyClass/*!*/ self@ for instance methods - this can be used to access information specific to the current ScriptRuntime like @RubyContext.KCode@. Note that if the method has a RubyClass or BlockParam parameter, it is not necessary to have a RubyContext parameter as it can be accessed with RubyClass.Context or BlockParam.Context.
+# 0 or 1 of BlockParam - if the method accepts a block.
+# 1 of @object self@ - This will be the receiver object for instance methods, and a RubyClass instance for class methods
 # Remaining user-visible parameters
 
 h4. Declarative annotations
@@ -51,7 +51,9 @@ h4. Declarative annotations
 ## Fixnum-like objects (Fixnum, or objects responding to to_i)
 ## Number-like objects (Fixnum, Bignum, or objects responding to to_i)
 ## Float-like objects (Float, or objects responding to to_f)
-# [NotNull] - The IronRuby engine will throw the appropriate error message if the user passes in nil, but the Ruby method does not allow nil. This should also be used with BlockParam if the block is required.
+# [NotNull] - The IronRuby engine will throw the appropriate error message if the user passes in nil, but the Ruby method does not allow nil. This should also be used with BlockParam if the block is required. There is also [NotNullItems] which can be used for array parameters to indicate that the array elements should all be non-null
+
+Here is a sample library method implementation:
 
 <pre>
 [RubyClass("Fixnum", Extends = typeof(int), Inherits = typeof(Integer))]
@@ -75,8 +77,8 @@ public static class FixnumOps {
 
 h2. Validating the changes
 
-The following commands will build and run all the tests that are required to pass.
+The following commands will build and run all the tests that are required to pass. If you get any failures, do report them to the mailing-list to see if they are expected or not. This command can usually run without any failures.
 
-<pre>brbd
+<pre>
 irtests
 </pre>
