@@ -10,7 +10,7 @@ Start in: @c:\path\to\Merlin\Main\Languages\Ruby@
 
 h2. Understanding the folder layout
 
-This is what the folder structure of the source repo looks like. Aliases for going to specific folders are show @like this@.
+This is what the folder structure of the source repo looks like. Aliases for going to specific folders are shown @like this@.
 
 * Root (Referred to as @c:\path\to@ at various places on this wiki)
 ** Merlin
