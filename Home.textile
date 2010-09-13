@@ -47,7 +47,7 @@ h3. Mono
 
 h4. Building the Mono runtime
 
-You can use Mono 1.9 release just fine. 
+You can use Mono 2.2 release just fine. 
 
 Previously, you had to build Mono from SVN. Instruction is still provided below in case it is needed again. (Reference: http://www.mono-project.com/AnonSVN)
 
@@ -77,8 +77,15 @@ Check the status of the continuous integration to see if there are any known bui
 
 <pre>
 cd ironruby 
-patch -p0 < patch-mono-r112 
 rake compile mono=1 
+</pre>
+
+Alternatively you can use the build command that is included in that linux branch. That command will compile IronRuby and deploy it to ~/bin. If you then add ~/bin to your PATH environment variable you can run ironruby files by invoking the command ir my_file.rb. Also the iirb, igem, ... commands are deployed to the ~/bin.
+
+<pre>
+cd ironruby
+chmod +x build
+./build
 </pre>
 
 And then you can run it with Mono
