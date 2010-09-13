@@ -56,7 +56,16 @@ We need implementations for the following libraries:
 
 h3. App-compatability testing
 
-You can try using various Ruby libraries and applications with IronRuby, documenting the steps to use it with IronRuby, documenting how well it works (or does not) on the "IronRuby website":http://www.ironruby.net/Documentation/How_do_I_install_additional_gems%3f, run the unit tests, and finally fix bugs to unblock the app. Investigating failures in real Ruby applications and libraries is more useful than fixing RubySpec bugs as it unblocks real scenarios that other users will want to try out. A few important applications and libraries are:
+You can try various Ruby libraries and applications with IronRuby.
+
+* Document the steps to use it with IronRuby, how well it works (or does not), links to IronRuby bugs, etc. at "the IronRuby website":http://www.ironruby.net/Documentation/How_do_I_install_additional_gems%3f
+* Run the unit tests and functionality tests
+* For the bugs found, you could:
+** Fix the IronRuby bugs and send a GIT pull request to the IronRuby mailing list
+** Alternatively, if you do not want to debug and modify the IronRuby sources, you could create a simple stand-alone Ruby repro of the problem and open a bug.
+** Also, some of the failures may be because the app relies on some implementation detail (eg, the order of keys in a Hash is undefined). In such cases, you can submit a patch to the Ruby app to make it work with diferent Ruby implementations.
+
+Investigating failures in real Ruby applications and libraries is more useful than fixing RubySpec bugs as it unblocks real scenarios that other users will want to try out. A few important applications and libraries are:
 
 # "RSpec":http://rspec.info/
 # Sinatra
