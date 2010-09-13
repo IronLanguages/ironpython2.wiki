@@ -5,7 +5,7 @@
 
 In order to contribute to IronRuby, you'll need to sign the IronRuby assignment agreement. We ask all contributors to sign this agreement to ensure that a non-exclusive copyright assignment is made to Microsoft so that we can redistribute your contribution.
 
-# Send an email to <a href="mailto:ssiadmin@microsoft.com">ssiadmin</a> and request to be added as a contributor to the IronRuby project.
+# Visit the <a href="https://www.codeplex.com/site/contact">CodePlex Contact Us form</a> and request to be added as a contributor to the IronRuby project.
 # The actual signature process is handled through an online electronic signature tool.
 # Once you've signed the agreement we'll be able to review your code for inclusion in IronRuby.
 
