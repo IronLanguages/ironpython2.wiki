@@ -2,7 +2,7 @@
 
 h2. Running RubySpec against IronRuby
 
-A frozen copy of the RubySpec's is installed in @Merlin\External\Languages\IronRuby\mspec@. This includes tags which should allow clean runs against IronRuby. When you run [[dev.bat]], it puts a @.mspecrc@ file in your home directory. It also puts the mspec runners into your path. Here are some examle commands for common tasks:
+A frozen copy of the RubySpec's is installed in @Merlin\External\Languages\IronRuby\mspec@. This includes tags which should allow clean runs against IronRuby. When you run [[dev.bat]], it puts a @.mspecrc@ file in your home directory. It also puts the mspec runners into your path. Here are some example commands for common tasks:
 
 * @mspec ci corearray\append@ - Run all the specs for Array#append that are expected to pass
 * @mspec ci -S "correctly resizes the Array" core\array\append@ - Run just one of the examples (aka. test case) for Array#append
