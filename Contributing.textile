@@ -219,3 +219,9 @@ h3. "ironruby-rack":http://github.com/jschementi/ironruby/tree/master/Merlin/Mai
 Run Rack-based Ruby application on IIS with IronRuby
 
 Jimmy Schementi, Justin Rudd
+
+h3. "IronRubyInline":http://github.com/rvernagus/IronRubyInline
+
+Compile C#, Visual Basic, or F# code inline with your IronRuby programs!
+
+Ray Vernagus
