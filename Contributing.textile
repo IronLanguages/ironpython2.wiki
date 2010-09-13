@@ -6,19 +6,18 @@ In order to contribute to IronRuby, you'll need to sign the IronRuby assignment 
 
 h2. Contributing a patch
 
-To contribute, please fork the IronRuby repository, make your changes, and send us a pull request. This way your name will be the author of the commit in the main IronRuby tree.
+The steps to contribute a change are:
+* Fork the IronRuby repository as mentioned at [[Getting the sources]]
+* Make your changes on you machine, ensure irtests.bat runs successfully, commit your changes, and push them to your fork.
+* If your change uses multiple commits, and the commits are not consecutive (because you pulled new updates from the main ironruby repo), use "git rebase" to make the commits consecutive so that a single "git diff" command can be used to review all the changes together.
+* Send an email requesting a code reivew to <a href="mailto:ironruby-core@rubyforge.org">ironruby-core</a> with a brief description of your commit, a link to the commit website, the list of files changed, and also a "git diff" command that can be used to see all the changes you have made. 
+* Once you get a reply to the email, send a pull request from your github.com fork. This way your name will be the author of the commit in the main IronRuby tree. 
 
 If you must submit a patch, For details on how to contribute a patch, check out "this post by Scott Hanselman":http://tinyurl.com/2ngeyl. It's written for SourceForge and DasBlog, but the same thing applies to RubyForge and IronRuby.
 
 h2. Parts of the codebase are contributions accepted in
 
 Today we are accepting contributions into the libraries only (the IronRuby.Libraries.dll assembly). In the future we will open up contributions to the compiler as well (IronRuby.dll) when we have stabilized the DLR APIs.
-
-h2. Notify the mailing list when you submit a patch
-
-**Important**: Whenever you post a patch using the patch tracker on RubyForge, please try to send a message to <a href="mailto:ironruby-core@rubyforge.org">ironruby-core</a> with a brief description of your patch to let us know what you've committed, including the patch number in your subject line. For example:
-  <pre> From: someone@somewhere.com
- Subject: Patch #9 added - Fixes problem with evaluating ruby strings</pre>
 
 h2. Ideas for contributions
 
