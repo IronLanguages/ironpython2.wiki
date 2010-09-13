@@ -1,7 +1,6 @@
-|_. Getting Started |_. Testing |
-|<a href="#wiki_get_source">Getting the latest source</a>| [[RubySpec]] |
-|<a href="#wiki_building">Building</a>|
-|<a href="#wiki_tips">Tips</a>|
+|<a href="#wiki_get_source">Getting the latest source</a>|
+|<a href="#wiki_building">Building</a> (<a href="#wiki_building-vs">Visual Studio</a>, <a href="#wiki_building-rake">command line</a>, <a href="#wiki_building-mono">Mono</a>)|
+| [[RubySpec]] |
 
 <a name="wiki_get_source"></a>
 h2. Getting the latest source
@@ -17,6 +16,7 @@ h2. Building
 
 <a name="wiki_building-vs"></a>
 h3. Visual Studio
+
 Open the file Ruby.sln in /Merlin/Main/Languages/Ruby and Build the solution
 
 <a name="wiki_building-rake"></a>
@@ -35,6 +35,37 @@ h3. Command line (via rake)
   <pre> rake compile</pre> 
 # And last you may want to run unit tests by running this command
   <pre> rake test</pre> 
+
+<a name="wiki_building-mono"></a>
+h3. Mono
+
+Previously, you had to build Mono from SVN. Instruction is still provided below in case it is needed again. But you can use Mono 1.9 release just fine.
+
+Reference: http://www.mono-project.com/AnonSVN
+<pre>
+svn co svn://anonsvn.mono-project.com/source/trunk/mono 
+svn co svn://anonsvn.mono-project.com/source/trunk/mcs 
+cd mono
+./configure
+make
+make install
+</pre>
+
+If you built Mono from source, make sure pkg-config can find the built Mono. For example: 
+<pre>export PKG_CONFIG_PATH="/opt/mono/lib/pkgconfig"</pre>
+
+Build IronRuby
+
+<pre>
+cd ironruby 
+patch -p0 < patch-mono-r112 
+rake compile mono=1 
+</pre>
+
+And then you can run it with Mono
+<pre>
+mono build/mono_debug/ir.cmd
+</pre>
 
 <a name="wiki_tips"></a>
 h3. Tips
