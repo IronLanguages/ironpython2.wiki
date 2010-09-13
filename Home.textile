@@ -1,1 +1,13 @@
+h2. Getting the latest source
+
+You can use the git command-line client with many Linux distributions, Mac OS, Cygwin, and Windows (msysgit).
+To get the latest code, open a command-prompt and run the following command:
+<pre>
+git clone git://github.com/ironruby/ironruby.git 
+</pre>
+At a later date, to get the latest updates, run the following command in the ironruby directory created above:
+<pre>
+git pull
+</pre>
+
 [[RubySpec]]
