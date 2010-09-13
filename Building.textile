@@ -65,20 +65,16 @@ If you built Mono from source, make sure pkg-config can find the built Mono. For
 
 h3. Build IronRuby
 
-The branch at http://github.com/mletterle/ironruby is likely to work better with Mono as it has "continuous integration for Mono":http://dlrci.colliertech.org/hudson/.
+The branch at http://github.com/casualjim/ironruby is likely to work better with Mono as it has "continuous integration for Mono":http://dlrci.colliertech.org/hudson/.
 
-<pre>git clone git://github.com/mletterle/ironruby.git
+<pre>git clone git://github.com/casualjim/ironruby.git
 cd ironruby
-git checkout -b linux
-git pull origin linux</pre>
+git checkout -b --track linux origin/linux</pre>
 
 Check the status of the continuous integration to see if there are any known build issues. The steps for the build are:
 
 <pre>cd ironruby 
-rake compile mono=1</pre>
-
-On OSX you will need to specify the path to Merlin and Mono (but that just fixed one issue - I'm still trying to get it to build). Something like:
-<pre>rake compile mono=1 MERLIN_ROOT=/path/to/ironruby/Merlin/Main MONO_LIB=/Library/Frameworks/Mono.framework/Versions/2.4/lib/</pre>
+rake compile</pre>
 
 Alternatively you can use the build command that is included in that linux branch. That command will compile IronRuby and deploy it to ~/bin. If you then add ~/bin to your PATH environment variable you can run ironruby files by invoking the command ir my_file.rb. Also the iirb, igem, ... commands are deployed to the ~/bin.
 
@@ -87,7 +83,7 @@ chmod +x build
 ./build</pre>
 
 And then you can run it with Mono
-<pre>mono build/mono_debug/ir.cmd</pre>
+<pre>build/mono_debug/ir</pre>
 
 <a name="wiki_building-tips"></a>
 
