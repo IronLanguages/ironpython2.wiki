@@ -34,13 +34,17 @@ h3. Order of parameters for a [RubyMethod] method:
 # 0 or 1 of BlockParam
 # Remaining user-visible parameters
 
-h4. Declarative approach
+h4. Declarative annotations
 
-# Parameters should be as strongly-typed as possible. For example, use "MutableString arg" if the method takes a String.
-## Do not do the type check imperatively in the code with a cast, even for error handling. The IronRuby engine should throw the right error message if the user passes in an incorrect argument type.
-# Using multiple C# overloads - If a Ruby method accepts either String of Fixnum, use two C# overloads with MutableString and System.Int32. The IronRuby engine will make this visible as a single Ruby method
-# Automatic conversion - the IronRuby engine will automatically call to_s on the object if the parmeter is declared as "[DefaultProtocol]MutableString arg".
-# [NotNull] - The IronRuby engine will throw the appropriate error message if the user passes in nil, but the Ruby method does not allow nil.
+# Parameters should be as strongly-typed as possible. For example, use "MutableString arg" if the Ruby method accepts a Ruby String parameter.
+## Do not do the type check imperatively in the code with a cast, even for error handling. If the C# methods are properly typed, the IronRuby engine should throw the right error message if the user passes in an incorrect argument type.
+# Using multiple C# overloads - If a Ruby method accepts either Ruby String or Fixnum, use two C# overloads with MutableString and System.Int32. The IronRuby engine will make this visible as a single Ruby method
+# Automatic conversion - the IronRuby engine will automatically call to_s on the object if the parmeter is declared as "[DefaultProtocol]MutableString arg". Such standard conversions exist for:
+## String-like objects (String or objects responding to to_s)
+## Fixnum-like objects (Fixnum, or objects responding to to_i)
+## Number-like objects (Fixnum, Bignum, or objects responding to to_i)
+## Float-like objects (Float, or objects responding to to_f)
+# [NotNull] - The IronRuby engine will throw the appropriate error message if the user passes in nil, but the Ruby method does not allow nil. This should also be used with BlockParam if the block is required.
 
 <pre>
 [RubyClass("Fixnum", Extends = typeof(int), Inherits = typeof(Integer))]
