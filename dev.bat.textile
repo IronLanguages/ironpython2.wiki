@@ -1,45 +1,38 @@
 h2. Setup
 
-We recommend you start your developing by running @C:\path\to\Merlin\Main\Languages\Ruby\Scripts\Dev.bat@. This batch file sets up the path, various environment variables, and aliases, which makes it easy to do builds and run tests.
+We recommend you start your developing by running @c:\github\ironruby\Languages\Ruby\Scripts\Dev.bat@. This batch file sets up the path, various environment variables, and aliases, which makes it easy to do builds and run tests.
 
 It is recommended to setup a shortcut to Dev.bat on the desktop that you can just click to quickly get the pre-configured environment. To do this, create a shortcut on the Desktop to cmd.exe (where c:\github\ironruby is the root of your GIT repo) looking like CmdShortcut.png at "http://www.ironruby.net/Support/Images":http://www.ironruby.net/Support/Images. The values of the text fields should be like this:
 
-Target: @C:\Windows\System32\cmd.exe /k "c:\path\to\Merlin\Main\Languages\Ruby\Scripts\Dev.bat"@
+Target: @C:\Windows\System32\cmd.exe /k "c:\github\ironruby\Languages\Ruby\Scripts\Dev.bat"@
 
-Start in: @c:\path\to\Merlin\Main\Languages\Ruby@
+Start in: @c:\github\ironruby\Languages\Ruby@
 
 h2. Understanding the folder layout
 
 This is what the folder structure of the source repo looks like. Aliases for going to specific folders are shown @like this@.
 
-* Root (Referred to as @c:\path\to@ at various places on this wiki)
-** Merlin
-*** Main @r@
-**** Languages
-***** IronPython
-***** *Ruby* @rb@ - ??Contains Ruby.sln??
-****** Libraries.LCA_RESTRICTED - ??The C# sources for the IronRuby core library??
-****** Libs - ??The standard Ruby libraries specific to IronRuby??
-****** Ruby - ??The C# sources of the IronRuby compiler and runtime??
-****** Scripts - ??Contains dev.bat, irtests.bat, etc??
-******* bin - ??Contains igem.bat, etc that are part of the release package??
-****** Tests - ??IronRuby tests for .NET interop??
-*** External.LCA_RESTRICTED
-**** Languages
-***** IronRuby
-****** mspec @mspc@
-******* ironruby-tags
-******* rubyspec
-***** Ruby
-****** redist-libs
-*** Users
-**** [username] - ??User-specific Dev.bat??
-** ndp - ??Acronym for .Net Developer Platform. This contains the components that will ship with the .NET Frameworks.??
-*** fx
-**** src
-***** Core
-****** Microsoft
-******* Scripting - ??Contains Microsoft.Scripting.Core.csproj??
+* Root @r@
+** Solutions - ??Contains Ruby.sln??
+** Languages
+*** *Ruby* @rb@ 
+**** Libraries.LCA_RESTRICTED - ??The C# sources for the IronRuby core library??
+**** Libs - ??Ruby libraries specific to IronRuby??
+**** Ruby - ??The C# sources of the IronRuby compiler and runtime??
+**** Scripts - ??Contains dev.bat, irtests.bat, etc??
+**** bin - ??Contains igem.bat, etc that are part of the release package??
+**** Tests - ??IronRuby tests for .NET interop??
+** Runtime
+*** Microsoft.Scripting - ??Contains Microsoft.Scripting.csproj??
+*** Microsoft.Scripting.Core - ??Contains Microsoft.Scripting.Core.csproj??
+** External.LCA_RESTRICTED
+*** Languages
+**** IronRuby
+***** mspec @mspc@
+****** ironruby-tags
+****** rubyspec
+**** Ruby
+***** redist-libs
 
 h2. Command-line aliases and scripts
 
