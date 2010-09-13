@@ -5,6 +5,7 @@
 | <a href="wiki_building-wiki_tips">Tips</a> |
 
 <a name="wiki_building-vs"></a>
+
 h2. Visual Studio
 
 # Start Visual Studio 2008 Professional or Expresss.
@@ -15,11 +16,13 @@ h2. Visual Studio
 (Note: you may see warnings about @mscorlib@ or @System@ not being found when using VS Express; just ignore those as it doesn't seem to handle conditional references for Silverlight)
 
 <a name="wiki_building-command_line"></a>
+
 h2. Command line
 
 If you have run [[dev.bat]], the @brbd@ alias will build @c:\path\to\Merlin\Main\Languages\Ruby\Ruby.sln@. See @c:\path\to\Merlin\Main\Scripts\Bat\Alias.txt@ for the full list of aliases.
 
 <a name="wiki_building-rake"></a>
+
 h2. Command line (via rake)
 
 # Install the latest Ruby with gems enabled (such as the Ruby One-Click Installer v1.8.6-25 or below)
