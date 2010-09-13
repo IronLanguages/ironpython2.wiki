@@ -56,12 +56,16 @@ h3. Ruby App-compatability testing
 You can try using various Ruby libraries with IronRuby, documenting the steps to use it with IronRuby, documenting how well it works (or does not) on the "IronRuby website":http://www.ironruby.net/Documentation/How_do_I_install_additional_gems%3f, run the unit tests, and finally fix bugs to unblock the app. A few important applications and libraries are:
 
 # Sinatra
+# "ParseTree":http://rubyforge.org/projects/parsetree/
+# Merb
 
 You can find more libraries to try out at "http://www.ruby-lang.org/en/libraries/":http://www.ruby-lang.org/en/libraries/
 
 h3. Writing IronRuby (CLR) samples
 
-We need samples using CLR libraries to spotlight the CLR intergration. Here are some existing C# and VB.Net samples that can be ported to IronRuby. The focus should be on apps that pull together functionality of existing CLR assemblies. Do not spend time on samples like games that might look flashy, but where a lot of the work will be spent on writing the game logic in Ruby, which would not push on the CLR intergration of IronRuby. Also, please add unit tests for the sample so that the IronRuby team can easily keep the sample working even as the IronRuby platform changes. Without unit-tests, it will be hard to keep the sample working, and it might get discarded.
+We need samples using CLR libraries to spotlight the CLR intergration. Here are some existing C# and VB.Net samples that can be ported to IronRuby. The focus should be on apps that pull together functionality of existing CLR assemblies. Do not spend time on samples like games that might look flashy, but where a lot of the work will be spent on writing the game logic in Ruby, which would not push on the CLR intergration of IronRuby. 
+
+Also, please include unit tests for the sample so that the IronRuby team can easily keep the sample working even as the IronRuby platform changes. Without unit-tests, it will be hard to keep the sample working, and it might get discarded.
 
 # "3D Cube animation":http://windowsclient.net/downloads/folders/wpfsamples/entry3739.aspx
 # "SOAP Weather Widget":http://silverlight.net/community/gallerydetail.aspx?cat=sl2
