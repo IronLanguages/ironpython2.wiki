@@ -21,7 +21,9 @@ The steps to contribute a change are:
 
 If you must submit a patch, For details on how to contribute a patch, check out "this post by Scott Hanselman":http://tinyurl.com/2ngeyl. It's written for SourceForge and DasBlog, but the same thing applies to RubyForge and IronRuby.
 
-h2. Ideas for contributions
+h1. Ideas for contributions
+
+Here are some suggestions for areas you can contribute in.
 
 h3. Fixing RubySpec bugs
 
@@ -83,7 +85,7 @@ Also, please include unit tests for the sample so that the IronRuby team can eas
 # "3D Cube animation":http://windowsclient.net/downloads/folders/wpfsamples/entry3739.aspx
 # "SOAP Weather Widget":http://silverlight.net/community/gallerydetail.aspx?cat=sl2
 
-h2. Who is working on what
+h1. Who is working on what
 
 See "the People page":http://www.ironruby.net/About/People for contact information of the contributors
 
