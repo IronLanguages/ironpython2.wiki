@@ -79,5 +79,3 @@ h3. Tips
   <pre> c:\Windows\Microsoft.NET\Framework\v2.0.50727 </pre> 
 * Make sure that resgen.exe is in your PATH environment variable. Default location is:
   <pre> c:\Program Files\Microsoft Visual Studio 8\SDK\v2.0\Bin</pre> 
-
-You can also watch a short 3 minute video with a walk through.
