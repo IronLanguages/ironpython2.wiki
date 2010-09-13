@@ -45,11 +45,12 @@ h3. Command line (via rake)
 <a name="wiki_building-mono"></a>
 h3. Mono
 
-Check the "continuous integration of the Mono build":http://ironruby.colliertech.org/integrity for the status of the latest sources.
+h4. Building the Mono runtime
 
-Previously, you had to build Mono from SVN. Instruction is still provided below in case it is needed again. But you can use Mono 1.9 release just fine.
+You can use Mono 1.9 release just fine. 
 
-Reference: http://www.mono-project.com/AnonSVN
+Previously, you had to build Mono from SVN. Instruction is still provided below in case it is needed again. (Reference: http://www.mono-project.com/AnonSVN)
+
 <pre>
 svn co svn://anonsvn.mono-project.com/source/trunk/mono 
 svn co svn://anonsvn.mono-project.com/source/trunk/mcs 
@@ -62,7 +63,13 @@ make install
 If you built Mono from source, make sure pkg-config can find the built Mono. For example: 
 <pre>export PKG_CONFIG_PATH="/opt/mono/lib/pkgconfig"</pre>
 
-Build IronRuby
+h4. Build IronRuby
+
+The branch at http://github.com/mletterle/ironruby is likely to work better with Mono as it has "continuous integration for Mono":http://ironruby.colliertech.org/integrity. Check the status of the continuous integration to see if there are any known build issues.
+
+<pre>git clone git://github.com/mletterle/ironruby.git</pre>
+
+The steps for the build are:
 
 <pre>
 cd ironruby 
