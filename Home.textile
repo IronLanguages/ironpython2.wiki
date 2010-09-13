@@ -1,5 +1,7 @@
+Welcome to the IronRuby Developer Wiki! Everything here will help you contribute to IronRuby. If you are interested in just using IronRuby, please see the main website at http://ironruby.net.
+
 |<a href="#wiki_get_source">Getting the latest source</a>|
-|<a href="#wiki_building">Building</a> (<a href="#wiki_building-vs">Visual Studio</a>, <a href="#wiki_building-rake">command line</a>, <a href="#wiki_building-mono">Mono</a>)|
+|<a href="#wiki_building">Building</a> (<a href="#wiki_building-vs">Visual Studio (Profession or Express)</a>, <a href="#wiki_building-rake">command line</a>, <a href="#wiki_building-mono">Mono</a>)|
 | [[RubySpec]] |
 | [[Contributing]] |
 
