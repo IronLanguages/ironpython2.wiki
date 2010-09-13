@@ -53,3 +53,7 @@ If you want to avoid using the rake file, here's how to run mspec directly:
 ** Same as "run", but updates the tag-file for a given spec depending on whether it passed or failed.
 
 See your default.mspec for other options.
+
+h2. Debugging RubySpec using Visual Studio
+
+See "this":http://wiki.github.com/ironruby/ironruby#wiki_vs_debugging_rubyspec
