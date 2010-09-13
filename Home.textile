@@ -71,6 +71,14 @@ And then you can run it with Mono
 mono build/mono_debug/ir.cmd
 </pre>
 
+<a name="wiki_tips"></a>
+h3. Tips
+
+* Make sure that csc.exe is in your PATH environment variable. Default location is:
+  <pre> c:\Windows\Microsoft.NET\Framework\v2.0.50727 </pre> 
+* Make sure that resgen.exe is in your PATH environment variable. Default location is:
+  <pre> c:\Program Files\Microsoft Visual Studio 8\SDK\v2.0\Bin</pre> 
+
 <a name="wiki_vs_debugging"></a>
 h3. Debugging with Visual Studio
 
@@ -99,11 +107,3 @@ h4. Debugging Ruby code
 If you want to put breakpoints in Ruby code, make sure to remove the -X:Interpret option and instead add the -D option (which will cause IronRuby to use the debuggable System.Reflection.Emit.AssemblyBuilder instead of the non-debuggable System.Reflection.Emit.DynamicMethod).
 
 "If you want to have a ruby-debug-like-debugger method to insert a VS breakpoint via Ruby code":http://gist.github.com/61605
-
-<a name="wiki_tips"></a>
-h3. Tips
-
-* Make sure that csc.exe is in your PATH environment variable. Default location is:
-  <pre> c:\Windows\Microsoft.NET\Framework\v2.0.50727 </pre> 
-* Make sure that resgen.exe is in your PATH environment variable. Default location is:
-  <pre> c:\Program Files\Microsoft Visual Studio 8\SDK\v2.0\Bin</pre> 
