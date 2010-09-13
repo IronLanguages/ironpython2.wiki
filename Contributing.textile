@@ -1,14 +1,23 @@
+| <a href="#wiki_contributing-contributions_accepted">Parts of the codebase where contributions are accepted</a> |
+| <a href="#wiki_contributing-process">Contributing a patch</a> |
+| <a href="#wiki_contributing-ideas">Ideas for contributions</a> |
+| <a href="#wiki_contributing-task_assignment">Who is working on what</a> |
+
 In order to contribute to IronRuby, you'll need to sign the IronRuby assignment agreement. We ask all contributors to sign this agreement to ensure that a non-exclusive copyright assignment is made to Microsoft so that we can redistribute your contribution.
 
 # Send an email to <a href="mailto:ssiadmin@microsoft.com">ssiadmin</a> and request to be added as a contributor to the IronRuby project.
 # The actual signature process is handled through an online electronic signature tool.
 # Once you've signed the agreement we'll be able to review your code for inclusion in IronRuby.
 
-h2. Parts of the codebase are contributions accepted in
+<a name="wiki_contributing-contributions_accepted"></a>
+
+h2. Parts of the codebase where contributions are accepted
 
 Today we are accepting contributions into the libraries only. This is the IronRuby.Libraries.dll assembly whose sources are in the @Merlin\Main\Languages\Ruby\Libraries.LCA_RESTRICTED@ folder. In the future we will open up contributions to the compiler as well (IronRuby.dll) when we have stabilized the DLR APIs.
 
 Note that a repo called "IronRuby-contrib":http://github.com/ironruby/ironruby-contrib has been set up for community projects that build on top of IronRuby. There is opportunity to contribute in these projects too.
+
+<a name="#wiki_contributing-process"></a>
 
 h2. Contributing a patch
 
@@ -22,6 +31,8 @@ The steps to contribute a change are:
 * Once you get a reply to the email, send a pull request from your github.com fork website.
 
 If you must submit a patch, For details on how to contribute a patch, check out "this post by Scott Hanselman":http://tinyurl.com/2ngeyl. It's written for SourceForge and DasBlog, but the same thing applies to RubyForge and IronRuby.
+
+<a name="#wiki_contributing-ideas"></a>
 
 h1. Ideas for contributions
 
@@ -93,6 +104,9 @@ h3. Miscellaneous
 # "ruby-debug":http://bashdb.sourceforge.net/ruby-debug.html - You can implement this extension building on the "DLR debugging infrastructure":http://feedproxy.google.com/~r/Devhawk/~3/ovF-DSBayEo/MicrosoftScriptingDebugging.aspx. Contact the mailing list for any changes you need in IronRuby.dll.
 # isitironruby.com - Port "http://isitruby19.com/":http://isitruby19.com/ for use with IronRuby.
 # Submit patches to various libraries - "This page":http://ironruby.net/Documentation/Ruby_Standard_Library/Modifications documents changes that need to be made in various libraries. You can review the changes, improve on them, open a bug in the respective project, submit a patch, follow up to ensure that the patch gets accepted, and then report back to the mailing list.
+# Support for loading native extensions (written in C) - "IronClad":http://code.google.com/p/ironclad/ enables using native extensions in IronPython. A similar version could be done for IronRuby.
+
+<a name="#wiki_contributing-task_assignment"></a>
 
 h1. Who is working on what
 
