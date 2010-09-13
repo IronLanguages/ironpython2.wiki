@@ -27,8 +27,9 @@ The steps to contribute a change are:
 * Make your changes on you machine, ensure irtests.bat runs successfully, and commit your changes.
 * If your change uses multiple commits, and the commits are not consecutive (because you pulled new updates from the main ironruby repo), use "git rebase" to make the commits consecutive so that a single "git diff" command can be used to review all the changes together.
 * Push the commits to your fork. This way your name will be the author of the commit in the main IronRuby tree (once they commits are pulled into the main tree). 
-* Send an email requesting a code reivew to <a href="mailto:ironruby-core@rubyforge.org">ironruby-core</a> with a brief description of your commit, a link to the commit website, and also a "git diff" command that can be used to see all the changes you have made. 
-* Once you get a reply to the email, send a pull request from your github.com fork website.
+* Send an email requesting a code reivew to <a href="mailto:ironruby-core@rubyforge.org">ironruby-core</a> with a brief description of your commit, a link to the commit website. 
+* Once you get a reply to the email, send a pull request from your github.com fork website. 
+* The IronRuby team will pull contributions every week or so. An email is generally sent to the mailing list about when this will happen so the contributors can do a fresh pull from irmain into their fork and do any necessary merge conflict resolutions.
 
 If you must submit a patch, For details on how to contribute a patch, check out "this post by Scott Hanselman":http://tinyurl.com/2ngeyl. It's written for SourceForge and DasBlog, but the same thing applies to RubyForge and IronRuby.
 
