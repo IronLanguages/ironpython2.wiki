@@ -1,5 +1,6 @@
 Welcome to the IronRuby Developer Wiki! Everything here will help you contribute to IronRuby. If you are interested in just using IronRuby, please see the main website at "http://ironruby.net":http://ironruby.net.
 
+| "Submit a bug":http://ironruby.net/Support#wiki_bugs|
 |[[Getting the sources]]|
 | [[dev.bat]] - Setting up the dev environment |
 | [[Building]] |
