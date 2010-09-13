@@ -13,30 +13,31 @@ h2. Visual Studio
 # You will get two dialog boxes complaining about source control like VsSourceControlMessage1.png and VsSourceControlMessage2.png at "http://www.ironruby.net/Support/Images":http://www.ironruby.net/Support/Images. Press OK to both.
 # Press "F6" to build the solution.
 
-(Note: you may see warnings about @mscorlib@ or @System@ not being found when using VS Express; just ignore those as it doesn't seem to handle conditional references for Silverlight)
+*Note for VS Express users*: you may see warnings about @mscorlib@ or @System@ not being found when using VS Express; just ignore those as it doesn't seem to handle conditional references for Silverlight. However, because of VS Express's lack of support for build variables, Silverlight builds won't work from the IDE. If you absolutely need to build from the IDE, run "this script":http://github.com/jschementi/ironruby/tree/master/Merlin/Main/Hosts/SilverLight/rewrite-csproj-express.rb to transform the csproj files to work in VS Express. Otherwise, see the section below about building from the command line.
 
 <a name="wiki_building-command_line"></a>
 
 h2. Command line
 
-If you have run [[dev.bat]], the @brbd@ alias will build @c:\path\to\Merlin\Main\Languages\Ruby\Ruby.sln@. See @c:\path\to\Merlin\Main\Scripts\Bat\Alias.txt@ for the full list of aliases.
+If you have run [[dev.bat]], the @brbd@ alias will build @c:\path\to\Merlin\Main\Languages\Ruby\Ruby.sln@. To build for Silverlight, use the @bsd@ alias, which will build @c:\path\to\Merlin\Main\Hosts\Silverlight\Silverlight.sln@. "See Alias.txt for the full list of aliases":http://github.com/ironruby/ironruby/blob/master/Merlin/Main/Scripts/Bat/Alias.txt.
 
 <a name="wiki_building-rake"></a>
 
 h2. Command line (via rake)
 
 # Install the latest Ruby with gems enabled (such as the Ruby One-Click Installer v1.8.6-25 or below)
-# Install required gem. Open a command-prompt and type:
-  <pre> gem install pathname2</pre> 
-  <pre> gem install rake </pre>
+# Install required gem. Open a command-prompt and type:<pre>gem install pathname2 rake</pre>
 # Run [[dev.bat]] to get a nicely configured Command prompt. 
 # To view a list of all available rake targets, run the following command from anywhere under the @Merlin@ directory of the source code:
-  <pre>rake --tasks</pre> 
+<pre>rake --tasks</pre>
 # Run the following command
-  <pre> rake compile</pre> 
+<pre>rake compile</pre>
 
 <a name="wiki_building-mono"></a>
+
 h2. Mono
+
+Instructions for building on Mono:
 
 h3. Building the Mono runtime
 
@@ -44,14 +45,12 @@ You can use Mono 2.2 release just fine.
 
 Previously, you had to build Mono from SVN. Instruction is still provided below in case it is needed again. (Reference: http://www.mono-project.com/AnonSVN)
 
-<pre>
-svn co svn://anonsvn.mono-project.com/source/trunk/mono 
+<pre>svn co svn://anonsvn.mono-project.com/source/trunk/mono 
 svn co svn://anonsvn.mono-project.com/source/trunk/mcs 
 cd mono
 ./configure
 make
-make install
-</pre>
+make install</pre>
 
 If you built Mono from source, make sure pkg-config can find the built Mono. For example: 
 <pre>export PKG_CONFIG_PATH="/opt/mono/lib/pkgconfig"</pre>
@@ -63,30 +62,24 @@ The branch at http://github.com/mletterle/ironruby is likely to work better with
 <pre>git clone git://github.com/mletterle/ironruby.git
 cd ironruby
 git checkout -b linux
-git pull origin linux
-</pre>
+git pull origin linux</pre>
 
 Check the status of the continuous integration to see if there are any known build issues. The steps for the build are:
 
-<pre>
-cd ironruby 
-rake compile mono=1 
-</pre>
+<pre>cd ironruby 
+rake compile mono=1</pre>
 
 Alternatively you can use the build command that is included in that linux branch. That command will compile IronRuby and deploy it to ~/bin. If you then add ~/bin to your PATH environment variable you can run ironruby files by invoking the command ir my_file.rb. Also the iirb, igem, ... commands are deployed to the ~/bin.
 
-<pre>
-cd ironruby
+<pre>cd ironruby
 chmod +x build
-./build
-</pre>
+./build</pre>
 
 And then you can run it with Mono
-<pre>
-mono build/mono_debug/ir.cmd
-</pre>
+<pre>mono build/mono_debug/ir.cmd</pre>
 
 <a name="wiki_tips"></a>
+
 h2. Tips
 
 * Make sure that csc.exe is in your PATH environment variable. Default location is:
