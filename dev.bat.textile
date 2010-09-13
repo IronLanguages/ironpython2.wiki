@@ -17,12 +17,12 @@ This is what the folder structure of the source repo looks like. Aliases for goi
 *** Main @r@
 **** Languages
 ***** IronPython
-***** *Ruby* @rb@ - Contains Ruby.sln
-****** Libraries.LCA_RESTRICTED - The C# sources for the IronRuby core library
-****** Libs - The standard libraries specific to IronRuby
-****** Ruby - The C# sources of the IronRuby compiler and runtime
-****** Scripts - Contains dev.bat
-******* bin - Contains igem.bat, etc
+***** *Ruby* @rb@ - ??Contains Ruby.sln??
+****** Libraries.LCA_RESTRICTED - ??The C# sources for the IronRuby core library??
+****** Libs - ??The standard libraries specific to IronRuby??
+****** Ruby - ??The C# sources of the IronRuby compiler and runtime??
+****** Scripts - ??Contains dev.bat, irtests.bat, etc??
+******* bin - ??Contains igem.bat, etc??
 *** External
 **** Languages
 ***** IronRuby
@@ -32,13 +32,13 @@ This is what the folder structure of the source repo looks like. Aliases for goi
 ***** Ruby
 ****** redist-libs
 *** Users
-**** <username> - User-specific Dev.bat
-** ndp - Acronym for .Net Developer Platform. This contains the components that will ship with the .NET Frameworks.
+**** [username] - ??User-specific Dev.bat??
+** ndp - ??Acronym for .Net Developer Platform. This contains the components that will ship with the .NET Frameworks.??
 *** fx
 **** src
 ***** Core
 ****** Microsoft
-******* Scripting - Contains Microsoft.Scripting.Core.csproj
+******* Scripting - ??Contains Microsoft.Scripting.Core.csproj??
 
 h2. Command-line aliases and scripts
 
