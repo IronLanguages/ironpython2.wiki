@@ -31,7 +31,6 @@ h3. Fixing RubySpec bugs
 
 Fixing bugs in the specs is a good place to start if you are interested in working on the IronRuby sources. Some of the important specs are:
 
-# @mspec core/string@
 # @mspec core/file@
 # @mspec core/array@
 
@@ -57,7 +56,8 @@ h3. Implementing missing libraries
 
 We need implementations for the following libraries:
 
-# OpenSSL - @mspec library/opensll@ should pass without any failures or errors
+# "RSS":http://ironruby.codeplex.com/WorkItem/View.aspx?WorkItemId=1483, "Finalize":http://ironruby.codeplex.com/WorkItem/View.aspx?WorkItemId=1484, "Shell":http://ironruby.codeplex.com/WorkItem/View.aspx?WorkItemId=1486, "WeakRef":http://ironruby.codeplex.com/WorkItem/View.aspx?WorkItemId=1487
+# "win32console":http://ruby.cycnus.de/win32console/ - This is needed by "Cucumber"http://wiki.github.com/aslakhellesoy/cucumber: to print test results in color.
 
 h3. App-compatability testing
 
@@ -72,6 +72,7 @@ You can try various Ruby libraries and applications with IronRuby.
 
 Investigating failures in real Ruby applications and libraries is more useful than fixing RubySpec bugs as it unblocks real scenarios that other users will want to try out. A few important applications and libraries are:
 
+# "Rails":http://www.rubyonrails.org/
 # "RSpec":http://rspec.info/
 # Sinatra
 # Merb
@@ -85,7 +86,7 @@ We need samples using CLR libraries to spotlight the CLR intergration. Here are 
 Also, please include unit tests for the sample so that the IronRuby team can easily keep the sample working even as the IronRuby platform changes. Without unit-tests, it will be hard to keep the sample working, and it might get discarded.
 
 # "3D Cube animation":http://windowsclient.net/downloads/folders/wpfsamples/entry3739.aspx
-# "IronPython cookbook":http://www.ironpython.info/index.php/Contents
+# "IronPython cookbook":http://www.ironpython.info/index.php/Contents - Cookbook samples can be added to the IronRuby Tutorial in @Merlin/Main/Languages/Ruby/Samples/Tutorial/Tutorials/ironruby_tutorial.rb@.
 
 h1. Who is working on what
 
