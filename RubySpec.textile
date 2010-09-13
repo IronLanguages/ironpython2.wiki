@@ -24,6 +24,9 @@ h2. Rake Commands
 
 For a detailed description of tasks run <code>rake --tasks</code> or <code>rake --describe</code>
 
+Since we use MSpec behind all the following rake tasks, understanding MSpec is definitely useful. 
+"http://rubyspec.org":http://rubyspec.org/
+
 * <code>rake mspec:core</code>
 ** Runs the core Ruby specs. <code>rake mspec</code> does the same thing.
 * <code>rake mspec:lang</code>
