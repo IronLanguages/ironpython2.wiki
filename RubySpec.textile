@@ -27,7 +27,7 @@ The @.mspecrc@ that gets copied into your home directory by @dev.bat@ loads @Mer
 
 h2. Details
 
-All path's you call mspec with are attempted relative to the current location, and relative to a prefix, which for IronRuby is @Merlin\External\Languages\IronRuby\mspec\rubyspec@. Mspec also attempts to append @_spec.rb@ to the string you pass in. This is why you can run the Array#append specswith @mspec ci core\array\append@. The long form would be @mspec ci core/array/append_spec.rb@
+All path's you call mspec with are attempted relative to the current location, and relative to a prefix, which for IronRuby is @Merlin\External\Languages\IronRuby\mspec\rubyspec@. Mspec also attempts to append @_spec.rb@ to the string you pass in. This is why you can run the Array#append specs with @mspec ci core\array\append@. The long form would be @mspec ci core/array/append_spec.rb@
 
 h2. Debugging RubySpec using Visual Studio
 
