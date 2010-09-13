@@ -35,3 +35,16 @@ Since we use MSpec behind all the following rake tasks, understanding MSpec is d
 ** Runs the Ruby standard library specs
 * <code>rake baseline</code>
 ** Generate a new baseline against a class. (TODO elaborate!)
+
+h2. Running mspec from the command line
+
+If you want to avoid using the rake file, here's how to run mspec directly:
+
+* <code>mspec run</code>
+** General purpose runner. By default, it does not look at "tags", which means the spec run, no matter what (including "critical" specs: hang interpreter). 
+
+* <code>mspec ci</code>
+** Continuous integration helper. Excludes specs tagged as "fails", "unstable", "incomplete", "critical", and maybe others. Running mspec ci should always pass. This is the equivalent to running IronRuby's "rake mspec".
+
+* <code>mspec tag</code>
+** Same as "run", but updates the tag-file for a given spec depending on whether it passed or failed.
