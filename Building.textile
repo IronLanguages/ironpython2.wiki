@@ -29,13 +29,11 @@ h2. Command line (via rake)
 # Install required gem. Open a command-prompt and type:
   <pre> gem install pathname2</pre> 
   <pre> gem install rake </pre>
-# Run Dev.bat from Merlin\Main\Languages\Ruby\Scripts which will put you into a Visual Studio SDK command prompt. 
-# To view a list of all available rake targets, run the following command from the Merlin\Main\Languages\Ruby directory of the source code:
+# Run [[dev.bat]] to get a nicely configured Command prompt. 
+# To view a list of all available rake targets, run the following command from anywhere under the @Merlin@ directory of the source code:
   <pre>rake --tasks</pre> 
-# Run the following command from the same directory 
+# Run the following command
   <pre> rake compile</pre> 
-
-"Here's a video of getting the IronRuby source code":http://ironruby.rubyforge.org/getting_started/getting_started.htm
 
 <a name="wiki_building-mono"></a>
 h2. Mono
