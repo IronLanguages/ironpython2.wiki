@@ -153,3 +153,7 @@ Daniele Alessandri
 h3. "Silverlight":http://github.com/jschementi/agdlr
 
 Jimmy Schementi
+
+h3. "IRDb (Database wrapper on top of .NET DbProvider model; ActiveRecord adapter coming)":http://github.com/rvernagus/irdb
+
+Ray Vernagus
