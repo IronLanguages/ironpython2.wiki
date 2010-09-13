@@ -123,3 +123,12 @@ c:\rubygems> REM - The failure stats will be printed, but the ir.exe will hang, 
 h3. Cucumber
 
 Chamini Gallage
+
+h3. Magic (IronRuby WinForms DSL)
+
+Thibaut Barrère
+http://github.com/thbar/magic/
+
+h4. IronRuby MVC
+
+Jimmy Schementi, Ivan Porto Carrero
