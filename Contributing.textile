@@ -29,7 +29,7 @@ Important areas:
 # @mspec core/file@
 # @mspec core/array@
 
-Here are the instructions for fixing a typical bug in RubySpec, say in Merlin/core/string/split_spec.rb
+Here are the instructions for fixing a typical bug in RubySpec, say in core/string/split_spec.rb
 
 <pre>
 REM - Make sure the existing tags are correct
@@ -41,8 +41,9 @@ del Merlin\External\Languages\IronRuby\mspec\ironruby-tags\core\string\split_tag
 REM - Now make sure the specs fail with IronRuby
 mspec ci core/string/split
 REM - Now fix the IronRuby sources. See http://wiki.github.com/ironruby/ironruby/modifying-the-sources
-REM - Now run the specs again to see if you have fixed the problem
-REM - Now run all the tests to make sure that nothing else got broken
+REM - Run the specs again to see if you have fixed the problem
+mspec ci core/string/split
+REM - Run all the tests to make sure that nothing else got broken
 irtests
 </pre>
 
@@ -52,9 +53,9 @@ We need implementations for the following libraries:
 
 # OpenSSL - @mspec library/opensll@ should pass without any failures or errors
 
-h3. Ruby App-compatability testing
+h3. App-compatability testing
 
-You can try using various Ruby libraries with IronRuby, documenting the steps to use it with IronRuby, documenting how well it works (or does not) on the "IronRuby website":http://www.ironruby.net/Documentation/How_do_I_install_additional_gems%3f, run the unit tests, and finally fix bugs to unblock the app. A few important applications and libraries are:
+You can try using various Ruby libraries and applications with IronRuby, documenting the steps to use it with IronRuby, documenting how well it works (or does not) on the "IronRuby website":http://www.ironruby.net/Documentation/How_do_I_install_additional_gems%3f, run the unit tests, and finally fix bugs to unblock the app. A few important applications and libraries are:
 
 # Sinatra
 # "ParseTree":http://rubyforge.org/projects/parsetree/
@@ -64,7 +65,7 @@ You can find more libraries to try out at "http://www.ruby-lang.org/en/libraries
 
 h3. Writing IronRuby (CLR) samples
 
-We need samples using CLR libraries to spotlight the CLR intergration. Here are some existing C# and VB.Net samples that can be ported to IronRuby. The focus should be on apps that pull together functionality of existing CLR assemblies. Do not spend time on samples like games that might look flashy, but where a lot of the work will be spent on writing the game logic in Ruby, which would not push on the CLR intergration of IronRuby. 
+We need samples using CLR libraries to spotlight the CLR intergration. Here are some existing C# and VB.Net samples that can be ported to IronRuby. The focus should be on apps that pull together functionality of existing CLR assemblies. Do not spend time on samples like games that might look flashy, but where a lot of the work will be spent on writing the game logic in Ruby which would not push on the CLR intergration of IronRuby. 
 
 Also, please include unit tests for the sample so that the IronRuby team can easily keep the sample working even as the IronRuby platform changes. Without unit-tests, it will be hard to keep the sample working, and it might get discarded.
 
