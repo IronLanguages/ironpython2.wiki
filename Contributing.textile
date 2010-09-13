@@ -34,7 +34,7 @@ h3. Rules to follow when contributing code to the project
 
 <pre>[RubyMethod("*")]
 public static RubyArray/*!*/ Repetition(IList/*!*/ self, int repeat) {
-   if (repeat &lt; 0) {
+   if (repeat > 0) {
       throw RubyExceptions.CreateArgumentError("negative argument");
    }
    ...
