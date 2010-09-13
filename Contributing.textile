@@ -17,7 +17,7 @@ Today we are accepting contributions into the libraries only. This is the IronRu
 
 Note that a repo called "IronRuby-contrib":http://github.com/ironruby/ironruby-contrib has been set up for community projects that build on top of IronRuby. There is opportunity to contribute in these projects too.
 
-<a name="#wiki_contributing-process"></a>
+<a name="wiki_contributing-process"></a>
 
 h2. Contributing a patch
 
@@ -33,7 +33,7 @@ The steps to contribute a change are:
 
 If you must submit a patch, For details on how to contribute a patch, check out "this post by Scott Hanselman":http://tinyurl.com/2ngeyl. It's written for SourceForge and DasBlog, but the same thing applies to RubyForge and IronRuby.
 
-<a name="#wiki_contributing-ideas"></a>
+<a name="wiki_contributing-ideas"></a>
 
 h1. Ideas for contributions
 
