@@ -1,5 +1,9 @@
 The main IronRuby source GIT repo is at "http://github.com/ironruby/ironruby/":http://github.com/ironruby/ironruby/
 
+h2. Downloading the sources
+
+"You can download a zipped copy of the latest IronRuby sources here":http://github.com/ironruby/ironruby/zipball/master
+
 h2. Installing GIT
 
 The following links include resources for installing and using GIT:
