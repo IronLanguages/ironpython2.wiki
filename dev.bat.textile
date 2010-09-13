@@ -2,9 +2,7 @@ h2. Setup
 
 We recommend you start your developing by running @C:\path\to\Merlin\Main\Languages\Ruby\Scripts\Dev.bat@. This batch file sets up the path, various environment variables, and aliases, which makes it easy to do builds and run tests.
 
-It is recommended to setup a shortcut to Dev.bat on the desktop that you can just click to quickly get the pre-configured environment. To do this, create a shortcut on the Desktop to cmd.exe looking like this (where c:\github\ironruby is the root of your GIT repo). 
-
-!http://www.ironruby.net/@api/deki/files/11/=CmdShortcut.png!
+It is recommended to setup a shortcut to Dev.bat on the desktop that you can just click to quickly get the pre-configured environment. To do this, create a shortcut on the Desktop to cmd.exe (where c:\github\ironruby is the root of your GIT repo) looking like CmdShortcut.png at http://www.ironruby.net/Support/Images.
 
 Target:
 <pre>
