@@ -39,3 +39,5 @@ public static RubyArray/*!*/ Repetition(IList/*!*/ self, int repeat) {
    }
    ...
 }</pre>
+
+"Here's a video to see the workflow of a simple bug fix":http://ironruby.rubyforge.org/fixing_a_bug/fixing_a_bug.html
