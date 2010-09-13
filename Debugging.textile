@@ -4,7 +4,6 @@ h2. Simple debugging techinques
 
 You can also use "set_trace_func":http://gist.github.com/74979 for a simple debugging experience.
 
-<a name="wiki_vs_debugging"></a>
 h2. Debugging with Visual Studio
 
 Using Visual Studio allows you to use an IDE to set breakpoints, step into code, etc. This works very well for debugging the IronRuby runtime. Debugging Ruby code works reasonably well, but is a work in progress.
@@ -60,3 +59,12 @@ Hitting F5 should now run the single RubySpec example under VS.
 h3. Attaching to a running process
 
 It is also possible to pause the execution a running app by modifying its code (with a call to "gets" for example, or by using ir.exe interactively) and then attaching the VS debugger to the spawned rubyspec process. This is sometimes quicker than trying to launch the app from inside Visual Studio
+
+h2. Pair debugging with experienced IronRuby developers
+
+Some experienced IronRuby developers may be available to debug a problem with you. Watching over their shoulder can help a newcomer to the code base learn debugging tips and techniques. To make this a fruitful exercise, please follow the following guidelines:
+
+* Send email to "ironruby-core@rubyforge.org":mailto:ironruby-core@rubyforge.org asking if any experienced developer is available to help you
+* Set up a clean repro. Spend time ensuring that it is not a configuration issue, and that the problem can be easily reproduced on other machines. Document detailed information about your platform, version of IronRuby, and the steps to repro the problem.
+* Restrict the problems to pure Ruby code which is known to work with MRI. Ensuring a clean working baseline functionality in MRI ensures that the problem truly in IronRuby. Without a known clean MRI baseline, the problem can be in a component other than IronRuby which you are as well-equipped to diagnose as anyone else.
+* Set up "Live Meeting":http://livemeeting.com on your machine, which will allow you to watch the debugging session.
