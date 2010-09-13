@@ -6,7 +6,7 @@ In order to contribute to IronRuby, you'll need to sign the IronRuby assignment 
 
 h2. Parts of the codebase are contributions accepted in
 
-Today we are accepting contributions into the libraries only. This is the IronRuby.Libraries.dll assembly who sources are in @Merlin\Main\Languages\Ruby\Libraries.LCA_RESTRICTED@. In the future we will open up contributions to the compiler as well (IronRuby.dll) when we have stabilized the DLR APIs.
+Today we are accepting contributions into the libraries only. This is the IronRuby.Libraries.dll assembly whose sources are in the @Merlin\Main\Languages\Ruby\Libraries.LCA_RESTRICTED@ folder. In the future we will open up contributions to the compiler as well (IronRuby.dll) when we have stabilized the DLR APIs.
 
 h2. Contributing a patch
 
