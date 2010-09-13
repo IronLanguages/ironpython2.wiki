@@ -25,7 +25,7 @@ git config --global user.email janedoe@example.com
 
 git clone git@github.com:janedoe/ironruby.git
 cd ironruby
-git remote add irmain http://github.com/ironruby/ironruby.git
+git remote add irmain git://github.com/ironruby/ironruby.git
 git pull irmain master
 </pre>
 
