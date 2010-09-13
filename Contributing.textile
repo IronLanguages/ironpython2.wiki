@@ -85,7 +85,7 @@ We need samples using CLR libraries to spotlight the CLR intergration. Here are 
 Also, please include unit tests for the sample so that the IronRuby team can easily keep the sample working even as the IronRuby platform changes. Without unit-tests, it will be hard to keep the sample working, and it might get discarded.
 
 # "3D Cube animation":http://windowsclient.net/downloads/folders/wpfsamples/entry3739.aspx
-# "Silverlight samples":http://silverlight.net/community/gallerydetail.aspx?cat=sl2
+# "IronPython cookbook":http://www.ironpython.info/index.php/Contents
 
 h1. Who is working on what
 
@@ -103,7 +103,7 @@ h3. RubyGems
 
 Shri Borde, Jirapong Nanta
 
-Instructions for running the unit-tests
+We have reduced the number of instruction from 200+ down to about 20. The current results are "here":http://gist.github.com/92738. Instructions for running the unit-tests:
 
 <pre>
 c:\> REM - unset ruby_opt in case it contains "-rubygems"
