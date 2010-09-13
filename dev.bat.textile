@@ -23,7 +23,7 @@ This is what the folder structure of the source repo looks like. Aliases for goi
 ****** Ruby - ??The C# sources of the IronRuby compiler and runtime??
 ****** Scripts - ??Contains dev.bat, irtests.bat, etc??
 ******* bin - ??Contains igem.bat, etc??
-*** External
+*** External.LCA_RESTRICTED
 **** Languages
 ***** IronRuby
 ****** mspec @mspc@
