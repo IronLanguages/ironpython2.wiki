@@ -39,6 +39,8 @@ h3. Command line (via rake)
 # And last you may want to run unit tests by running this command
   <pre> rake test</pre> 
 
+"Here's a video of getting the IronRuby source code":http://ironruby.rubyforge.org/getting_started/getting_started.htm
+
 <a name="wiki_building-mono"></a>
 h3. Mono
 
