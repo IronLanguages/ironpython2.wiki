@@ -72,7 +72,7 @@ You can try various Ruby libraries and applications with IronRuby.
 
 Investigating failures in real Ruby applications and libraries is more useful than fixing RubySpec bugs as it unblocks real scenarios that other users will want to try out. A few important applications and libraries are:
 
-# "Rails":http://www.rubyonrails.org/
+# "Rails":http://ironruby.net/Documentation/Real_Ruby_Applications/Rails#framework-tests
 # "RSpec":http://rspec.info/
 # Sinatra
 # Merb
@@ -86,7 +86,12 @@ We need samples using CLR libraries to spotlight the CLR intergration. Here are 
 Also, please include unit tests for the sample so that the IronRuby team can easily keep the sample working even as the IronRuby platform changes. Without unit-tests, it will be hard to keep the sample working, and it might get discarded.
 
 # "3D Cube animation":http://windowsclient.net/downloads/folders/wpfsamples/entry3739.aspx
-# "IronPython cookbook":http://www.ironpython.info/index.php/Contents - Cookbook samples can be added to the IronRuby Tutorial in @Merlin/Main/Languages/Ruby/Samples/Tutorial/Tutorials/ironruby_tutorial.rb@.
+# "IronRuby Tutorial":http://blog.jimmy.schementi.com/2009/06/ironruby-tutorial.html - The source is in @Merlin/Main/Languages/Ruby/Samples/Tutorial/Tutorials/ironruby_tutorial.rb@. You can improve the content that already exists, making the flow better, dealing with incorrect user input and making useful suggestions, etc. You can also add more content to it. "IronPython cookbook":http://www.ironpython.info/index.php/Contents - has samples that could be ported over to the Tutorial. As more content is added, you might need more functionality from the framework (@tutorial.rb@). For example, the tutorial does not support checking for prerequisite software. You also add such functionality as needed, thereby gradually improving the framework.
+
+h3. Miscellaneous
+
+# "ruby-debug":http://bashdb.sourceforge.net/ruby-debug.html - You can implement this extension building on the "DLR debugging infrastructure":http://feedproxy.google.com/~r/Devhawk/~3/ovF-DSBayEo/MicrosoftScriptingDebugging.aspx. Contact the mailing list for any changes you need in IronRuby.dll.
+# isitironruby.com - Port "http://isitruby19.com/":http://isitruby19.com/ for use with IronRuby.
 
 h1. Who is working on what
 
@@ -100,7 +105,7 @@ h3. "Rails":http://rubyonrails.org
 
 Jimmy Schementi, Ray Vernagus
 
-Details status about setting up Rails, running the unit tests, etc, is at "http://www.ironruby.net/Documentation/Rails":http://www.ironruby.net/Documentation/Rails.
+Details status about setting up Rails, running the unit tests, etc, is at "http://www.ironruby.net/Documentation/Rails":http://ironruby.net/Documentation/Real_Ruby_Applications/Rails#framework-tests.
 
 h3. "Silverline":http://schementi.com/silverline - Rails and Silverlight integration
 
