@@ -1,6 +1,10 @@
-h2. Getting Started
+|_. Getting Started |_. Testing |
+|<a href="#get_source">Getting the latest source</a>| [[RubySpec]] |
+|<a href="#building">Building</a>|
+|<a href="#tips">Tips</a>|
 
-h3. Getting the latest source
+<a name="get_source"></a>
+h2. Getting the latest source
 
 You can use the git command-line client with many Linux distributions, Mac OS, Cygwin, and Windows (msysgit).
 To get the latest code, open a command-prompt and run the following command:
@@ -8,12 +12,15 @@ To get the latest code, open a command-prompt and run the following command:
 At a later date, to get the latest updates, run the following command in the ironruby directory created above:
 <pre>git pull</pre>
 
-h3. Building
+<a name="building"></a>
+h2. Building
 
-h4. Visual Studio
+<a name="building-vs"></a>
+h3. Visual Studio
 Open the file Ruby.sln in /Merlin/Main/Languages/Ruby and Build the solution
 
-h4. Command line (via rake)
+<a name="building-rake"></a>
+h3. Command line (via rake)
 
 # Install the latest Ruby with gems enabled (such as the Ruby One-Click Installer v1.8.6-25 or below)
 # Install the pathname2 gem. Open a command-prompt and type:
@@ -29,7 +36,8 @@ h4. Command line (via rake)
 # And last you may want to run unit tests by running this command
   <pre> rake test</pre> 
 
-h5. Tips
+<a name="tips"></a>
+h3. Tips
 
 * Make sure that csc.exe is in your PATH environment variable. Default location is:
   <pre> c:\Windows\Microsoft.NET\Framework\v2.0.50727 </pre> 
@@ -37,5 +45,3 @@ h5. Tips
   <pre> c:\Program Files\Microsoft Visual Studio 8\SDK\v2.0\Bin</pre> 
 
 You can also watch a short 3 minute video with a walk through.
-
-[[RubySpec]]
