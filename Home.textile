@@ -21,8 +21,8 @@ h2. Building
 <a name="wiki_building-vs"></a>
 h3. Visual Studio
 
-Open the file Ruby.sln in /Merlin/Main/Languages/Ruby and build the solution
-* Don't open the IronRuby.sln, it's deprecated
+# Open the file Ruby.sln in /Merlin/Main/Languages/Ruby. (Don't open the IronRuby.sln, it's deprecated). You will get two dialog boxes complaining about source control. Press "OK" for both of them.
+# Type "F6" to build the solution.
 
 <a name="wiki_building-rake"></a>
 h3. Command line (via rake)
