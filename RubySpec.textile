@@ -31,4 +31,4 @@ All path's you call mspec with are attempted relative to the current location, a
 
 h2. Debugging RubySpec using Visual Studio
 
-See "this":http://wiki.github.com/ironruby/ironruby#wiki_vs_debugging_rubyspec
+See [[Debugging]]
