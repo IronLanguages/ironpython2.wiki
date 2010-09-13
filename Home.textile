@@ -2,6 +2,7 @@ Welcome to the IronRuby Developer Wiki! Everything here will help you contribute
 
 |[[Getting the sources]]|
 | [[dev.bat]] |
+| [[Building]] |
 |<a href="#wiki_building">Building</a> (<a href="#wiki_building-vs">Visual Studio (Profession or Express)</a>, <a href="#wiki_building-rake">command line</a>, <a href="#wiki_building-mono">Mono</a>)|
 | [[RubySpec]] |
 |<a href="#wiki_vs_debugging">Debugging with VS</a>|
