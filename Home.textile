@@ -45,6 +45,8 @@ h3. Command line (via rake)
 <a name="wiki_building-mono"></a>
 h3. Mono
 
+Check the "continuous integration of the Mono build":http://ironruby.colliertech.org/integrity for the status of the latest sources.
+
 Previously, you had to build Mono from SVN. Instruction is still provided below in case it is needed again. But you can use Mono 1.9 release just fine.
 
 Reference: http://www.mono-project.com/AnonSVN
