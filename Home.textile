@@ -108,7 +108,7 @@ h2. Building
 <a name="wiki_building-vs"></a>
 h3. Visual Studio
 
-# Open the file Ruby.sln in /Merlin/Main/Languages/Ruby. (Don't open the IronRuby.sln, it's deprecated). 
+# Open the file Ruby.sln in /Merlin/Main/Languages/Ruby.
 # You will get two dialog boxes complaining about source control. Press "OK" for both of them.
 !http://www.ironruby.net/@api/deki/files/9/=VsSourceControlMessage1.png!
 !http://www.ironruby.net/@api/deki/files/10/=VsSourceControlMessage2.png!
@@ -121,10 +121,7 @@ h3. Command line (via rake)
 # Install required gem. Open a command-prompt and type:
   <pre> gem install pathname2</pre> 
   <pre> gem install rake </pre>
-# Open up the Visual Studio 2008 Command prompt or, if using Visual Studio Express, run:
-  <pre> PATH=%PATH%;c:\Windows\Microsoft.NET\Framework\v3.5\;C:\Program Files\Microsoft Visual Studio 9\SDK\v3.5\Bin
-
-</pre> 
+# Run Dev.bat from Merlin\Main\Languages\Ruby\Scripts which will put you into a Visual Studio SDK command prompt. 
 # To view a list of all available rake targets, run the following command from the Merlin\Main\Languages\Ruby directory of the source code:
   <pre>rake --tasks</pre> 
 # Run the following command from the same directory 
