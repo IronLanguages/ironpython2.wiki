@@ -2,7 +2,7 @@
 | <a href="#wiki_building-command_line">Command line</a> |
 | <a href="#wiki_building-rake">Rake</a> |
 | <a href="#wiki_building-mono">Mono</a> |
-| <a href="wiki_building-wiki_tips">Tips</a> |
+| <a href="#wiki_building-tips">Tips</a> |
 
 <a name="wiki_building-vs"></a>
 
@@ -86,10 +86,10 @@ chmod +x build
 And then you can run it with Mono
 <pre>mono build/mono_debug/ir.cmd</pre>
 
-<a name="wiki_tips"></a>
+<a name="wiki_building-tips"></a>
 
 h2. Tips
-
+* Make sure ".NET is installed on your machine":http://www.microsoft.com/net/Download.aspx; Windows Vista and Windows 7 have .NET 3.0 and .NET 3.5 preinstalled, respectively. The minimum required version is 2.0 (2.0.50727.42).
 * Make sure that csc.exe is in your PATH environment variable. Default location is:
   <pre> c:\Windows\Microsoft.NET\Framework\v2.0.50727 </pre> 
 * Make sure that resgen.exe is in your PATH environment variable. Default location is:
