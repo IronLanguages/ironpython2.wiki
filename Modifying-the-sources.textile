@@ -29,7 +29,8 @@ Note that if you change the signature of an existing method already marked with 
 h3. Order of parameters for a [RubyMethod] method:
 
 # 0 or more Storage
-# 0 or 1 of either of @RubyContext/*!*/ context@, @RubyClass/*!*/ self@ or @object self@
+# 0 or 1 of either of @RubyContext/*!*/ context@ or @RubyClass/*!*/ self@
+# 1 of @object self@ for instance methods
 # 0 or 1 of BlockParam
 # Remaining user-visible parameters
 
@@ -37,15 +38,34 @@ h4. Declarative approach
 
 # Parameters should be as strongly-typed as possible. For example, use "MutableString arg" if the method takes a String.
 ## Do not do the type check imperatively in the code with a cast, even for error handling. The IronRuby engine should throw the right error message if the user passes in an incorrect argument type.
+# Using multiple C# overloads - If a Ruby method accepts either String of Fixnum, use two C# overloads with MutableString and System.Int32. The IronRuby engine will make this visible as a single Ruby method
 # Automatic conversion - the IronRuby engine will automatically call to_s on the object if the parmeter is declared as "[DefaultProtocol]MutableString arg".
 # [NotNull] - The IronRuby engine will throw the appropriate error message if the user passes in nil, but the Ruby method does not allow nil.
 
-<pre>[RubyMethod("*")]
-public static RubyArray/*!*/ Repetition(IList/*!*/ self, int repeat) {
-   if (repeat < 0) {
-      throw RubyExceptions.CreateArgumentError("negative argument");
-   }
-   ...
-}</pre>
+<pre>
+[RubyClass("Fixnum", Extends = typeof(int), Inherits = typeof(Integer))]
+public static class FixnumOps {
+    ...
+    [RubyMethod("<")]
+    public static bool LessThan(
+        BinaryOpStorage/*!*/ coercionStorage,
+        BinaryOpStorage/*!*/ comparisonStorage,
+        RubyContext/*!*/ context, 
+        object self, 
+        object other) {
+
+        return Protocols.CoerceAndRelate(coercionStorage, comparisonStorage, "<", context, self, other);
+    }
+    ...
+}
+</pre>
 
 "Here's a video to see the workflow of a simple bug fix":http://ironruby.rubyforge.org/fixing_a_bug/fixing_a_bug.html
+
+h2. Validating the changes
+
+The following commands will build and run all the tests that are required to pass.
+
+<pre>brbd
+irtests
+</pre>
