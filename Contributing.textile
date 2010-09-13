@@ -93,6 +93,8 @@ See "the People page":http://www.ironruby.net/About/People for contact informati
 
 If you have your name listed below, please update this page with information about your status (even if it is to say something like "I wont be working on this for the next two weeks..."), if there are tasks you are looking for collaborators, etc.
 
+Also, make sure your project is represented in "ironruby-contrib":http://github.com/ironruby/ironruby-contrib.
+
 h3. "Rails":http://rubyonrails.org
 
 Jimmy Schementi, Ray Vernagus
