@@ -27,6 +27,7 @@ h3. Fixing RubySpec bugs
 Important areas:
 # @mspec core/string@
 # @mspec core/file@
+# @mspec core/array@
 
 Here are the instructions for fixing a typical bug in RubySpec, say in Merlin/core/string/split_spec.rb
 
