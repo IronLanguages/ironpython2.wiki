@@ -1,1 +1,70 @@
-Placeholder
+Here are some suggestions for areas you can contribute in.
+
+h2. Fixing RubySpec bugs
+
+Fixing bugs in the specs is a good place to start if you are interested in working on the IronRuby sources. Some of the important specs are:
+
+# @mspec core/file@
+# @mspec core/array@
+
+Here are the instructions for fixing a typical bug in RubySpec, say in core/string/split_spec.rb
+
+<pre>
+REM - Make sure the existing tags are correct
+mspec ci core/string/split
+REM - Make sure that the RubySpecs are correct by running all the specs (do not use "ci") with MRI
+mspec -tr core/string/split
+REM - Delete the tag file
+del Merlin\External\Languages\IronRuby\mspec\ironruby-tags\core\string\split_tags.txt
+REM - Now make sure the specs fail with IronRuby
+mspec ci core/string/split
+REM - Now fix the IronRuby sources. See http://wiki.github.com/ironruby/ironruby/modifying-the-sources
+REM - Run the specs again to see if you have fixed the problem
+mspec ci core/string/split
+REM - Run all the tests to make sure that nothing else got broken
+irtests
+</pre>
+
+h2. Implementing missing libraries
+
+We need implementations for the following libraries:
+
+# "RSS":http://ironruby.codeplex.com/WorkItem/View.aspx?WorkItemId=1483, "Finalize":http://ironruby.codeplex.com/WorkItem/View.aspx?WorkItemId=1484, "Shell":http://ironruby.codeplex.com/WorkItem/View.aspx?WorkItemId=1486, "WeakRef":http://ironruby.codeplex.com/WorkItem/View.aspx?WorkItemId=1487
+# -"win32console":http://github.com/hotgazpacho/iron-term-ansicolor/ - This is needed by "Cucumber":http://wiki.github.com/aslakhellesoy/cucumber: to print test results in color.- "Cucumber":http://wiki.github.com/aslakhellesoy/cucumber now uses "iron-term-ansicolor":http://github.com/hotgazpacho/iron-term-ansicolor/ when run under IronRuby for color output
+# "fakefs":http://github.com/defunkt/fakefs - Used by "RSpec's":http://github.com/dchelimsky/rspec test suite. Need to get this running first to verify that RSpec 2 runs under IronRuby
+
+h2. App-compatability testing
+
+You can try various Ruby libraries and applications with IronRuby.
+
+* Document the steps to use it with IronRuby, how well it works (or does not), links to IronRuby bugs, etc. at "the IronRuby website":http://www.ironruby.net/Documentation/How_do_I_install_additional_gems%3f
+* Run the unit tests and functionality tests
+* For the bugs found, you could:
+** Fix the IronRuby bugs and send a GIT pull request to the IronRuby mailing list
+** Alternatively, if you do not want to debug and modify the IronRuby sources, you could create a simple stand-alone Ruby repro of the problem and open a bug.
+** Also, some of the failures may be because the app relies on some implementation detail (eg, the order of keys in a Hash is undefined). In such cases, you can submit a patch to the Ruby app to make it work with diferent Ruby implementations.
+
+Investigating failures in real Ruby applications and libraries is more useful than fixing RubySpec bugs as it unblocks real scenarios that other users will want to try out. A few important applications and libraries are:
+
+# "Rails":http://ironruby.net/Documentation/Real_Ruby_Applications/Rails#framework-tests
+# "RSpec":http://rspec.info/
+# Sinatra
+# Merb
+
+You can find more libraries to try out at "http://www.ruby-lang.org/en/libraries/":http://www.ruby-lang.org/en/libraries/ and "The Ruby Toolbox":http://www.ruby-toolbox.com/
+
+h2. Writing IronRuby (CLR) samples
+
+We need samples using CLR libraries to spotlight the CLR intergration. Here are some existing C# and VB.Net samples that can be ported to IronRuby. The focus should be on apps that pull together functionality of existing CLR assemblies. Do not spend time on samples like games that might look flashy, but where a lot of the work will be spent on writing the game logic in Ruby which would not push on the CLR intergration of IronRuby. 
+
+Also, please include unit tests for the sample so that the IronRuby team can easily keep the sample working even as the IronRuby platform changes. Without unit-tests, it will be hard to keep the sample working, and it might get discarded.
+
+# "3D Cube animation":http://windowsclient.net/downloads/folders/wpfsamples/entry3739.aspx
+# "IronRuby Tutorial":http://blog.jimmy.schementi.com/2009/06/ironruby-tutorial.html - The source is in @Merlin/Main/Languages/Ruby/Samples/Tutorial/Tutorials/ironruby_tutorial.rb@. You can improve the content that already exists, making the flow better, dealing with incorrect user input and making useful suggestions, etc. You can also add more content to it. "IronPython cookbook":http://www.ironpython.info/index.php/Contents - has samples that could be ported over to the Tutorial. As more content is added, you might need more functionality from the framework (@tutorial.rb@). For example, the tutorial does not support checking for prerequisite software. You also add such functionality as needed, thereby gradually improving the framework.
+
+h2. Miscellaneous
+
+# "ruby-debug":http://bashdb.sourceforge.net/ruby-debug.html - You can implement this extension building on the "DLR debugging infrastructure":http://feedproxy.google.com/~r/Devhawk/~3/ovF-DSBayEo/MicrosoftScriptingDebugging.aspx. Contact the mailing list for any changes you need in IronRuby.dll.
+# isitironruby.com - Port "http://isitruby19.com/":http://isitruby19.com/ for use with IronRuby.
+# Submit patches to various libraries - "This page":http://ironruby.net/Documentation/Ruby_Standard_Library/Modifications documents changes that need to be made in various libraries. You can review the changes, improve on them, open a bug in the respective project, submit a patch, follow up to ensure that the patch gets accepted, and then report back to the mailing list.
+# Support for loading native extensions (written in C) - "IronClad":http://code.google.com/p/ironclad/ enables using native extensions in IronPython. A similar version could be done for IronRuby.
