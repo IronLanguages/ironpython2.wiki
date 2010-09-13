@@ -1,22 +1,21 @@
-h2. Running RubySpec against IronRuby
+h2. Setup
 
-* Getting RubySpec projects from GitHub
-## Install git: http://code.google.com/p/msysgit/ Make sure in the GIT setup that you click on the radio button labeled "Run Git from the Windows Command Prompt" and Restart your command prompt
-*** Or, if you don't want to install GIT, you can download the tarball of each project using the download button on the corresponding project's page.
-## Navigate to http://github.com/ironruby to see the three GIT projects that you'll need to get: ironruby-tags, mspec, and rubyspec. 
-*** mspec and rubyspec are forks of the main projects so that we can add IronRuby specific tests and potential changes to mspec. The RubySpec committers can pull from these repositories to incorporate our changes. 
-*** ironruby-tags is a project that contains the list of rubyspec specs that we currently exclude to get a clean regression baseline. 
-## Create a directory to hold these projects. I use %USERPROFILE%\dev
-*** Run "git clone #{repository_name}" for each git:// url, or if you don't have Git installed just download the tarball/zip of each project (replace git:// with http://)
-**** in ~\dev\ironruby-tags git://github.com/ironruby/ironruby-tags.git
-**** in ~\dev\mspec run: git://github.com/ironruby/mspec.git
-**** in ~\dev\rubyspec run: git://github.com/ironruby/rubyspec.git
-**** in ~\dev\rubyspec run: git://github.com/ironruby/ironruby.git
-## Once you have those projects in place, There's a file in \Merlin\Main\Languages\Ruby\ called runfirst.cmd. This will create a default configuration file at %USERPROFILE%\.irconfig.rb.
-## If you followed the instructions and created %USERPROFILE%\dev\[ironruby-tags,mspec,rubyspec] you're good to go. If you didn't, you'll need to edit the paths in .irconfig.rb
-## Enable skip verification for projects signed with our public key (run as Administrator):
-*** <code>sn -Vr *,31bf3856ad364e35</code>
-## You can test your setup by running the new regression test baseline rake task:
-*** <code>rake regression</code>
-*** ... and you'll see something like this:
-*** <code>43 types, 1133 files, 3190 examples, 12245 expectations, 0 failures, 0 errors</code>
+# Install git: http://code.google.com/p/msysgit/ Make sure in the GIT setup that you click on the radio button labeled "Run Git from the Windows Command Prompt" and Restart your command prompt
+** Or, if you don't want to install GIT, you can download the tarball of each project using the download button on the corresponding project's page.
+# Navigate to http://github.com/ironruby to see the three GIT projects that you'll need to get: ironruby-tags, mspec, and rubyspec. 
+** mspec and rubyspec are forks of the main projects so that we can add IronRuby specific tests and potential changes to mspec. The RubySpec committers can pull from these repositories to incorporate our changes. 
+** ironruby-tags is a project that contains the list of rubyspec specs that we currently exclude to get a clean regression baseline. 
+# Create a directory to hold these projects. I use %USERPROFILE%\dev
+** Run "git clone #{repository_name}" for each git:// url, or if you don't have Git installed just download the tarball/zip of each project (replace git:// with http://)
+*** in ~\dev\ironruby-tags git://github.com/ironruby/ironruby-tags.git
+*** in ~\dev\mspec run: git://github.com/ironruby/mspec.git
+*** in ~\dev\rubyspec run: git://github.com/ironruby/rubyspec.git
+*** in ~\dev\rubyspec run: git://github.com/ironruby/ironruby.git
+# Once you have those projects in place, There's a file in \Merlin\Main\Languages\Ruby\ called runfirst.cmd. This will create a default configuration file at %USERPROFILE%\.irconfig.rb.
+# If you followed the instructions and created %USERPROFILE%\dev\[ironruby-tags,mspec,rubyspec] you're good to go. If you didn't, you'll need to edit the paths in .irconfig.rb
+# Enable skip verification for projects signed with our public key (run as Administrator):
+** <code>sn -Vr *,31bf3856ad364e35</code>
+# You can test your setup by running the new regression test baseline rake task:
+** <code>rake regression</code>
+** ... and you'll see something like this:
+** <code>43 types, 1133 files, 3190 examples, 12245 expectations, 0 failures, 0 errors</code>
