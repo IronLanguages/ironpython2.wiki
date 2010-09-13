@@ -4,6 +4,7 @@ h2. Installing GIT
 
 The following links include resources for installing and using GIT:
 * "GitHub guide":http://github.com/guides/home
+* "GIT documentation":http://www.kernel.org/pub/software/scm/git/docs/git.html
 * "Cheat sheet":http://cheat.errtheblog.com/s/git
 * "Jimmy's Cheatsheet":http://gist.github.com/55621 
 
