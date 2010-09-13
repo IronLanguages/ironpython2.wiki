@@ -58,8 +58,8 @@ h3. App-compatability testing
 
 You can try using various Ruby libraries and applications with IronRuby, documenting the steps to use it with IronRuby, documenting how well it works (or does not) on the "IronRuby website":http://www.ironruby.net/Documentation/How_do_I_install_additional_gems%3f, run the unit tests, and finally fix bugs to unblock the app. Investigating failures in real Ruby applications and libraries is more useful than fixing RubySpec bugs as it unblocks real scenarios that other users will want to try out. A few important applications and libraries are:
 
+# "RSpec":http://rspec.info/
 # Sinatra
-# "ParseTree":http://rubyforge.org/projects/parsetree/
 # Merb
 
 You can find more libraries to try out at "http://www.ruby-lang.org/en/libraries/":http://www.ruby-lang.org/en/libraries/
