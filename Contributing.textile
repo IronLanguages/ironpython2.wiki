@@ -89,7 +89,7 @@ Investigating failures in real Ruby applications and libraries is more useful th
 # Sinatra
 # Merb
 
-You can find more libraries to try out at "http://www.ruby-lang.org/en/libraries/":http://www.ruby-lang.org/en/libraries/
+You can find more libraries to try out at "http://www.ruby-lang.org/en/libraries/":http://www.ruby-lang.org/en/libraries/ and "The Ruby Toolbox":http://www.ruby-toolbox.com/
 
 h3. Writing IronRuby (CLR) samples
 
