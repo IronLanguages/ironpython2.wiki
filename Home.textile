@@ -24,6 +24,32 @@ You can skip creating a fork if you only want to browse the sources. In that cas
 At a later date, to get the latest updates, run the following command in the ironruby directory created above:
 <pre>git pull</pre>
 
+<a name="wiki_dev_env"></a>
+h2. IronRuby dev environment
+
+<a name="wiki_dev_env-setup"></a>
+h3. Setup
+
+Create a shortcut to cmd.exe looking like this (where c:\github\ironruby is the root of your GIT repo). Dev.bat sets up an environment which makes it easy to do builds and run tests.
+
+!http://www.ironruby.net/@api/deki/files/11/=CmdShortcut.png!
+
+Target:
+<pre>C:\Windows\System32\cmd.exe /k "c:\github\ironruby\Merlin\Main\Languages\Ruby\Scripts\Dev.bat"
+</pre>
+Start in: 
+<pre>c:\github\ironruby\Merlin\Main\Languages\Ruby</pre>
+
+<a name="wiki_dev_env-folders"></a>
+h3. Folder layout
+
+* <Root>
+** Merlin
+** ndp
+
+<a name="wiki_dev_env-shortcuts"></a>
+h3. Shortcuts
+
 <a name="wiki_building"></a>
 h2. Building
 
