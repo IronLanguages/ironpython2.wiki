@@ -10,9 +10,7 @@ For details on how to contribute a patch, check out "this post by Scott Hanselma
 
 h3. Parts of the codebase are contributions accepted in
 
-Today we are accepting contributions into the libraries only (the IronRuby.Libraries.dll assembly). In the future we will open up contributions to the compiler as well (IronRuby.dll) when we have stabilized the DLR APIs.
-
-h4. [[Libraries]]
+Today we are accepting contributions into the libraries only (the IronRuby.Libraries.dll assembly). In the future we will open up contributions to the compiler as well (IronRuby.dll) when we have stabilized the DLR APIs. Take a look at the [[Libraries]] being worked on.
 
 h3. Notify the mailing list when you submit a patch
 
