@@ -19,10 +19,11 @@ This is what the folder structure of the source repo looks like. Aliases for goi
 ***** IronPython
 ***** *Ruby* @rb@ - ??Contains Ruby.sln??
 ****** Libraries.LCA_RESTRICTED - ??The C# sources for the IronRuby core library??
-****** Libs - ??The standard libraries specific to IronRuby??
+****** Libs - ??The standard Ruby libraries specific to IronRuby??
 ****** Ruby - ??The C# sources of the IronRuby compiler and runtime??
 ****** Scripts - ??Contains dev.bat, irtests.bat, etc??
-******* bin - ??Contains igem.bat, etc??
+******* bin - ??Contains igem.bat, etc that are part of the release package??
+****** Tests - ??IronRuby tests for .NET interop??
 *** External.LCA_RESTRICTED
 **** Languages
 ***** IronRuby
@@ -44,9 +45,9 @@ h2. Command-line aliases and scripts
 
 Dev.bat sets up a number of aliases for common tasks like building and running the tests. See @c:\path\to\Merlin\Main\Scripts\Bat\Alias.txt@ for the full list of aliases. Its also includes the scripts folder @c:\path\to\Merlin\Main\Languages\Ruby\Scripts@ in the path. A few of the most useful commands are:
 
-* rb - Go to the Ruby folder
+* rb - Go to the Ruby sources folder
 * brbd - [[Building]] the Debug configuration
-* rbd - Run ir.exe
+* rbx - Run ir.exe
 * mspec - Running specific [[RubySpec]] tests
 * irtests - Running the the full set of tests that are required to pass after [[Modifying the sources]]
 
