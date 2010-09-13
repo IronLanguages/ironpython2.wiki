@@ -31,7 +31,7 @@ h3. Adding a new Ruby library class or method
 # Run @geninit@ to generate C# initialization code into c:\path\to\Merlin\Main\Languages\Ruby\Libraries.LCA_RESTRICTED\Initializers.Generated.cs.
 # Compile again
 
-Note that if you change the signature of an existing method already marked with RubyMethodAttribute, compilation will fail as Initializers.Generated.cs will have initialization code for the old signature. In this case, you can edit the initialization code by hand to match the new signature. However, an easier solution is to delete all the contents of Initializers.Generated.cs, compile, run geninit, and compile again. This requires an extra compilation step, but avoids the manual updating of the initialization code.
+Note that if you change the signature of an existing method already marked with RubyMethodAttribute, compilation will fail as Initializers.Generated.cs will have initialization code for the old signature. In this case, you can edit the initialization code by hand to match the new signature. However, an easier solution is to delete all the contents of Initializers.Generated.cs (<b>but not the file itself</b>), compile, run geninit, and compile again. This requires an extra compilation step, but avoids the manual updating of the initialization code.
 
 h3. Order of parameters for a [RubyMethod] method:
 
