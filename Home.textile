@@ -108,7 +108,7 @@ If you want to put breakpoints in Ruby code, make sure to remove the -X:Interpre
 <a name="wiki_vs_debugging_rubyspec"></a>
 h4. Debugging a single RubySpec example
 
-The most common way of running a rubyspec is to use the "rake mspec" task.  Unfortunately this runs "mspec ci", which spawns a new process for each rubyspec - this allows two things: mspec can be run under one ruby implementation, while the rubyspec in question is executed by another and also it ensures a clean encapsulation of a rubyspec execution with no danger of being dirtied by a previous spec.  This makes it difficult to debug because the VS debugger attaches to the initial "mspec ci" process rather than the one that is actually executing the spec.
+The most common way of running a rubyspec is to use the "rake mspec" task.  Unfortunately this runs "mspec ci", which spawns a new process to run the actual specs - this allows mspec can be run under one ruby implementation, while the rubyspec in question is executed by another.  This makes it difficult to debug because the VS debugger attaches to the initial "mspec ci" process rather than the one that is actually executing the spec.
 
 It is possible to pause the execution of the rubyspec, by modifying its code (with a call to gets for example) and then attaching the VS debugger to the spawned rubyspec process.
 
@@ -116,7 +116,11 @@ A better solution is to use the mspec-run command, since this does not spawn new
 
 <pre>SET RUBY_EXE=/path/to/your/ir.exe</pre>
 
-I haven't checked but I am pretty sure it will be happier if you use forward slashes.
+If you are running ir.exe with options e.g. -X:Interpret, you also need to set another variable:
+
+<pre> SET RUBY_OPTIONS="-options"</pre>
+
+I haven't checked but I am pretty sure RUBY_EXE will be happier if you use forward slashes.
 
 Once you have done this you can test whether mspec-run is going to work...
 
