@@ -43,8 +43,20 @@ Start in:
 <a name="wiki_dev_env-folders"></a>
 h3. Folder layout
 
-* <Root>
+This is what the folder structure of the source repo looks like.
+* Root (eg: c:\github\ironruby)
 ** Merlin
+*** Main [ r ]
+**** Languages
+***** IronPython
+***** *Ruby* [ rb ]
+*** External
+**** Languages
+***** IronRuby
+****** mspec [ mspc ]
+***** Ruby
+****** redist-libs
+*** Users
 ** ndp
 
 <a name="wiki_dev_env-shortcuts"></a>
