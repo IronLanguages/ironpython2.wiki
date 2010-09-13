@@ -143,7 +143,7 @@ h3. "IRDb (Database wrapper on top of .NET DbProvider model; ActiveRecord adapte
 
 |{background:#ddd}. Project State: Alpha|
 |{background:#ddd}. Developer(s): "Ray Vernagus":http://github.com/rvernagus|
-|{background:#ddd}. A Ruby wrapper on top of the ".NET Data Provider Model.":http://msdn.microsoft.com/en-us/library/a6cd7c08.aspx This wrapper will become the basis for an ActiveRecord adapter giving IronRuby developers the ability to use the ActiveRecord gem with their choice of database.|
+|{background:#ddd}. A 100% Ruby wrapper on top of the ".NET Data Provider Model.":http://msdn.microsoft.com/en-us/library/a6cd7c08.aspx This wrapper will become the basis for an ActiveRecord adapter giving IronRuby developers the ability to use the ActiveRecord gem with their choice of database.|
 
 h3. "OpenSSL":http://www.ruby-doc.org/stdlib/libdoc/openssl/rdoc/index.html
 
