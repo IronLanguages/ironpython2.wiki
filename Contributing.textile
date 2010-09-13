@@ -135,3 +135,13 @@ http://github.com/thbar/magic/
 h4. IronRuby MVC
 
 Jimmy Schementi, Ivan Porto Carrero
+
+h3. Hpricot
+
+Daniele Alessandri
+http://github.com/nrk/ironruby-hpricot/
+
+h3. Json
+
+Daniele Alessandri
+http://github.com/nrk/ironruby-json/
