@@ -148,9 +148,13 @@ h3. "Hpricot":http://github.com/nrk/ironruby-hpricot/
 
 Daniele Alessandri
 
+Status: the master branch (compatible with Hpricot 0.6.164) and the 0.7_experimental branch (compatible with Hpricot 0.8.1) in the repository both pass all the tests of the original Hpricot test suite, what is left is a major clean up and some refinements to the code.
+
 h3. "Json":http://github.com/nrk/ironruby-json
 
 Daniele Alessandri
+
+Status: it somewhat works but needs to be tested, so bugs are expected at this stage. A rewriting of the original definition file for Ragel is planned to improve the C# code of the ParserEngine class which currently is not so object oriented.
 
 h3. "Silverlight":http://github.com/jschementi/agdlr
 
