@@ -1,5 +1,7 @@
 Welcome to the IronRuby Developer Wiki! Everything here will help you contribute to IronRuby. If you are interested in just using IronRuby, please see the main website at "http://ironruby.net":http://ironruby.net.
 
+The Coordinators of this project are responsible for managing contributions. The Coordinators are not granting, and will not grant, any IP rights to code or other material contributed to this project. The IP rights to each particular contribution are granted to you by the contributor under the Apache 2.0 license.
+
 | "Submit a bug":http://ironruby.net/Support#wiki_bugs|
 |[[Getting the sources]]|
 | [[dev.bat]] - Setting up the dev environment |
