@@ -9,14 +9,22 @@
 h2. Building from Visual Studio 2010
 
 # Start Visual Studio 2010.
-# Open the @c:\path\to\Solutions\Ruby.sln@ solution file if you want to build/work on IronRuby,
-# @c:\path\to\Solutions\IronPython.sln@ solution file if you want to build/work on IronPython,
-# or @c:\path\to\Solutions\IronStudio.sln@ if you want to build IronRuby and IronPython Tools for Visual Studio.
+# Open 
+** @c:\path\to\Solutions\Ruby.sln@ solution file if you want to build/work on IronRuby,
+** @c:\path\to\Solutions\IronPython.sln@ solution file if you want to build/work on IronPython, or 
+** @c:\path\to\Solutions\IronStudio.sln@ if you want to build IronRuby and IronPython Tools for Visual Studio.
 
 # You will get two dialog boxes complaining about source control like VsSourceControlMessage1.png and VsSourceControlMessage2.png at "http://www.ironruby.net/Support/Images":http://www.ironruby.net/Support/Images. Press OK to both.
 # Press "F6" to build the solution.
 
 *Note for VS Express users*: you may see warnings about @mscorlib@ or @System@ not being found when using VS Express; just ignore those as it doesn't seem to handle conditional references for Silverlight. However, this means that Silverlight builds won't work from the IDE. If you absolutely need to build from the IDE, run "this script":http://github.com/jschementi/ironruby/tree/master/Merlin/Main/Hosts/SilverLight/rewrite-csproj-express.rb to transform the csproj files to work in VS Express. Otherwise, see the section below about building from the command line.
+
+If you want to launch a Visual Studio instance that loads IronRuby or IronPython Tools that you've just built follow these steps:
+# Select IronRubyTools or IronPythonTools project as a "startup project" (doesn't matter which one, either of them launches VS with both languages enabled). 
+# Open Properties page of the selected project (Alt+Enter or from context menu). 
+# In Debug tab select "Start external program" as the Atart Action and enter the path to devenv.exe, something like @C:\Program Files\Microsoft Visual Studio 10.0\Common7\IDE\devenv.exe@.
+# In Command line arguments type @/rootsuffix Exp@. This makes the VS use a separate registry hive for all its settings. If something goes wrong with the integration code your main VS installation remains intact.
+# Hit Ctrl+F5 to launch the VS or F5 if you want to attach debugger right away. Note that the debugger loads a lots of symbols for VS when you attach it so it's gonna take a while.
 
 <a name="wiki_building-command_line"></a>
 
