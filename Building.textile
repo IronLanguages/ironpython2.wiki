@@ -23,7 +23,7 @@ If you want to launch a Visual Studio instance that loads IronRuby or IronPython
 # Select IronRubyTools or IronPythonTools project as a "startup project" (doesn't matter which one, either of them launches VS with both languages enabled). 
 # Open Properties page of the selected project (Alt+Enter or from context menu). 
 # In Debug tab select "Start external program" as the Start Action and enter the path to devenv.exe, something like @C:\Program Files\Microsoft Visual Studio 10.0\Common7\IDE\devenv.exe@.
-# In Command line arguments type @/rootsuffix Exp@. This makes the VS use a separate registry hive for all its settings. If something goes wrong with the integration code your main VS installation remains intact.
+# Type @/rootsuffix Exp@ to the Command line arguments textbox. This makes the VS use a separate registry hive for all its settings. If something goes wrong with the integration code your main VS installation remains intact.
 # Hit Ctrl+F5 to launch the VS or F5 if you want to attach debugger right away. Note that the debugger loads a lots of symbols for VS when you attach it so it's gonna take a while.
 
 <a name="wiki_building-command_line"></a>
