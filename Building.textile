@@ -19,15 +19,32 @@ h2. Visual Studio
 
 h2. Command line
 
-If you have run [[dev.bat]]:<pre>brbd</pre>This is an alias for @msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Debug@. "See Alias.txt for the full list of aliases":http://github.com/ironruby/ironruby/blob/master/Merlin/Main/Scripts/Bat/Alias.txt.
+@msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Debug@
 
-h3. Silverlight 
+produces a debug build for .NET Framework 4.0,
 
-You must have Silverlight installed to build for it. If not, you can "install it from here":http://go.microsoft.com/fwlink/?LinkID=150228. Note: this is the developer version of Silverlight, which has more descriptive error messages.
+@msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Release@
 
-To build for Silverlight:<pre>bsd</pre>This is an alias for @msbuild c:\path\to\Merlin\Main\Hosts\Silverlight\Silverlight.sln /p:Configuration="Silverlight Debug" /p:SilverlightPath="C:\Program Files\Microsoft Silverlight\3.0.40624.0"@.
+produces a release build for .NET Framework 4.0,
 
-If you see a strange build error, then you probably have a newer/older version of Silverlight than the sources expect. To correc this, supply your machine's path to Silverlight:<pre>bsd /p:SilverlightPath="C:\Program Files\Microsoft Silverlight\3.0.40723.0"</pre>And feel free to "submit a patch":http://wiki.github.com/ironruby/ironruby/contributing#wiki_contributing-process to "Alias.txt":http://github.com/ironruby/ironruby/blob/master/Merlin/Main/Scripts/Bat/Alias.txt so this can get fixed.
+@msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Silverlight4Debug@
+
+produces a debug build for Silverlight 4,
+
+@msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Silverlight4Release@
+
+produces a release build for Silverlight 4,
+
+@msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Silverlight3Debug@
+
+produces a debug build for Silverlight 3, which is what you need for Windows Phone 7,
+
+@msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Silverlight3Release@
+
+produces a release build for Silverlight 3/WP7,
+
+For most of these commands you can find an alias defined in Alias.txt:
+"See Alias.txt for the full list of aliases":http://github.com/ironruby/ironruby/blob/master/Scripts/Bat/Alias.txt.
 
 <a name="wiki_building-mono"></a>
 
