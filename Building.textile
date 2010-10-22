@@ -19,7 +19,7 @@ h2. Visual Studio
 
 h2. Command line
 
-cd to the c:\path\to\Solutions directory.
+Change the working directory to c:\path\to\Solutions and run one of the following commands:
 
 @msbuild Ruby.sln /p:Configuration=Debug@
 
