@@ -19,7 +19,7 @@ h2. Visual Studio
 
 h2. Command line
 
-If you have run [[dev.bat]]:<pre>brbd</pre>This is an alias for @msbuild c:\path\to\Merlin\Main\Languages\Ruby\Ruby.sln /p:Configuration=Debug@. "See Alias.txt for the full list of aliases":http://github.com/ironruby/ironruby/blob/master/Merlin/Main/Scripts/Bat/Alias.txt.
+If you have run [[dev.bat]]:<pre>brbd</pre>This is an alias for @msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Debug@. "See Alias.txt for the full list of aliases":http://github.com/ironruby/ironruby/blob/master/Merlin/Main/Scripts/Bat/Alias.txt.
 
 h3. Silverlight 
 
@@ -28,18 +28,6 @@ You must have Silverlight installed to build for it. If not, you can "install it
 To build for Silverlight:<pre>bsd</pre>This is an alias for @msbuild c:\path\to\Merlin\Main\Hosts\Silverlight\Silverlight.sln /p:Configuration="Silverlight Debug" /p:SilverlightPath="C:\Program Files\Microsoft Silverlight\3.0.40624.0"@.
 
 If you see a strange build error, then you probably have a newer/older version of Silverlight than the sources expect. To correc this, supply your machine's path to Silverlight:<pre>bsd /p:SilverlightPath="C:\Program Files\Microsoft Silverlight\3.0.40723.0"</pre>And feel free to "submit a patch":http://wiki.github.com/ironruby/ironruby/contributing#wiki_contributing-process to "Alias.txt":http://github.com/ironruby/ironruby/blob/master/Merlin/Main/Scripts/Bat/Alias.txt so this can get fixed.
-
-<a name="wiki_building-rake"></a>
-
-h2. Command line (via rake)
-
-# Install the latest Ruby with gems enabled (such as the Ruby One-Click Installer v1.8.6-25 or below)
-# Install required gem. Open a command-prompt and type:<pre>gem install pathname2 rake</pre>
-# Run [[dev.bat]] to get a nicely configured Command prompt. 
-# To view a list of all available rake targets, run the following command from anywhere under the @Merlin@ directory of the source code:
-<pre>rake --tasks</pre>
-# Run the following command
-<pre>rake compile</pre>
 
 <a name="wiki_building-mono"></a>
 
