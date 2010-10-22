@@ -8,8 +8,8 @@
 
 h2. Visual Studio
 
-# Start Visual Studio 2008 Professional or Expresss.
-# Open the @c:\path\to\Merlin\Main\Languages\Ruby\Ruby.sln@ solution file
+# Start Visual Studio 2010.
+# Open the @c:\path\to\Solutions\Ruby.sln@ solution file
 # You will get two dialog boxes complaining about source control like VsSourceControlMessage1.png and VsSourceControlMessage2.png at "http://www.ironruby.net/Support/Images":http://www.ironruby.net/Support/Images. Press OK to both.
 # Press "F6" to build the solution.
 
