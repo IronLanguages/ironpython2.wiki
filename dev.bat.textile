@@ -33,10 +33,10 @@ This is what the folder structure of the source repo looks like. Aliases for goi
 ****** rubyspec
 **** Ruby
 ***** redist-libs
-***** Ruby19 - ?? The latest MRI ??
+***** Ruby19 - ??The latest MRI??
 **** IronPython
-**** CPython - ?? needed for building IronPython's documentation (CHM file), should ba removed as soon as IronPython is able to build it on its own ??
-** Tools\IronStudio - ?? Contains IronRuby and IronPython VS integration ??
+**** CPython - ??needed for building IronPython's documentation (CHM file), should ba removed as soon as IronPython is able to build it on its own??
+** Tools\IronStudio - ??Contains IronRuby and IronPython VS integration??
 
 h2. Command-line aliases and scripts
 
