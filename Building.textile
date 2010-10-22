@@ -49,7 +49,7 @@ produces a debug build for Silverlight 3, which is what you need for Windows Pho
 produces a release build for Silverlight 3/WP7,
 
 If the build is successful the binaries are stored in C:\path\to\bin\{ConfigurationName}
-The same commands applied on IronPython.sln will build a corresponding flavor of IronPython.
+The same commands applied on IronPython.sln build flavors of IronPython.
 
 You can find an alias defined in "Alias.txt":http://github.com/ironruby/ironruby/blob/master/Scripts/Bat/Alias.txt for most of these commands.
 
