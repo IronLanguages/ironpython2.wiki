@@ -19,27 +19,29 @@ h2. Visual Studio
 
 h2. Command line
 
-@msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Debug@
+cd to the c:\path\to\Solutions directory.
+
+@msbuild Ruby.sln /p:Configuration=Debug@
 
 produces a debug build for .NET Framework 4.0,
 
-@msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Release@
+@msbuild Ruby.sln /p:Configuration=Release@
 
 produces a release build for .NET Framework 4.0,
 
-@msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Silverlight4Debug@
+@msbuild Solutions\Ruby.sln /p:Configuration=Silverlight4Debug@
 
 produces a debug build for Silverlight 4,
 
-@msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Silverlight4Release@
+@msbuild Ruby.sln /p:Configuration=Silverlight4Release@
 
 produces a release build for Silverlight 4,
 
-@msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Silverlight3Debug@
+@msbuild Ruby.sln /p:Configuration=Silverlight3Debug@
 
 produces a debug build for Silverlight 3, which is what you need for Windows Phone 7,
 
-@msbuild c:\path\to\Solutions\Ruby.sln /p:Configuration=Silverlight3Release@
+@msbuild Ruby.sln /p:Configuration=Silverlight3Release@
 
 produces a release build for Silverlight 3/WP7,
 
