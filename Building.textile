@@ -6,10 +6,13 @@
 
 <a name="wiki_building-vs"></a>
 
-h2. Visual Studio
+h2. Building from Visual Studio 2010
 
 # Start Visual Studio 2010.
-# Open the @c:\path\to\Solutions\Ruby.sln@ solution file
+# Open the @c:\path\to\Solutions\Ruby.sln@ solution file if you want to build/work on IronRuby,
+# @c:\path\to\Solutions\IronPython.sln@ solution file if you want to build/work on IronPython,
+# or @c:\path\to\Solutions\IronStudio.sln@ if you want to build IronRuby and IronPython Tools for Visual Studio.
+
 # You will get two dialog boxes complaining about source control like VsSourceControlMessage1.png and VsSourceControlMessage2.png at "http://www.ironruby.net/Support/Images":http://www.ironruby.net/Support/Images. Press OK to both.
 # Press "F6" to build the solution.
 
