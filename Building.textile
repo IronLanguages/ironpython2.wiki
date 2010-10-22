@@ -16,7 +16,7 @@ h2. Building from Visual Studio 2010
 # You will get two dialog boxes complaining about source control like VsSourceControlMessage1.png and VsSourceControlMessage2.png at "http://www.ironruby.net/Support/Images":http://www.ironruby.net/Support/Images. Press OK to both.
 # Press "F6" to build the solution.
 
-*Note for VS Express users*: you may see warnings about @mscorlib@ or @System@ not being found when using VS Express; just ignore those as it doesn't seem to handle conditional references for Silverlight. However, this means that Silverlight builds won't work from the IDE. If you absolutely need to build from the IDE, run "this script":http://github.com/jschementi/ironruby/tree/master/Merlin/Main/Hosts/SilverLight/rewrite-csproj-express.rb to transform the csproj files to work in VS Express. Otherwise, see the section below about building from the command line.
+*Note for VS Express users*: you may see warnings about @mscorlib@ or @System@ not being found when using VS Express; just ignore those as it doesn't seem to handle conditional references for Silverlight. However, this means that Silverlight builds won't work from the IDE. If you absolutely need to build from the IDE, run "this script":http://github.com/jschementi/ironruby/tree/master/Hosts/SilverLight/rewrite-csproj-express.rb to transform the csproj files to work in VS Express. Otherwise, see the section below about building from the command line.
 
 If you want to launch a Visual Studio instance that loads IronRuby or IronPython Tools that you've just built follow these steps:
 # Select IronRubyTools or IronPythonTools project as a "startup project" (doesn't matter which one, either of them launches VS with both languages enabled). 
@@ -101,7 +101,7 @@ git checkout -b linux --track origin/linux</pre>
 Check the status of the continuous integration to see if there are any known build issues. The steps for the build are:
 
 <pre>
-rake compile MERLIN_ROOT=/path/to/ironruby/Merlin/Main MONO_LIB=/Library/Frameworks/Mono.framework/Versions/current/lib/ configuration=release</pre>
+rake compile DLR_ROOT=/path/to/ironruby MONO_LIB=/Library/Frameworks/Mono.framework/Versions/current/lib/ configuration=release</pre>
 
 Alternatively you can use the build command that is included in that linux branch. That command will compile IronRuby and deploy it to ~/bin. If you then add ~/bin to your PATH environment variable you can run ironruby files by invoking the command ir my_file.rb. Also the iirb, igem, ... commands are deployed to the ~/bin.
 
@@ -113,11 +113,11 @@ And then you can run it with Mono
 <pre>build/mono_debug/ir</pre>
 
 To create a package, run
-<pre>rake package:ironruby MERLIN_ROOT=/your/path/to/ironruby/Merlin/Main configuration=release</pre>
-This will create a ready to use ironruby setup under MERLIN_ROOT/../../dist/ironruby
+<pre>rake package:ironruby DLR_ROOT=/your/path/to/ironruby configuration=release</pre>
+This will create a ready to use ironruby setup under DLR_ROOT/../../dist/ironruby
 
 As of 2009/12/16, you'd need to 
-* export MERLIN_ROOT because test.rake fails to pick up MERLIN_ROOT from the command line causing the build to fail on line 16 (<code>require "#{ENV['MERLIN_ROOT']}/Languages/Ruby/Scripts/irtests"</code>).
+* export DLR_ROOT because test.rake fails to pick up DLR_ROOT from the command line causing the build to fail on line 16 (<code>require "#{ENV['DLR_ROOT']}/Languages/Ruby/Scripts/irtests"</code>).
 * Remove references to IronPython binaries which for some reason unknown are present in package:ironruby (which seems to be identical to package:ironpython). Comment lines 38, 42 and 47 and uncomment line 39.
 
 As of 2010/01/18 these fixes no longer seem to be required if you're building against http://github.com/ironruby/ironruby rather than http://github.com/casualjim/ironruby.
@@ -125,8 +125,6 @@ As of 2010/01/18 these fixes no longer seem to be required if you're building ag
 <a name="wiki_building-tips"></a>
 
 h2. Tips
-* Make sure ".NET is installed on your machine":http://www.microsoft.com/net/Download.aspx; Windows Vista and Windows 7 have .NET 3.0 and .NET 3.5 preinstalled, respectively. The minimum required version is 2.0 (2.0.50727.42).
+* Make sure ".NET 4.0 is installed on your machine":http://www.microsoft.com/net/Download.aspx.
 * Make sure that csc.exe is in your PATH environment variable. Default location is:
-  <pre> c:\Windows\Microsoft.NET\Framework\v2.0.50727 </pre> 
-* Make sure that resgen.exe is in your PATH environment variable. Default location is:
-  <pre> c:\Program Files\Microsoft Visual Studio 8\SDK\v2.0\Bin</pre> 
+  <pre> c:\Windows\Microsoft.NET\Framework\v4.0.30319</pre> 
