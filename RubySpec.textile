@@ -1,12 +1,12 @@
-"RubySpec":http://rubyspec.org/ is a project to write a complete, executable specification for the Ruby programming language. The IronRuby GIT repo includes a copy of the RubySpec tests, including the MSpec test framework, under @Merlin\External.LCA_RESTRICTED\Languages\IronRuby\mspec@. This makes it easy to modify existing tests or write new tests, and fix the bugs in the IronRuby sources, all in a single commit to the IronRuby repo. 
+"RubySpec":http://rubyspec.org/ is a project to write a complete, executable specification for the Ruby programming language. The IronRuby GIT repo includes a copy of the RubySpec tests, including the MSpec test framework, under @External.LCA_RESTRICTED\Languages\IronRuby\mspec@. This makes it easy to modify existing tests or write new tests, and fix the bugs in the IronRuby sources, all in a single commit to the IronRuby repo. 
 
-The repo also includes tags in @Merlin\External.LCA_RESTRICTED\Languages\IronRuby\mspec\ironruby-tags@ to disable tests which are known to fail with IronRuby, which should allow clean runs against IronRuby. A developer who is adding features to IronRuby is responsible for updating the tags to establish a new baseline.
+The repo also includes tags in @External.LCA_RESTRICTED\Languages\IronRuby\mspec\ironruby-tags-19@ to disable tests which are known to fail with IronRuby, which should allow clean runs against IronRuby. A developer who is adding features to IronRuby is responsible for updating the tags to establish a new baseline.
 
 The IronRuby team periodically pushes any RubySpec changes done in the IronRuby repo back to the main RubySpec repo, ensuring that the changes are shared across the larger Ruby community.
 
 h2. Running RubySpec against IronRuby
 
-To validate an IronRuby build, you should run @irtests@ which builds all the components and runs all the tests, including RubySpec. The information below is more information about just the RubySpec tests as it is the major component of all the tests that are run by @irtests.
+To validate an IronRuby build, you should run @irtests@ which builds all the components and runs all the tests, including RubySpec, RubyGems, and RoR 3 test suites. The information below is more information about just the RubySpec tests as it is the major component of all the tests that are run by @irtests.
 
 Here are some example commands for common RubySpec commands:
 
