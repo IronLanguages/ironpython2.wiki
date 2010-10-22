@@ -20,7 +20,7 @@ h2. Building from Visual Studio 2010
 
 <a name="wiki_building-command_line"></a>
 
-h2. Build IronRuby binaries using msbuild command line tool
+h2. Build IronRuby or IronPython binaries using msbuild command line tool
 
 Change the working directory to c:\path\to\Solutions and run one of the following commands:
 
@@ -49,6 +49,7 @@ produces a debug build for Silverlight 3, which is what you need for Windows Pho
 produces a release build for Silverlight 3/WP7,
 
 If the build is successful the binaries are stored in C:\path\to\bin\{ConfigurationName}
+The same commands applied on IronPython.sln will build a corresponding flavor of IronPython.
 
 You can find an alias defined in "Alias.txt":http://github.com/ironruby/ironruby/blob/master/Scripts/Bat/Alias.txt for most of these commands.
 
