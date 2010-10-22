@@ -47,7 +47,7 @@ produces a release build for Silverlight 3/WP7,
 
 If the build is successful the binaries are stored in C:\path\to\bin\{ConfigurationName}
 
-For most of these commands you can find an alias defined in "Alias.txt":http://github.com/ironruby/ironruby/blob/master/Scripts/Bat/Alias.txt.
+You can find an alias defined in "Alias.txt":http://github.com/ironruby/ironruby/blob/master/Scripts/Bat/Alias.txt for most of these commands.
 
 h2. Build IronRuby.msi and IronPython.msi installers
 
