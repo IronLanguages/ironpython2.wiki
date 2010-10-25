@@ -1,10 +1,10 @@
 h2. Setup
 
-We recommend you start your developing by running @c:\github\ironruby\Languages\Ruby\Scripts\Dev.bat@. This batch file sets up the path, various environment variables, and aliases, which makes it easy to do builds and run tests.
+We recommend you start your developing by running @c:\github\ironruby\Scripts\Bat\Dev.bat@. This batch file sets up the path, various environment variables, and aliases, which makes it easy to do builds and run tests.
 
 It is recommended to setup a shortcut to Dev.bat on the desktop that you can just click to quickly get the pre-configured environment. To do this, create a shortcut on the Desktop to cmd.exe (where c:\github\ironruby is the root of your GIT repo) looking like CmdShortcut.png at "http://www.ironruby.net/Support/Images":http://www.ironruby.net/Support/Images. The values of the text fields should be like this:
 
-Target: @C:\Windows\System32\cmd.exe /k "c:\github\ironruby\Languages\Ruby\Scripts\Dev.bat"@
+Target: @C:\Windows\System32\cmd.exe /k "c:\github\ironruby\Scripts\Bat\Dev.bat"@
 
 Start in: @c:\github\ironruby\Languages\Ruby@
 
