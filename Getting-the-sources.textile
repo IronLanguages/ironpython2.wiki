@@ -1,8 +1,8 @@
-The main IronRuby source GIT repo is at "http://github.com/ironruby/IronLanguages/":http://github.com/ironruby/IronLanguages/
+The main IronRuby source GIT repo is at "http://github.com/ironruby/ironruby/":http://github.com/ironruby/ironruby/
 
 h2. Downloading the sources
 
-"You can download a zipped copy of the latest IronRuby sources here":http://github.com/ironruby/IronLanguages/zipball/master
+"You can download a zipped copy of the latest IronRuby sources here":http://github.com/ironruby/ironruby/zipball/master
 
 h2. Installing GIT
 
@@ -38,7 +38,7 @@ If there is a merge conflict, edit the unmerged files to remove the conflict mar
 h3. Working without a fork
 
 You can skip creating a fork if you only want to browse the sources. In that case, you can clone the project directly as such:
-<pre>git clone git://github.com/ironruby/IronLanguages.git
+<pre>git clone git://github.com/ironruby/ironruby.git
 git pull</pre>
 
 For more information there is an excellent tutorial on "getting started with git here":http://kylecordes.com/2008/04/30/git-windows-go/
