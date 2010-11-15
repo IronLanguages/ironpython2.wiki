@@ -1,4 +1,4 @@
-Welcome to the Developer Wiki for IronRuby, IronPython and Dynamic Languages Runtime! Everything here will help you contribute to these dynamic languages on .NET. If you are interested in just using IronPython and IronRuby, please see the main website at "http://ironpython.net":http://ironpython.net and "http://ironruby.net":http://ironruby.net, respecitvely.
+Welcome to the Developer Wiki of IronRuby, IronPython and Dynamic Languages Runtime! Everything here will help you contribute to these dynamic languages on .NET. If you are interested in just using IronPython and IronRuby, please see the main website at "http://ironpython.net":http://ironpython.net and "http://ironruby.net":http://ironruby.net, respecitvely.
 
 The Owners of this project are responsible for managing contributions. The Owners are not granting, and will not grant, any IP rights to code or other material contributed to this project. The IP rights to each particular contribution are granted to you by the contributor under the Apache 2.0 license.
 
