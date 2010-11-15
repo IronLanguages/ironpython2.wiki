@@ -38,7 +38,7 @@ If there is a merge conflict, edit the unmerged files to remove the conflict mar
 h3. Working without a fork
 
 You can skip creating a fork if you only want to browse the sources. In that case, you can clone the project directly as such:
-<pre>git clone git://github.com/ironruby/ironruby.git
+<pre>git clone git://github.com/ironruby/IronLanguages.git
 git pull</pre>
 
 For more information there is an excellent tutorial on "getting started with git here":http://kylecordes.com/2008/04/30/git-windows-go/
