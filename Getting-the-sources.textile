@@ -1,4 +1,4 @@
-The main IronRuby source GIT repo is at "http://github.com/ironruby/ironruby/":http://github.com/ironruby/IronLanguages/
+The main IronRuby source GIT repo is at "http://github.com/ironruby/IronLanguages/":http://github.com/ironruby/IronLanguages/
 
 h2. Downloading the sources
 
