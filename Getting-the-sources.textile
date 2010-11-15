@@ -23,9 +23,9 @@ git config --global branch.autosetupmerge true
 git config --global user.name "Jane Doe"
 git config --global user.email janedoe@example.com
 
-git clone git@github.com:janedoe/IronLanguages.git
+git clone git@github.com:janedoe/ironruby.git
 cd ironruby
-git remote add irmain git://github.com/ironruby/IronLanguages.git
+git remote add irmain git://github.com/ironruby/ironruby.git
 git pull irmain master
 </pre>
 
