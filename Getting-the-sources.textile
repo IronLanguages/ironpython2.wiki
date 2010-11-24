@@ -1,8 +1,8 @@
-The main IronRuby source GIT repo is at "http://github.com/IronLanguages/main/":http://github.com/IronLanguages/main/
+The main IronPython/IronRuby git repository is at [[http://github.com/IronLanguages/main/]]. If you prefer, you can [[work with Mercurial|Working with Mercurial]] (via bitbucket) instead.
 
 h2. Downloading the sources
 
-"You can download a zipped copy of the latest IronRuby sources here":http://github.com/IronLanguages/main/zipball/master
+You can [[download a zipped copy|http://github.com/IronLanguages/main/zipball/master]] of the latest IronPython/IronRuby sources as well.
 
 h2. Installing GIT
 
@@ -15,7 +15,7 @@ The following links include resources for installing and using GIT:
 
 h2. Creating a local GIT repository
 
-You will first need to fork the IronRuby project. Creating a fork is recommended as it will allow you to contribute patches back easily. Click the "Fork" button on http://github.com/ironruby/ironruby/tree/master. This should create your personal fork, with a website like http://github.com/janedoe/ironruby/tree/master (where janedoe is your GIT username).
+You will first need to fork the IronLanguages project. Creating a fork is recommended as it will allow you to contribute patches back easily. Click the "Fork" button on [[https://github.com/IronLanguages/main/]]. This should create your personal fork, with a website like http://github.com/janedoe/ironruby/tree/master (where janedoe is your github username).
 
 You can now use the git command-line client with many Linux distributions, Mac OS, Cygwin, and Windows (msysgit) to get the sources onto your local computer using the following commands:
 <pre>
@@ -35,10 +35,12 @@ At a later date, to get the latest updates from the IronRuby project, run the fo
 If there is a merge conflict, edit the unmerged files to remove the conflict markers, and then run the following command:
 <pre>git commit -a</pre>
 
+To push your changes back to your fork and make them public, use @git push@.
+
 h3. Working without a fork
 
 You can skip creating a fork if you only want to browse the sources. In that case, you can clone the project directly as such:
 <pre>git clone git://github.com/IronLanguages/main.git
 git pull</pre>
 
-For more information there is an excellent tutorial on "getting started with git here":http://kylecordes.com/2008/04/30/git-windows-go/
+For more information there is an excellent tutorial on "getting started with git":http://kylecordes.com/2008/04/30/git-windows-go/
