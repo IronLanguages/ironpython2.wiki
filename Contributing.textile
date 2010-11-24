@@ -1,21 +1,6 @@
-| <a href="#wiki_contributing-contributions_accepted">Parts of the codebase where contributions are accepted</a> |
 | <a href="#wiki_contributing-process">Contributing a patch</a> |
 | [[Contribution Ideas]] |
 | <a href="#wiki_contributing-task_assignment">Who is working on what</a> |
-
-In order to contribute to IronRuby, you'll need to sign the IronRuby assignment agreement. We ask all contributors to sign this agreement to ensure that a non-exclusive copyright assignment is made to Microsoft so that we can redistribute your contribution.
-
-# Visit the <a href="https://www.codeplex.com/site/contact">CodePlex Contact Us form</a> and request to be added as a contributor to the IronRuby project.
-# The actual signature process is handled through an online electronic signature tool.
-# Once you've signed the agreement we'll be able to review your code for inclusion in IronRuby.
-
-<a name="wiki_contributing-contributions_accepted"></a>
-
-h2. Parts of the codebase where contributions are accepted
-
-Today we are accepting contributions into the libraries only. This is the IronRuby.Libraries.dll assembly whose sources are in the @Merlin\Main\Languages\Ruby\Libraries.LCA_RESTRICTED@ folder. In the future we will open up contributions to the compiler as well (IronRuby.dll) when we have stabilized the DLR APIs.
-
-Note that a repo called "IronRuby-contrib":http://github.com/ironruby/ironruby-contrib has been set up for community projects that build on top of IronRuby. There is opportunity to contribute in these projects too.
 
 <a name="wiki_contributing-process"></a>
 
