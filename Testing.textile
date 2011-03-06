@@ -1,5 +1,4 @@
-
-h1. IronRuby
+h1. Testing IronRuby
 
 "RubySpec":http://rubyspec.org/ is a project to write a complete, executable specification for the Ruby programming language. The IronRuby GIT repo includes a copy of the RubySpec tests, including the MSpec test framework, under @External.LCA_RESTRICTED\Languages\IronRuby\mspec@. This makes it easy to modify existing tests or write new tests, and fix the bugs in the IronRuby sources, all in a single commit to the IronRuby repo. 
 
