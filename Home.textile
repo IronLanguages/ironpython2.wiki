@@ -6,7 +6,7 @@ The Owners of this project are responsible for managing contributions. The Owner
 | [[Getting the sources]]|
 | [[dev.bat]] - Setting up the dev environment |
 | [[Building]] |
-| [[RubySpec]] |
+| [[Testing]] |
 | [[Debugging]] |
 | [[Modifying the sources]] |
 | [[Contributing]] |
