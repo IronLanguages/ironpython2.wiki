@@ -2,7 +2,7 @@ h1. Testing IronRuby
 
 IronRuby tests comprise of unit tests written in C# (project @Languages\Ruby\IronRuby.Tests@ and tests written in Ruby  under @Languages\IronRuby\Tests@. The latter include RubySpec tests (@Languages\IronRuby\Tests\mspec@) and tests copied from test suites of various  Ruby libraries, gems and frameworks (@Languages\IronRuby\Tests\Libraries@), like Rails, Rake, Yaml, etc.
 
-To run all tests simply execute @irtests@ on a dev environment command line. This command runs a script @Languages\Ruby\Tests\Scripts\irtests.rb@ that sets up and executes all the available tests. Use @irtests -p@ on a multi-core machine, it will launch multiple processes running the test suites in parallel. 
+To run all tests simply execute @irtests@ on a dev environment command line. This command runs a script @Languages\Ruby\Tests\Scripts\irtests.rb@ that sets up and executes all the available tests. Use @irtests -p@ on a multi-core machine, it  launches multiple processes running the test suites in parallel. 
 
 "RubySpec":http://rubyspec.org/ is a project to write a complete, executable specification for the Ruby programming language. The IronRuby GIT repo includes a copy of the RubySpec tests, including the MSpec test framework, under @Languages\IronRuby\Tests\mspec@. This makes it easy to modify existing tests or write new tests, and fix the bugs in the IronRuby sources, all in a single commit to the IronRuby repo. 
 
