@@ -72,53 +72,25 @@ h2. Mono
 
 Instructions for building on Mono:
 
-h3. Building the Mono runtime
+h3. The Mono runtime
 
-Often you can use the latest Mono release just fine.
+Your best choice is to install the latest Mono release, you can find "instructions and downloads on the mono page":http://www.go-mono.com/mono-downloads/download.html .
 
-Previously, you had to "build Mono from SVN":http://mono-project.com/AnonSVN. Instruction is still provided below in case it is needed again.
-
-<pre>svn co svn://anonsvn.mono-project.com/source/trunk/mono 
-svn co svn://anonsvn.mono-project.com/source/trunk/mcs 
-cd mono
-./configure
-make
-make install</pre>
-
-If you built Mono from source, make sure pkg-config can find the built Mono. For example: 
-<pre>export PKG_CONFIG_PATH="/opt/mono/lib/pkgconfig"</pre>
+If you prefer to build mono yourself you can find "building instructions for different OS on the mono page":http://www.mono-project.com/Compiling_Mono .
 
 h3. Build IronRuby
 
-The branch at http://github.com/casualjim/ironruby is likely to work better with Mono as it has "continuous integration for Mono":http://dlrci.colliertech.org/hudson/. That said, as of Jan 18 2010 the main ironruby repository (http://github.com/ironruby/ironruby) has now been confirmed as building on OSX against Mono 2.6.
+<pre>git clone github.com/IronLanguages/main.git ironlangs
+cd ironlangs</pre>
 
-<pre>git clone git://github.com/casualjim/ironruby.git
-cd ironruby
-git checkout -b linux --track origin/linux</pre>
-
-Check the status of the continuous integration to see if there are any known build issues. The steps for the build are:
-
+The steps for the build are:
 <pre>
-rake compile DLR_ROOT=/path/to/ironruby MONO_LIB=/Library/Frameworks/Mono.framework/Versions/current/lib/ configuration=release</pre>
+xbuild /p:Configuration=Release Solutions/Ruby.sln</pre>
 
-Alternatively you can use the build command that is included in that linux branch. That command will compile IronRuby and deploy it to ~/bin. If you then add ~/bin to your PATH environment variable you can run ironruby files by invoking the command ir my_file.rb. Also the iirb, igem, ... commands are deployed to the ~/bin.
+Commands are deployed to the ~/bin/Release directory.
 
-<pre>cd ironruby
-chmod +x build
-./build</pre>
-
-And then you can run it with Mono
-<pre>build/mono_debug/ir</pre>
-
-To create a package, run
-<pre>rake package:ironruby DLR_ROOT=/your/path/to/ironruby configuration=release</pre>
-This will create a ready to use ironruby setup under DLR_ROOT/../../dist/ironruby
-
-As of 2009/12/16, you'd need to 
-* export DLR_ROOT because test.rake fails to pick up DLR_ROOT from the command line causing the build to fail on line 16 (<code>require "#{ENV['DLR_ROOT']}/Languages/Ruby/Scripts/irtests"</code>).
-* Remove references to IronPython binaries which for some reason unknown are present in package:ironruby (which seems to be identical to package:ironpython). Comment lines 38, 42 and 47 and uncomment line 39.
-
-As of 2010/01/18 these fixes no longer seem to be required if you're building against http://github.com/ironruby/ironruby rather than http://github.com/casualjim/ironruby.
+You can run it with Mono
+<pre>mono ir.exe</pre>
 
 <a name="wiki_building-tips"></a>
 
