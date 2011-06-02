@@ -84,8 +84,7 @@ h3. Build IronRuby
 cd ironlangs</pre>
 
 The steps for the build are:
-<pre>
-xbuild /p:Configuration=Release Solutions/Ruby.sln</pre>
+<pre>xbuild /p:Configuration=Release Solutions/Ruby.sln</pre>
 
 Commands are deployed to the ~/bin/Release directory.
 
