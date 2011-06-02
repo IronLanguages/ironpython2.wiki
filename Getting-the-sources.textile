@@ -7,10 +7,10 @@ You can [[download a zipped copy|http://github.com/IronLanguages/main/zipball/ma
 h2. Installing GIT
 
 The following links include resources for installing and using GIT:
-* "GitHub guides":http://github.com/guides/home
+* "GitHub guides":http://help.github.com/
 * "GIT documentation":http://www.kernel.org/pub/software/scm/git/docs/git.html - If you have never used GIT, reading the "tutorial":http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html first will be a big help to finding your way around.
 * "Cheat sheet":http://cheat.errtheblog.com/s/git - Quick reference for commonly used commands
-* "http://www.eqqon.com/index.php/Collaborative_Github_Workflow":http://www.eqqon.com/index.php/Collaborative_Github_Workflow - very good description of the workflow and tips and tricks when contributing to a project hosted on GitHub.
+* "Collaborative Github Workflow":http://www.eqqon.com/index.php/Collaborative_Github_Workflow - very good description of the workflow and tips and tricks when contributing to a project hosted on GitHub.
 * "Jimmy's Cheatsheet":http://tinyurl.com/jimmygitcheat
 
 h2. Creating a local GIT repository
