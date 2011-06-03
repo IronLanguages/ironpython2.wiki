@@ -2,7 +2,7 @@ h2. TDD
 
 Before fixing a bug, please make sure that there is a failing [[RubySpec]] spec for the defect. Do validate that it works with MRI first because RubySpec occasionally has incorrect specs (typically because there is a difference in behavior between Windows and other platforms).
 
-Also, make sure that the spec tests all the corner cases like nil arguments, arguments that can be converted via @to_<type>@ methods like to_s, etc. See the "RubySpec Style Guide":http://rubyspec.org/wiki/rubyspec/Style_Guide for a list of corner cases to think about.
+Also, make sure that the spec tests all the corner cases like nil arguments, arguments that can be converted via @to_<type>@ methods like to_s, etc. See the "RubySpec Style Guide":http://rubyspec.org/style_guide/ for a list of corner cases to think about.
 
 h2. Coding conventions
 
