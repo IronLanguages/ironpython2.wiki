@@ -1,7 +1,8 @@
 | <a href="#wiki_building-vs">Visual Studio</a> |
 | <a href="#wiki_building-command_line">Command line</a> |
+| <a href="#wiki_building-dotnet-tips">.NET Tips</a> |
 | <a href="#wiki_building-mono">Mono</a> |
-| <a href="#wiki_building-tips">Tips</a> |
+| <a href="#wiki_building-mono-tips">Mono Tips</a> |
 
 <a name="wiki_building-vs"></a>
 
@@ -66,6 +67,13 @@ Change the working directory to c:\path\to\Msi and run the following command:
 
 You'll find both .msi files in C:\path\to\bin\Release directory if the build is successful.
 
+<a name="wiki_building-dotnet-tips"></a>
+
+h2. .NET Tips
+* Make sure ".NET 4.0 is installed on your machine":http://www.microsoft.com/net/Download.aspx.
+* Make sure that csc.exe is in your PATH environment variable. Default location is:
+  <pre> c:\Windows\Microsoft.NET\Framework\v4.0.30319</pre> 
+
 <a name="wiki_building-mono"></a>
 
 h2. Mono
@@ -91,9 +99,9 @@ Commands are deployed to the ~/bin/Release directory.
 You can run it with Mono
 <pre>mono ir.exe</pre>
 
-<a name="wiki_building-tips"></a>
+<a name="wiki_building-mono-tips"></a>
 
-h2. Tips
-* Make sure ".NET 4.0 is installed on your machine":http://www.microsoft.com/net/Download.aspx.
-* Make sure that csc.exe is in your PATH environment variable. Default location is:
-  <pre> c:\Windows\Microsoft.NET\Framework\v4.0.30319</pre> 
+h2. Mono Tips
+* Make sure "dmcs is installed on your machine":http://www.mono-project.com/CSharp_Compiler
+* dmcs was included starting with Mono 2.6
+
