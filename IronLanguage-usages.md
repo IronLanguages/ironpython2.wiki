@@ -15,3 +15,5 @@ scheduling. -- Eduardo Blumenfeld
 * We have developed an educational framework, called Calico, which brings together many .NET-based languages, including IronPython, IronRuby, F#, and Scheme. The Calico components (chat, editor and shell) run identically on Windows, Mac, and Linux using Mono and Gtk. It is written in IronPython and C#, and is an example of many of the great properties of these technologies. See http://calicoproject.org/ for more information. -- Doug Blank
 
 * I've been using IronRuby in an "Updater" application suite (WPF GUI and commandline tools) for managing, downloading and updating of Mods and Missions, and the browsing of gamespy server list, for a game. The suite leverages rSync and zSync technologies for differential updating. IronRuby is the gateway to .NET and WPF for me as Rubyist, IronRuby and .NET rock! -- P R
+
+* 3S Software is using IronPython to provide scripting functionalities for their CoDeSys IDE for automation industries. See http://www.3s-software.com/ for more information. -- Markus Schaber
