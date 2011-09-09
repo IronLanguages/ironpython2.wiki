@@ -17,3 +17,5 @@ scheduling. -- Eduardo Blumenfeld
 * I've been using IronRuby in an "Updater" application suite (WPF GUI and commandline tools) for managing, downloading and updating of Mods and Missions, and the browsing of gamespy server list, for a game. The suite leverages rSync and zSync technologies for differential updating. IronRuby is the gateway to .NET and WPF for me as Rubyist, IronRuby and .NET rock! -- P R
 
 * 3S Software is using IronPython to provide scripting functionalities for their CoDeSys IDE for automation industries. See http://www.3s-software.com/ for more information. -- Markus Schaber
+
+* ForgottenArts is using IronRuby embedded in XML for server side content creation for an online, browser based web game.
