@@ -88,7 +88,7 @@ If you prefer to build mono yourself you can find "building instructions for dif
 
 h3. Build IronRuby
 
-<pre>git clone github.com/IronLanguages/main.git ironlangs
+<pre>git clone https://github.com/IronLanguages/main.git ironlangs
 cd ironlangs</pre>
 
 The steps for the build are:
