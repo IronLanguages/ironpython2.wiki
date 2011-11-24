@@ -107,7 +107,7 @@ Create file @ipy@ with the following content:
 <pre>#!/bin/sh
 
 EXE_PATH=YOUR_PATH
-mono $EXE_PATH/ipy.exe $@
+mono $EXE_PATH/ipy.exe "$@"
 </pre>
 
 Replace @YOUR_PATH@ with the absolute path of @bin/Release@.
@@ -116,7 +116,7 @@ Create file @ir@ with the following content:
 <pre>#!/bin/sh
 
 EXE_PATH=YOUR_PATH
-mono $EXE_PATH/ir.exe $@
+mono $EXE_PATH/ir.exe "$@"
 </pre>
 
 Again, replace @YOUR_PATH@ with the absolute path of @bin/Release@.
