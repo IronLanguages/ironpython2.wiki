@@ -75,4 +75,7 @@ System.Type.IsEquivalent()
 ### FEATURE_TYPECONVERTER
 System.ComponentModel.TypeConverter and TypeConverterAttribute types.
 
+### FEATURE_VARIANCE
+Covariance and contravariance of generic interface and delegate parameters.
+
 ### FEATURE_WPF
