@@ -27,8 +27,14 @@ System.ComponentModel.ICustomTypeDescriptor interface.
 ### FEATURE_DBNULL
 DBNull type.
 
+### FEATURE_DEFAULT_PARAMETER_VALUE
+DefaultParameterValueAttribute.
+
 ### FEATURE_ENCODING
 Full encoding support (code pages, by name lookup).
+
+### FEATURE_EXCEPTION_STATE
+ThreadAbortException.ExceptionState.
 
 ### FEATURE_FILESYSTEM
 Full file system (Directory, File, Path, FileStream, etc.)
