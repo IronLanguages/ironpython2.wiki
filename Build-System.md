@@ -4,10 +4,10 @@ Feature Symbols (named FEATURE_{feature name}, all caps) are compilation symbols
 
 The following symbols are currently used:
 ### FEATURE_ASSEMBLY_RESOLVE
-Runtime assembly resolution ({System.AppDomain.AssemblyResolve} event).
+Runtime assembly resolution (System.AppDomain.AssemblyResolve event).
 
 ### FEATURE_BASIC_CONSOLE
-Basic Console features like {Console.WriteLine}, {Console.ReadLine}.  
+Basic Console features like Console.WriteLine, Console.ReadLine.  
 
 ### FEATURE_CODEDOM
 
