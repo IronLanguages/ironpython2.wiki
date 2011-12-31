@@ -1,6 +1,6 @@
 # Feature Symbols
 
-Feature Symbols (named FEATURE_{feature name}, all caps) are compilation symbols that are defined if the target platform supports a particular feature. The symbols are defined in Solutions\Common.proj file, which is included by all .csproj files that contribute to IronRuby, IronPython and the DLR build.
+Feature Symbols (named FEATURE_{feature name}, all caps) are compilation symbols defined for features whose availability vary across platforms that Iron languages support. The symbols are defined in Solutions\Common.proj file, which is included by all .csproj files that contribute to IronRuby, IronPython and the DLR build.
 
 The following symbols are currently used:
 ### FEATURE_ASSEMBLY_RESOLVE
