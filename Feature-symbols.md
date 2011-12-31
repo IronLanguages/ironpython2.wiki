@@ -55,7 +55,7 @@ System.Numerics namespace (BigInteger, Complex types).
 Ability to emit PDB files. 
 
 ### FEATURE_PROCESS
-Processes and AppDomains.
+Processes, AppDomains, process-wide environment variables.
 
 ### FEATURE_REFEMIT
 Reflection.Emit.
