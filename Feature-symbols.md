@@ -88,3 +88,6 @@ System.ComponentModel.TypeConverter and TypeConverterAttribute types.
 Covariance and contravariance of generic interface and delegate parameters.
 
 ### FEATURE_WPF
+
+### FEATURE_XMLDOC
+XML documentation available at runtime.
