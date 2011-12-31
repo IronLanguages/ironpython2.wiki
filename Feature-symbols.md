@@ -48,6 +48,9 @@ Func<...> and Action<...> of 5 to 16 parameters.
 ### FEATURE_METADATA_READER
 DLR metadata reader available.
 
+### FEATURE_NATIVE
+Native code interop: P/Invokes, CTypes, etc.
+
 ### FEATURE_NUMERICS
 System.Numerics namespace (BigInteger, Complex types).
 
