@@ -31,7 +31,7 @@ DBNull type.
 DefaultParameterValueAttribute.
 
 ### FEATURE_ENCODING
-Full encoding support (code pages, by name lookup).
+Full encoding support: code pages, decoder/encoder fallbacks.
 
 ### FEATURE_EXCEPTION_STATE
 ThreadAbortException.ExceptionState.
