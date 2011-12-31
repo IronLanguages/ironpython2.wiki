@@ -9,5 +9,6 @@ The Owners of this project are responsible for managing contributions. The Owner
 | [[RubySpec]] |
 | [[Debugging]] |
 | [[Modifying the sources]] |
+| [[Feature symbols]] |
 | [[Contributing]] |
 | [[IronLanguage usages]] |
