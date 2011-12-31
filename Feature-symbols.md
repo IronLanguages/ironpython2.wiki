@@ -36,6 +36,9 @@ Full file system (Directory, File, Path, FileStream, etc.)
 ### FEATURE_FULL_CONSOLE
 Full Console APIs including stdin, stdout, stderr streams, colors, etc. 
 
+### FEATURE_FUNCS_5_16
+Func<...> and Action<...> of 5 to 16 parameters.
+
 ### FEATURE_METADATA_READER
 DLR metadata reader available.
 
