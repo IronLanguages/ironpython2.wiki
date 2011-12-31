@@ -14,9 +14,6 @@ h2. Building from Visual Studio 2010
 ** @c:\path\to\Solutions\IronPython.sln@ solution file if you want to build/work on IronPython, or 
 ** @c:\path\to\Solutions\IronStudio.sln@ if you want to build IronRuby and IronPython Tools for Visual Studio.
 # Press "F6" to build the solution.
-
-*Note for VS Express users*: you may see warnings about @mscorlib@ or @System@ not being found when using VS Express; just ignore those as it doesn't seem to handle conditional references for Silverlight. However, this means that Silverlight builds won't work from the IDE. If you absolutely need to build from the IDE, run "this script":http://github.com/jschementi/ironruby/tree/master/Hosts/SilverLight/rewrite-csproj-express.rb to transform the csproj files to work in VS Express. Otherwise, see the section below about building from the command line.
-
 If you want to launch a Visual Studio instance that loads IronRuby or IronPython Tools that you've just built follow these steps:
 # Select IronRubyTools or IronPythonTools project as a "startup project" (doesn't matter which one, either of them launches VS with both languages enabled). 
 # Open Properties page of the selected project (Alt+Enter or from context menu). 
