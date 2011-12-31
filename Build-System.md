@@ -22,7 +22,7 @@ The platform contains Core DLR types: statement trees and dynamic sites.
 ### FEATURE_CRYPTOGRAPHY
 
 ### FEATURE_CUSTOM_TYPE_DESCRIPTOR
-{System.ComponentModel.ICustomTypeDescriptor} interface.
+System.ComponentModel.ICustomTypeDescriptor interface.
 
 ### FEATURE_DBNULL
 DBNull type.
