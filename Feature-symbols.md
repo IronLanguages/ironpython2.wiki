@@ -21,6 +21,9 @@ The platform contains Core DLR types: statement trees and dynamic sites.
 
 ### FEATURE_CRYPTOGRAPHY
 
+### FEATURE_CUSTOM_MODIFIERS
+Reflection of required and optional custom modifiers.
+
 ### FEATURE_CUSTOM_TYPE_DESCRIPTOR
 System.ComponentModel.ICustomTypeDescriptor interface.
 
