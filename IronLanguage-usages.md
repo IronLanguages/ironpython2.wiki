@@ -19,3 +19,5 @@ scheduling. -- Eduardo Blumenfeld
 * 3S Software is using IronPython to provide scripting functionalities for their CoDeSys IDE for automation industries. See http://www.3s-software.com/ for more information. -- Markus Schaber
 
 * ForgottenArts is using IronRuby embedded in XML for server side content creation for an online, browser based web game.
+
+* We are using IronRuby and IronPython within [IronWASP](http://ironwasp.org) which is a web app security assessment framework. The plugin architecture of IronWASP uses IronRuby and IronPython to write custom plugins for performing web app security assessments and extending the functionality of the framework. We also make use of an embedded scripting shell that makes use of IronRuby and IronPython.
