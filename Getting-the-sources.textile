@@ -1,4 +1,4 @@
-The main IronPython/IronRuby git repository is at [[http://github.com/IronLanguages/main/]]. If you prefer, you can [[work with Mercurial|Working with Mercurial]] (via bitbucket) instead.
+The main IronPython/IronRuby git repository is at [[http://github.com/IronLanguages/main/]].
 
 h2. Downloading the sources
 
@@ -15,7 +15,7 @@ The following links include resources for installing and using GIT:
 
 h2. Creating a local GIT repository
 
-You will first need to fork the IronLanguages project. Creating a fork is recommended as it will allow you to contribute patches back easily. Click the "Fork" button on [[https://github.com/IronLanguages/main/]]. This should create your personal fork, with a website like http://github.com/janedoe/main (where janedoe is your github username). As _main_ is not a good descriptive name, rename the project to ironlangs in GitHub.
+You will first need to fork the IronLanguages project. "Creating a fork":http://help.github.com/fork-a-repo/ is recommended as it will allow you to contribute patches back easily. Click the "Fork" button on [[https://github.com/IronLanguages/main/]]. This should create your personal fork, with a website like http://github.com/janedoe/main (where janedoe is your github username). As _main_ is not a good descriptive name, rename the project to ironlangs in GitHub.
 
 You can now use the git command-line client with many Linux distributions, Mac OS, Cygwin, and Windows (msysgit) to get the sources onto your local computer using the following commands:
 <pre>git config --global branch.autosetupmerge true
