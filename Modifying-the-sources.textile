@@ -82,3 +82,18 @@ The following commands will build and run all the tests that are required to pas
 <pre>
 irtests
 </pre>
+
+h3. IronPython tests
+
+<pre>
+r
+cd Test
+msbuild TestRunner\TestRunner.sln
+test-ipy /all
+</pre>
+
+
+
+
+
+
