@@ -33,3 +33,10 @@ This project is focussed on improving performance, especially cold startup perfo
 Components: DLR, modules, code generation, compiler ... almost everything :)
 Deliverables: a set of benchmark tests (including http://hg.python.org/benchmarks/, but also IP-specific ones) as well as patches that show measurable improvements on those tests.
 Mentor: Jeff Hardy (jdhardy)
+
+## Triage
+There are many bugs currently in the system that may or may not be applicable to the current version of IronPython. It would be very helpful to have someone triage and update a significant portion of the bugs to determine what issues are really there and what issues are not. This would include creating reproduction test cases (and adding them to unit tests if possible so regressions don't occur) and doing initial triage of issues.
+
+Components: DLR, modules, code generation, compiler ... almost everything :)
+Deliverables: A set of reproduction test cases for a significant portion of the currently unresolved issues.
+Mentor: Alex Earl (slide)
