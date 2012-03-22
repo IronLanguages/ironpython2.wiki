@@ -21,10 +21,15 @@ Deliverables: The standard CPython test suite should completely pass (with tests
 Mentor: Jeff Hardy (jdhardy)
 
 ## IronPython Mobile Support
-This project is all about improving support for IronPython on mobile devices, specifically Android (through MonoDroid) and iOS (through MonoTouch). iOS in particular is tricky because no dynamic code gen is allowed, and IronPython depends on it in a few places. Improved Windows Phone support would be an added bonus.
-
-This project may fit better under the Mono project instead of the PSF.
+This project is all about improving support for IronPython on mobile devices, such as Android, iOS, and Window Phone 7. iOS in particular is tricky because no dynamic code gen is allowed, and IronPython depends on it in a few places.
 
 Components: Code generation, modules, compiler, tests
 Deliverables: Pass as much of the IronPython test suite as possible and demonstrate a moderately complex app running on a mobile device. This includes figuring out a packaging and deployment strategy for each platform.
+Mentor: Jeff Hardy (jdhardy)
+
+## Improve Performance
+This project is focussed on improving performance, especially cold startup performance. Any part of IronPython or the DLR is fair game for improvements. Any changes to the DLR would also have to be compatible with IronRuby and any inner ring changes should be considered for proposal to Mono. Integration with speed.python.org is also desirable.
+
+Components: DLR, modules, code generation, compiler ... almost everything :)
+Deliverables: a set of benchmark tests (including http://hg.python.org/benchmarks/, but also IP-specific ones) as well as patches that show measurable improvements on those tests.
 Mentor: Jeff Hardy (jdhardy)
