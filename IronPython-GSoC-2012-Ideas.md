@@ -18,7 +18,7 @@ IronPython's compatibility with CPython is lacking in some areas. Large portions
 
 Components: library, modules, tests
 Deliverables: The standard CPython test suite should completely pass (with tests skipped if necessary), as well as the test suite for a major application/framework of the student's choosing.
-Mentor: Jeff Hardy (jdhardy)
+Mentor: Jeff Hardy (jdhardy), Alex Earl (slide)
 
 ## IronPython Mobile Support
 This project is all about improving support for IronPython on mobile devices, such as Android, iOS, and Window Phone 7. iOS in particular is tricky because no dynamic code gen is allowed, and IronPython depends on it in a few places.
