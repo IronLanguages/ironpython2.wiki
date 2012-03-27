@@ -3,7 +3,7 @@
 
 Feel free to add ideas to this page.
 
-**Students**: [The PSF has guidelines](http://wiki.python.org/moin/SummerOfCode/Expectations) for participating in GSoC; so does [the Mono project](http://www.mono-project.com/GSoC_Rules). You will have to apply through those organizations.
+**Students**: [The PSF has guidelines](http://wiki.python.org/moin/SummerOfCode/Expectations) for participating in GSoC; so does [the Mono project](http://www.mono-project.com/GSoC_Rules). You will have to apply through those organizations: [Mono](http://www.google-melange.com/gsoc/org/google/gsoc2012/mono), PSF (coming soon).
 
 ***
 ## IronPython 3 Support
