@@ -1,9 +1,9 @@
 # Google Summer of Code 2012 Ideas
-[Google Summer of Code](http://www.google-melange.com/gsoc/homepage/google/gsoc2012) is a program that pays students to write open source code. IronPython is participating under the umbrella of the [Python Software Foundation](http://python.org/psf/), which is the nonprofit organization that manages the development of Python. Some projects may better fit under the Mono project. It's up to the student to apply to the most appropriate place, but there's no penalty for applying to both.
+[Google Summer of Code](http://www.google-melange.com/gsoc/homepage/google/gsoc2012) is a program that pays students to write open source code. IronPython is participating through [the Mono Project](http://www.google-melange.com/gsoc/org/google/gsoc2012/mono); you'll have to send your application through them.
 
 Feel free to add ideas to this page.
 
-**Students**: [The PSF has guidelines](http://wiki.python.org/moin/SummerOfCode/Expectations) for participating in GSoC; so does [the Mono project](http://www.mono-project.com/GSoC_Rules). You will have to apply through those organizations: [Mono](http://www.google-melange.com/gsoc/org/google/gsoc2012/mono), [PSF] (http://www.google-melange.com/gsoc/org/google/gsoc2012/python).
+**Students**: The Mono project [has rules for participating](http://www.mono-project.com/GSoC_Rules). You will have to apply [through them](http://www.google-melange.com/gsoc/org/google/gsoc2012/mono).
 
 ***
 ## IronPython 3 Support
