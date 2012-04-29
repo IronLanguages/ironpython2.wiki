@@ -90,8 +90,10 @@ cd ironlangs</pre>
 
 The steps for the build are:
 <pre>xbuild /p:Configuration=Release Solutions/Ruby.sln
-xbuild /p:Configuration=Release Solutions/IronPython.Mono.sln
+xbuild /p:Configuration=Release Solutions/IronPython.sln
 </pre>
+
+*Note*: If it fails the first time, try to build it again. xbuild seems to have some issues properly ordering the build, causing some assemblies to be built before their dependencies are. The second build has the dependencies in place and everything should work just fine.
 
 Commands are deployed to the @~/bin/Release@ directory.
 
