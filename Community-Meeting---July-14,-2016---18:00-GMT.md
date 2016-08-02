@@ -12,7 +12,7 @@ This page contains the content of the first Community meeting at July 14, 2016 -
  * All issues get an `untriaged` label
  * All issues with the `untraged` label will viewed, if there is still a problem, the label will be removed.
    If the problem is not existing or reproducible yet (less information and imported from CodePlex), it will be closed.   
-   All other issues will be marked as review-required, so that the creator of the issue can take a look at it.
+   All other issues will be marked as review-required, so that (for example) the creator of the issue can take a look at it.
  * The `untraged` tag was assigned to all issues by Alex Earl
 
 * Release schedule for v. `2.7.6`
