@@ -18,7 +18,7 @@ This page contains the content of the first Community meeting at July 14, 2016 -
 * Release schedule for v. `2.7.6`
  * 2.7.6 Beta - July 15, 2016
  * 2.7.6 RC1 - July 22, 2016
- * 2.7.6 RCx - More rc, e.g. 2, 3, ...
+ * 2.7.6 RCx - Maybe more RCs, e.g. 2, 3, ...
  * 2.7.6 __Final__ - August 05, 2016
 
 * IronPython CI
