@@ -24,7 +24,7 @@ This page contains the content of the first Community meeting at July 14, 2016 -
 * IronPython CI
  * Searching for the ideal CI-solution and making suggestions at the next community meeting.
  * Already suggested solution: https://ci.appveyor.com/
- * Another solution would be solfhosted or hosted by a foundation
+ * Another solution would be selfhosted or hosted by a foundation
 
 * IronPython 3 Roadmap
  * First IronPython alpha at October 16, 2016
