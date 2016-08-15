@@ -19,4 +19,4 @@ July 28, 2016 - 18:00 GMT
  * @slide will do a compare of 2.7.12 vs what we have in LCA_RESTRICTED an see what the pain will be like
  * Would like to include update into another RC
 * Next Meeting
- * August 11, 18:00 GMT
+ * August 18, 18:00 GMT
