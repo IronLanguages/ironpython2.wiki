@@ -11,3 +11,5 @@ This page contains the agenda for the community meeting August 18, 2016 - 18:00 
 
 * IronPython 3 progress
  * Implemantation of `nonlocal`
+ * Implementation of `yield from`
+ * Implementation of forcing parameternames: E.g.: ``def f (a, b, *, c, d)``
