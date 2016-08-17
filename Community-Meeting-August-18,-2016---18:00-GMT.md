@@ -5,6 +5,9 @@ This page contains the agenda for the community meeting August 18, 2016 - 18:00 
 
  * Add release information at https://en.wikipedia.org/wiki/IronPython
 
+* IronRuby
+ * Remove everything that has to do with IronRuby and push it into another repository.
+
 * First standalone `Dlr` release
  * Version number
  * Nuget-Package
