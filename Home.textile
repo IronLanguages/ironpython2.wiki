@@ -1,12 +1,11 @@
-Welcome to the Developer Wiki of IronRuby, IronPython and Dynamic Languages Runtime! Information you find here will help you contribute to these projects. If you are interested in just using IronPython and IronRuby, please see the main website at [[http://ironpython.net]] and [[http://ironruby.net]], respectively.
+Welcome to the Developer Wiki of IronPython! Information you find here will help you contribute to these projects. If you are interested in just using IronPython, please see the main website at [[http://ironpython.net]].
 
 The Owners of this project are responsible for managing contributions. The Owners are not granting, and will not grant, any IP rights to code or other material contributed to this project. The IP rights to each particular contribution are granted to you by the contributor under the Apache 2.0 license.
 
-| Submit a bug: [[IronPython|http://ironpython.net/support/#report-a-bug]] / [[IronRuby|http://ironruby.net/Support#wiki_bugs]] |
+| Submit a bug: [[IronPython|http://ironpython.net/support/#report-a-bug]] 
 | [[Getting the sources]]|
 | [[dev.bat]] - Setting up the dev environment |
 | [[Building]] |
-| [[RubySpec]] |
 | [[Debugging]] |
 | [[Modifying the sources]] |
 | [[Feature symbols]] |
