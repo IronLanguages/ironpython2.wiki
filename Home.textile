@@ -2,7 +2,7 @@ Welcome to the Developer Wiki of IronPython! Information you find here will help
 
 The Owners of this project are responsible for managing contributions. The Owners are not granting, and will not grant, any IP rights to code or other material contributed to this project. The IP rights to each particular contribution are granted to you by the contributor under the Apache 2.0 license.
 
-| Submit a bug: [[IronPython|http://ironpython.net/support/#report-a-bug]] 
+| Submit a bug: [[IronPython|http://ironpython.net/support/#report-a-bug]]  |
 | [[Getting the sources]]|
 | [[Building]] |
 | [[Debugging]] |
