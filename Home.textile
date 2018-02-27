@@ -4,7 +4,6 @@ The Owners of this project are responsible for managing contributions. The Owner
 
 | Submit a bug: [[IronPython|http://ironpython.net/support/#report-a-bug]] 
 | [[Getting the sources]]|
-| [[dev.bat]] - Setting up the dev environment |
 | [[Building]] |
 | [[Debugging]] |
 | [[Modifying the sources]] |
